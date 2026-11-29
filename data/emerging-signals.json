@@ -1,140 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T16:53:09.355Z",
+  "generatedAt": "2026-11-29T16:56:29.563Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-issue",
-      "title": "[Feature Request]: Follow Dailymotion channels and search Dailymotion",
-      "summary": "### Guidelines - [x] I have [searched the issue tracker for open and closed issues](https://github.com/OpenTubeX/OpenTubeX/issues?q=is%3Aissue+sort%3Arelevance-desc) that are similar to the feature request I want to file, without success. - [x] I have searched the [documentation]",
-      "score": 83,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 44,
-        "engagement": 11
-      },
-      "requests": 4,
-      "latestSignal": "2026-11-28T16:44:40Z",
-      "keywords": [
-        "feature",
-        "request",
-        "issue",
-        "search",
-        "searched"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature Request]: Follow Dailymotion channels and search Dailymotion",
-          "url": "https://github.com/OpenTubeX/OpenTubeX/issues/3716",
-          "createdAt": "2026-11-28T16:44:40Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Customer Issue] Feature request - add search for restaurants",
-          "url": "https://github.com/marcosgm/grubify/issues/4",
-          "createdAt": "2026-11-28T16:38:23Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Support for Platform Release Stack for Azure Linux Web Apps",
-          "url": "https://github.com/hashicorp/terraform-provider-azurerm/issues/34015",
-          "createdAt": "2026-11-28T16:13:42Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: support Agnes 2.5 Pro Theta vision/perception tower",
-          "url": "https://github.com/jesdga95/basalt/issues/900",
-          "createdAt": "2026-11-28T09:17:26Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-related",
-      "title": "Docs: Run an Experiment doesn't warn about wiring mistakes that silently break results",
-      "summary": "### Is your feature request related to a problem? Apps that follow \"Run an Experiment\" can look fine and still measure nothing. I gave Flagsmith's \"Set up an experiment with a coding agent\" prompt, pointing at this page, to coding agents and ran what they built against a self-hos",
-      "score": 72,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 44,
-        "engagement": 0
-      },
-      "requests": 4,
-      "latestSignal": "2026-11-28T16:42:51Z",
-      "keywords": [
-        "feature",
-        "request",
-        "related",
-        "problem",
-        "please"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Docs: Run an Experiment doesn't warn about wiring mistakes that silently break results",
-          "url": "https://github.com/Flagsmith/flagsmith/issues/9173",
-          "createdAt": "2026-11-28T16:42:51Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "FEAT: Add a Copilot Studio agent target",
-          "url": "https://github.com/microsoft/PyRIT/issues/4722",
-          "createdAt": "2026-11-28T16:39:47Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE]: Notification when a portal or playlist URL is offline",
-          "url": "https://github.com/ProdigyV21/ARVIO/issues/1056",
-          "createdAt": "2026-11-28T16:32:08Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Refresh sidebar project thumbnails when they are regenerated",
-          "url": "https://github.com/b-editor/beutl/issues/4815",
-          "createdAt": "2026-11-28T16:20:38Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-supported",
-      "title": "Feature request: provider-signed, independently verifiable per-turn model execution attestation",
-      "summary": "### What feature would you like to see? An optional, officially supported provider-side cryptographic attestation for individual Codex model executions, available through the CLI and App Server. This would allow independent verification of the execution identity and request/respo",
-      "score": 57,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 7
-      },
-      "requests": 2,
-      "latestSignal": "2026-11-28T16:39:39Z",
-      "keywords": [
-        "feature",
-        "request",
-        "supported",
-        "codex",
-        "cli"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: provider-signed, independently verifiable per-turn model execution attestation",
-          "url": "https://github.com/openai/codex/issues/64484",
-          "createdAt": "2026-11-28T16:39:39Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "App Server: policy-bound native queue submissions with immutable Read-only enforcement",
-          "url": "https://github.com/openai/codex/issues/64480",
-          "createdAt": "2026-11-28T16:13:03Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-application",
-      "title": "[Feature Request] Support folder/category grouping in the Apps section",
-      "summary": "Hi! Thanks for developing **omarchy-menu** — it's a really solid and well-made application that fits nicely into the Omarchy workflow. ### Feature Description I would like to suggest adding support for grouping applications into folders or categories within the **Apps** section,",
+      "id": "emerging-feature-request-android",
+      "title": "Feature Request: Long Press Share Button shares article text (Android)",
+      "summary": "Feature Request: Long Press Share Button shares article text (Android) Description: When a user long presses the Share button when in Reader view, the app shares the full text of the articles so that a system share sheet is presented to the user so they can send it to other apps.",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -142,27 +13,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-11-28T16:13:01Z",
+      "latestSignal": "2026-11-29T16:50:35Z",
       "keywords": [
         "feature",
         "request",
-        "application",
-        "like",
-        "adding"
+        "android",
+        "app",
+        "other"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request] Support folder/category grouping in the Apps section",
-          "url": "https://github.com/filip-spaldon/omarchy-menu/issues/15",
-          "createdAt": "2026-11-28T16:13:01Z"
+          "label": "Feature Request: Long Press Share Button shares article text (Android)",
+          "url": "https://github.com/prof18/feed-flow/issues/1760",
+          "createdAt": "2026-11-29T16:50:35Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] iCraft – Open-Source iPhone Backup Explorer & Data Recovery Tool",
-          "url": "https://github.com/storytold/craft-launcher/issues/1692",
-          "createdAt": "2026-11-28T13:43:26Z"
+          "label": "URL scheme to open a host or start an app from another app (parity with Android's ShortcutTrampoline)",
+          "url": "https://github.com/moonlight-stream/moonlight-ios/issues/742",
+          "createdAt": "2026-11-29T16:36:55Z"
         }
       ]
     }
