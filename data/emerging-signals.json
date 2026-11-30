@@ -1,11 +1,52 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T16:56:29.563Z",
+  "generatedAt": "2026-11-30T21:25:14.393Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-android",
-      "title": "Feature Request: Long Press Share Button shares article text (Android)",
-      "summary": "Feature Request: Long Press Share Button shares article text (Android) Description: When a user long presses the Share button when in Reader view, the app shares the full text of the articles so that a system share sheet is presented to the user so they can send it to other apps.",
+      "id": "emerging-feature-request-integration",
+      "title": "Lock and unlock of the vehicle doors",
+      "summary": "Hi, and thanks for the great integration! **Feature request** Add a `lock` entity so the doors can be locked/unlocked from Home Assistant. Currently only the read-only \"Doors Locked\" binary sensor exists. **Why** The official MyNissan app can already unlock the car remotely after",
+      "score": 68,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 7
+      },
+      "requests": 3,
+      "latestSignal": "2026-11-30T20:46:19Z",
+      "keywords": [
+        "feature",
+        "request",
+        "integration",
+        "add",
+        "why"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Lock and unlock of the vehicle doors",
+          "url": "https://github.com/dan-r/HomeAssistant-NissanConnect/issues/171",
+          "createdAt": "2026-11-30T20:46:19Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Add AIFreeForever Provider Integration",
+          "url": "https://github.com/yetone/magpie/issues/8385",
+          "createdAt": "2026-11-30T19:48:43Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] CleanCraft – Open-Source System Cleaner, Software Uninstaller & System Optimization Tool",
+          "url": "https://github.com/storytold/craft-launcher/issues/1735",
+          "createdAt": "2026-11-30T17:35:08Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-related",
+      "title": "[FEAT] Commandline or IPC interface?",
+      "summary": "**Is your feature request related to a problem? Please describe.** I'm on the hunt for a TUI-based Subsonic client and have only just done a cursory glance at the app to see if it does everything I would like. One killer feature for me would be some way to interact with the playe",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -13,27 +54,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-11-29T16:50:35Z",
+      "latestSignal": "2026-11-30T21:21:46Z",
       "keywords": [
         "feature",
         "request",
-        "android",
-        "app",
-        "other"
+        "related",
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature Request: Long Press Share Button shares article text (Android)",
-          "url": "https://github.com/prof18/feed-flow/issues/1760",
-          "createdAt": "2026-11-29T16:50:35Z"
+          "label": "[FEAT] Commandline or IPC interface?",
+          "url": "https://github.com/MattiaPun/SubTUI/issues/163",
+          "createdAt": "2026-11-30T21:21:46Z"
         },
         {
           "source": "GitHub",
-          "label": "URL scheme to open a host or start an app from another app (parity with Android's ShortcutTrampoline)",
-          "url": "https://github.com/moonlight-stream/moonlight-ios/issues/742",
-          "createdAt": "2026-11-29T16:36:55Z"
+          "label": "Alternative formats: one card per model with a format picker, and view the lightest format",
+          "url": "https://github.com/manyfold3d/manyfold/issues/7722",
+          "createdAt": "2026-11-30T15:12:05Z"
         }
       ]
     }
