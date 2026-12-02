@@ -1,52 +1,52 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T21:25:14.393Z",
+  "generatedAt": "2026-12-02T05:46:53.354Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-integration",
-      "title": "Lock and unlock of the vehicle doors",
-      "summary": "Hi, and thanks for the great integration! **Feature request** Add a `lock` entity so the doors can be locked/unlocked from Home Assistant. Currently only the read-only \"Doors Locked\" binary sensor exists. **Why** The official MyNissan app can already unlock the car remotely after",
-      "score": 68,
+      "id": "emerging-feature-request-add",
+      "title": "Feature Request",
+      "summary": "Add option for Lauch last saved/watched live channel or Launch on TV boot option for app.",
+      "score": 61,
       "scoreComponents": {
         "base": 28,
         "volume": 33,
-        "engagement": 7
+        "engagement": 0
       },
       "requests": 3,
-      "latestSignal": "2026-11-30T20:46:19Z",
+      "latestSignal": "2026-12-02T05:34:13Z",
       "keywords": [
         "feature",
         "request",
-        "integration",
         "add",
-        "why"
+        "option",
+        "lauch"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Lock and unlock of the vehicle doors",
-          "url": "https://github.com/dan-r/HomeAssistant-NissanConnect/issues/171",
-          "createdAt": "2026-11-30T20:46:19Z"
+          "label": "Feature Request",
+          "url": "https://github.com/Davidona/StreamVault-IPTV/issues/377",
+          "createdAt": "2026-12-02T05:34:13Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: Add AIFreeForever Provider Integration",
-          "url": "https://github.com/yetone/magpie/issues/8385",
-          "createdAt": "2026-11-30T19:48:43Z"
+          "label": "[Feature Request]: 音乐整理在缺少 ALBUMARTIST 时，用整张专辑的共同艺人回退为专辑艺术家",
+          "url": "https://github.com/jxxghp/MoviePilot/issues/7710",
+          "createdAt": "2026-12-02T05:22:37Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] CleanCraft – Open-Source System Cleaner, Software Uninstaller & System Optimization Tool",
-          "url": "https://github.com/storytold/craft-launcher/issues/1735",
-          "createdAt": "2026-11-30T17:35:08Z"
+          "label": "Feature Request: Reverse Proxy Support",
+          "url": "https://github.com/thu3n/Plexmo/issues/9",
+          "createdAt": "2026-12-02T05:03:13Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-related",
-      "title": "[FEAT] Commandline or IPC interface?",
-      "summary": "**Is your feature request related to a problem? Please describe.** I'm on the hunt for a TUI-based Subsonic client and have only just done a cursory glance at the app to see if it does everything I would like. One killer feature for me would be some way to interact with the playe",
+      "id": "emerging-feature-request-partner",
+      "title": "Feature request: an official Partner Creation Framework so users and Agents can craft custom personas and clay figures within Ducter's style",
+      "summary": "### The moment **TL;DR:** Today a partner in Ducter can only be customized with a name, a 120-character `about` line, and one of 6 hardcoded clay figures x 6 colors. Everything else (persona prompt, tone, starters, and character art) is fixed in source. Instead of asking the Duct",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -54,27 +54,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-11-30T21:21:46Z",
+      "latestSignal": "2026-12-02T05:32:28Z",
       "keywords": [
         "feature",
         "request",
-        "related",
-        "problem",
-        "please"
+        "partner",
+        "ducter",
+        "moment"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEAT] Commandline or IPC interface?",
-          "url": "https://github.com/MattiaPun/SubTUI/issues/163",
-          "createdAt": "2026-11-30T21:21:46Z"
+          "label": "Feature request: an official Partner Creation Framework so users and Agents can craft custom personas and clay figures within Ducter's style",
+          "url": "https://github.com/wey-gu/ducter/issues/374",
+          "createdAt": "2026-12-02T05:32:28Z"
         },
         {
           "source": "GitHub",
-          "label": "Alternative formats: one card per model with a format picker, and view the lightest format",
-          "url": "https://github.com/manyfold3d/manyfold/issues/7722",
-          "createdAt": "2026-11-30T15:12:05Z"
+          "label": "Feature request: lift or make configurable the 4-partner limit (PARTNERS_MAX = 4)",
+          "url": "https://github.com/wey-gu/ducter/issues/373",
+          "createdAt": "2026-12-02T05:16:14Z"
         }
       ]
     }
