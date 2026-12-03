@@ -1,52 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T05:46:53.354Z",
+  "generatedAt": "2026-12-03T10:14:54.530Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-add",
-      "title": "Feature Request",
-      "summary": "Add option for Lauch last saved/watched live channel or Launch on TV boot option for app.",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 0
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-02T05:34:13Z",
-      "keywords": [
-        "feature",
-        "request",
-        "add",
-        "option",
-        "lauch"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature Request",
-          "url": "https://github.com/Davidona/StreamVault-IPTV/issues/377",
-          "createdAt": "2026-12-02T05:34:13Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request]: 音乐整理在缺少 ALBUMARTIST 时，用整张专辑的共同艺人回退为专辑艺术家",
-          "url": "https://github.com/jxxghp/MoviePilot/issues/7710",
-          "createdAt": "2026-12-02T05:22:37Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Reverse Proxy Support",
-          "url": "https://github.com/thu3n/Plexmo/issues/9",
-          "createdAt": "2026-12-02T05:03:13Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-partner",
-      "title": "Feature request: an official Partner Creation Framework so users and Agents can craft custom personas and clay figures within Ducter's style",
-      "summary": "### The moment **TL;DR:** Today a partner in Ducter can only be customized with a name, a 120-character `about` line, and one of 6 hardcoded clay figures x 6 colors. Everything else (persona prompt, tone, starters, and character art) is fixed in source. Instead of asking the Duct",
+      "id": "emerging-feature-add-request",
+      "title": "[Feature] add more (or custom) fields to game table",
+      "summary": "Hi, great app I'm currently investigating replacing my old management tool. I'd like to add the following feature request: adding more fields to game-table in DB, e.g. Origin/Shop (e.g. HumbleBundle), Barcode/technicalCode (e.g. BLES..... for Playstation games), location, etc.pp.",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -54,27 +13,97 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-02T05:32:28Z",
+      "latestSignal": "2026-12-03T10:00:52Z",
       "keywords": [
         "feature",
+        "add",
         "request",
-        "partner",
-        "ducter",
-        "moment"
+        "adding",
+        "location"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: an official Partner Creation Framework so users and Agents can craft custom personas and clay figures within Ducter's style",
-          "url": "https://github.com/wey-gu/ducter/issues/374",
-          "createdAt": "2026-12-02T05:32:28Z"
+          "label": "[Feature] add more (or custom) fields to game table",
+          "url": "https://github.com/wwwescape/VideoGameTrackarr/issues/71",
+          "createdAt": "2026-12-03T10:00:52Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: lift or make configurable the 4-partner limit (PARTNERS_MAX = 4)",
-          "url": "https://github.com/wey-gu/ducter/issues/373",
-          "createdAt": "2026-12-02T05:16:14Z"
+          "label": "FEATURE REQUEST: add to Apps mini menu \"move location\"",
+          "url": "https://github.com/storytold/artcraft/issues/3030",
+          "createdAt": "2026-12-03T09:38:20Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-related",
+      "title": "[feature] Respect --quiet for the \"No tasks affected\" notice of moon exec",
+      "summary": "**Is your feature request related to a problem? Please describe.** `moon exec --affected --quiet` prints a caution notice to stderr when no task is affected: ``` │ CAUTION │ No tasks affected by changed files. Unable to execute action pipeline. │ For targets app:install. ``` The",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-03T09:45:09Z",
+      "keywords": [
+        "feature",
+        "request",
+        "related",
+        "problem",
+        "please"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[feature] Respect --quiet for the \"No tasks affected\" notice of moon exec",
+          "url": "https://github.com/moonrepo/moon/issues/2840",
+          "createdAt": "2026-12-03T09:45:09Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature]: Channel and locale switcher in the product grid",
+          "url": "https://github.com/unopim/unopim/issues/1055",
+          "createdAt": "2026-12-03T09:34:52Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-page",
+      "title": "Feature request: include the page author in the HTML output",
+      "summary": "**Feature request** onenote_parser already reads a page's author (`Page::author()`), but one2html only writes `X-Original-Page-Id`, `X-Created-Time` and `X-Updated-Time` as `<meta>` tags. It would be useful if it also wrote the page author when present, e.g. `<meta name=\"X-Author",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-02T23:57:48Z",
+      "keywords": [
+        "feature",
+        "request",
+        "page",
+        "already",
+        "name"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature request: include the page author in the HTML output",
+          "url": "https://github.com/msiemens/one2html/issues/28",
+          "createdAt": "2026-12-02T23:57:48Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] [PdfCraft] List a document's named destinations (automation tool / doc_info)",
+          "url": "https://github.com/storytold/pdfcraft/issues/9155",
+          "createdAt": "2026-12-02T22:48:08Z"
         }
       ]
     }
