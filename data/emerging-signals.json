@@ -1,81 +1,134 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T10:14:54.530Z",
+  "generatedAt": "2026-12-04T16:59:42.074Z",
   "clusters": [
     {
-      "id": "emerging-feature-add-request",
-      "title": "[Feature] add more (or custom) fields to game table",
-      "summary": "Hi, great app I'm currently investigating replacing my old management tool. I'd like to add the following feature request: adding more fields to game-table in DB, e.g. Origin/Shop (e.g. HumbleBundle), Barcode/technicalCode (e.g. BLES..... for Playstation games), location, etc.pp.",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-03T10:00:52Z",
-      "keywords": [
-        "feature",
-        "add",
-        "request",
-        "adding",
-        "location"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature] add more (or custom) fields to game table",
-          "url": "https://github.com/wwwescape/VideoGameTrackarr/issues/71",
-          "createdAt": "2026-12-03T10:00:52Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "FEATURE REQUEST: add to Apps mini menu \"move location\"",
-          "url": "https://github.com/storytold/artcraft/issues/3030",
-          "createdAt": "2026-12-03T09:38:20Z"
-        }
-      ]
-    },
-    {
       "id": "emerging-feature-request-related",
-      "title": "[feature] Respect --quiet for the \"No tasks affected\" notice of moon exec",
-      "summary": "**Is your feature request related to a problem? Please describe.** `moon exec --affected --quiet` prints a caution notice to stderr when no task is affected: ``` │ CAUTION │ No tasks affected by changed files. Unable to execute action pipeline. │ For targets app:install. ``` The",
-      "score": 50,
+      "title": "Feature request: disable vehicle alarm / mark spawned vehicle as player-owned",
+      "summary": "**Is your feature request related to a problem? Please describe.** Spawning a vehicle with the menu works, but the car counts as stolen: its alarm goes off as soon as you get in (and it never becomes your own vehicle). There is no row in Vehicle for this, and `tools/game/native_h",
+      "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
+        "volume": 44,
         "engagement": 0
       },
-      "requests": 2,
-      "latestSignal": "2026-12-03T09:45:09Z",
+      "requests": 4,
+      "latestSignal": "2026-12-04T16:54:12Z",
       "keywords": [
         "feature",
         "request",
         "related",
         "problem",
-        "please"
+        "tools"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[feature] Respect --quiet for the \"No tasks affected\" notice of moon exec",
-          "url": "https://github.com/moonrepo/moon/issues/2840",
-          "createdAt": "2026-12-03T09:45:09Z"
+          "label": "Feature request: disable vehicle alarm / mark spawned vehicle as player-owned",
+          "url": "https://github.com/bizkut/OpenLeonidaLoader/issues/4",
+          "createdAt": "2026-12-04T16:54:12Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature]: Channel and locale switcher in the product grid",
-          "url": "https://github.com/unopim/unopim/issues/1055",
-          "createdAt": "2026-12-03T09:34:52Z"
+          "label": "URL scheme",
+          "url": "https://github.com/julyx10/lap/issues/625",
+          "createdAt": "2026-12-04T15:16:58Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Add MCP tools to list threads and inspect a selected thread’s stack",
+          "url": "https://github.com/microsoft/DebugMCP/issues/204",
+          "createdAt": "2026-12-04T14:39:19Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[FEATURE] - Add a \"Copy\" button in Odoo.sh for staging URL",
+          "url": "https://github.com/odoo-lux-dev/odoo-toolbox/issues/69",
+          "createdAt": "2026-12-04T11:58:05Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-page",
-      "title": "Feature request: include the page author in the HTML output",
-      "summary": "**Feature request** onenote_parser already reads a page's author (`Page::author()`), but one2html only writes `X-Original-Page-Id`, `X-Created-Time` and `X-Updated-Time` as `<meta>` tags. It would be useful if it also wrote the page author when present, e.g. `<meta name=\"X-Author",
+      "id": "emerging-feature-make-request",
+      "title": "[Feature]: Make agent events easier to consume with stream-source",
+      "summary": "### Is your feature request related to a problem? Please describe. When I use an agent from imperative Java code, I often want to do three things: start a run, read text and tool progress as they arrive, and stop the work if the caller leaves. With `ReActAgent.streamEvents(...)`,",
+      "score": 61,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 0
+      },
+      "requests": 3,
+      "latestSignal": "2026-12-04T16:40:28Z",
+      "keywords": [
+        "feature",
+        "make",
+        "request",
+        "problem",
+        "related"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature]: Make agent events easier to consume with stream-source",
+          "url": "https://github.com/agentscope-ai/agentscope-java/issues/4632",
+          "createdAt": "2026-12-04T16:40:28Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Make web addresses in expense comments clickable",
+          "url": "https://github.com/oss-apps/split-pro/issues/836",
+          "createdAt": "2026-12-04T12:38:25Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: generate random password on upload in the web UI",
+          "url": "https://github.com/ErugoOSS/Erugo/issues/330",
+          "createdAt": "2026-12-04T09:29:14Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-software-wish-about",
+      "title": "Future of Software Is Open Source",
+      "summary": "I wish I could have this kind of optimism about this, I really do, but I feel that the future of software will be Services as a Software Substitute (or SaaSS for short)[0], which is a process that has already been happening for years, but AI will exacerbate the process. Like, if",
+      "score": 57,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 7
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-04T09:42:04Z",
+      "keywords": [
+        "software",
+        "wish",
+        "about",
+        "but",
+        "feel"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Future of Software Is Open Source",
+          "url": "https://news.ycombinator.com/item?id=50757204",
+          "createdAt": "2026-12-04T09:42:04Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "can't get this whole thing to work on windows via virtualbox..",
+          "url": "https://github.com/hannahbee91/nuxbt/issues/76",
+          "createdAt": "2026-09-05T05:04:54Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-import",
+      "title": "[FEATURE REQUEST] Import data from Musicolet",
+      "summary": "### what's bugging you Musicolet lets you export your listening data as a CSV file, I'd love to have a feature to import that file to have my years of listening history in Namida. I tried using the multiple files Musicolet lets you export (most listened songs, most listened artis",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -83,27 +136,97 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-02T23:57:48Z",
+      "latestSignal": "2026-12-04T16:44:19Z",
       "keywords": [
         "feature",
         "request",
-        "page",
-        "already",
-        "name"
+        "import",
+        "export",
+        "file"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: include the page author in the HTML output",
-          "url": "https://github.com/msiemens/one2html/issues/28",
-          "createdAt": "2026-12-02T23:57:48Z"
+          "label": "[FEATURE REQUEST] Import data from Musicolet",
+          "url": "https://github.com/namidaco/namida/issues/1469",
+          "createdAt": "2026-12-04T16:44:19Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] [PdfCraft] List a document's named destinations (automation tool / doc_info)",
-          "url": "https://github.com/storytold/pdfcraft/issues/9155",
-          "createdAt": "2026-12-02T22:48:08Z"
+          "label": "Feature request - Backup, import and export.",
+          "url": "https://github.com/simplifymy-app/gallery/issues/45",
+          "createdAt": "2026-12-04T16:40:10Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-device",
+      "title": "Feature Request",
+      "summary": "Backup and Restore with device sync with bitchord mobile app just like the mobile app syncs across devices I just switched to bitchord, y'all are doing an amazing work keeping this project alive, the only thing stopping me from completely switching is stats sync. hope you will ad",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-04T16:42:50Z",
+      "keywords": [
+        "feature",
+        "request",
+        "device",
+        "app",
+        "across"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature Request",
+          "url": "https://github.com/Bntagaaa/BitChord-Desktop-Revived/issues/251",
+          "createdAt": "2026-12-04T16:42:50Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: External Progress Syncing Support",
+          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
+          "createdAt": "2026-08-16T02:34:17Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-rustyfiles",
+      "title": "Feature request: Rustyfiles system Settings menu for shell mode",
+      "summary": "Nice to have: A Rustyfiles equivalent to the Windows Settings menu, separate from the existing Rustyfiles app preferences. A central place for common system settings would make rustyfiles feel more complete. ### rustyfiles version rustyfiles 1.1.1 · 6037487 · 04.12.2026 16:30",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-04T16:39:16Z",
+      "keywords": [
+        "feature",
+        "request",
+        "rustyfiles",
+        "shell",
+        "mode"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature request: Rustyfiles system Settings menu for shell mode",
+          "url": "https://github.com/gelenmedya/rustyfiles/issues/1098",
+          "createdAt": "2026-12-04T16:39:16Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: Rustyfiles Task Manager equivalent for shell mode",
+          "url": "https://github.com/gelenmedya/rustyfiles/issues/1096",
+          "createdAt": "2026-12-04T16:39:11Z"
         }
       ]
     }
