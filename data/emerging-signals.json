@@ -1,99 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T16:59:42.074Z",
+  "generatedAt": "2026-12-05T17:13:07.003Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "Feature request: disable vehicle alarm / mark spawned vehicle as player-owned",
-      "summary": "**Is your feature request related to a problem? Please describe.** Spawning a vehicle with the menu works, but the car counts as stolen: its alarm goes off as soon as you get in (and it never becomes your own vehicle). There is no row in Vehicle for this, and `tools/game/native_h",
-      "score": 72,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 44,
-        "engagement": 0
-      },
-      "requests": 4,
-      "latestSignal": "2026-12-04T16:54:12Z",
-      "keywords": [
-        "feature",
-        "request",
-        "related",
-        "problem",
-        "tools"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: disable vehicle alarm / mark spawned vehicle as player-owned",
-          "url": "https://github.com/bizkut/OpenLeonidaLoader/issues/4",
-          "createdAt": "2026-12-04T16:54:12Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "URL scheme",
-          "url": "https://github.com/julyx10/lap/issues/625",
-          "createdAt": "2026-12-04T15:16:58Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Add MCP tools to list threads and inspect a selected thread’s stack",
-          "url": "https://github.com/microsoft/DebugMCP/issues/204",
-          "createdAt": "2026-12-04T14:39:19Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] - Add a \"Copy\" button in Odoo.sh for staging URL",
-          "url": "https://github.com/odoo-lux-dev/odoo-toolbox/issues/69",
-          "createdAt": "2026-12-04T11:58:05Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-make-request",
-      "title": "[Feature]: Make agent events easier to consume with stream-source",
-      "summary": "### Is your feature request related to a problem? Please describe. When I use an agent from imperative Java code, I often want to do three things: start a run, read text and tool progress as they arrive, and stop the work if the caller leaves. With `ReActAgent.streamEvents(...)`,",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 0
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-04T16:40:28Z",
-      "keywords": [
-        "feature",
-        "make",
-        "request",
-        "problem",
-        "related"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature]: Make agent events easier to consume with stream-source",
-          "url": "https://github.com/agentscope-ai/agentscope-java/issues/4632",
-          "createdAt": "2026-12-04T16:40:28Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Make web addresses in expense comments clickable",
-          "url": "https://github.com/oss-apps/split-pro/issues/836",
-          "createdAt": "2026-12-04T12:38:25Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: generate random password on upload in the web UI",
-          "url": "https://github.com/ErugoOSS/Erugo/issues/330",
-          "createdAt": "2026-12-04T09:29:14Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-software-wish-about",
-      "title": "Future of Software Is Open Source",
-      "summary": "I wish I could have this kind of optimism about this, I really do, but I feel that the future of software will be Services as a Software Substitute (or SaaSS for short)[0], which is a process that has already been happening for years, but AI will exacerbate the process. Like, if",
+      "id": "emerging-all-been-software",
+      "title": "Feedback, Bug Reports and Feature Suggestions",
+      "summary": "First of all, really great project, I've been looking for software like this for a long time. Overall it works really well. The UI is intuitive, the workflow is straightforward, and the exports work as expected. After spending some time with it, I noticed a few bugs, some usabili",
       "score": 57,
       "scoreComponents": {
         "base": 28,
@@ -101,21 +13,21 @@
         "engagement": 7
       },
       "requests": 2,
-      "latestSignal": "2026-12-04T09:42:04Z",
+      "latestSignal": "2026-12-05T11:40:20Z",
       "keywords": [
+        "all",
+        "been",
         "software",
-        "wish",
-        "about",
-        "but",
-        "feel"
+        "like",
+        "work"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
-          "source": "Hacker News",
-          "label": "Future of Software Is Open Source",
-          "url": "https://news.ycombinator.com/item?id=50757204",
-          "createdAt": "2026-12-04T09:42:04Z"
+          "source": "GitHub",
+          "label": "Feedback, Bug Reports and Feature Suggestions",
+          "url": "https://github.com/holdenitdown/Disc-Forge-Studio/issues/1",
+          "createdAt": "2026-12-05T11:40:20Z"
         },
         {
           "source": "GitHub",
@@ -126,9 +38,9 @@
       ]
     },
     {
-      "id": "emerging-feature-request-import",
-      "title": "[FEATURE REQUEST] Import data from Musicolet",
-      "summary": "### what's bugging you Musicolet lets you export your listening data as a CSV file, I'd love to have a feature to import that file to have my years of listening history in Namida. I tried using the multiple files Musicolet lets you export (most listened songs, most listened artis",
+      "id": "emerging-support-feature-request",
+      "title": "[Enhancement] Support more log levels than debug and error",
+      "summary": "> [!NOTE] > This issue was drafted by an AI coding assistant. > Assisted-by: Claude:claude-fable-5-2 ### Is your feature request related to a problem? Please describe. LibreBooking only has two log levels. The `Log` class (`lib/Common/Logging/Log.php`) exposes `Log::Debug()` and",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -136,34 +48,34 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-04T16:44:19Z",
+      "latestSignal": "2026-12-05T17:00:31Z",
       "keywords": [
+        "support",
         "feature",
         "request",
-        "import",
-        "export",
-        "file"
+        "related",
+        "problem"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEATURE REQUEST] Import data from Musicolet",
-          "url": "https://github.com/namidaco/namida/issues/1469",
-          "createdAt": "2026-12-04T16:44:19Z"
+          "label": "[Enhancement] Support more log levels than debug and error",
+          "url": "https://github.com/LibreBooking/librebooking/issues/2110",
+          "createdAt": "2026-12-05T17:00:31Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request - Backup, import and export.",
-          "url": "https://github.com/simplifymy-app/gallery/issues/45",
-          "createdAt": "2026-12-04T16:40:10Z"
+          "label": "[IDEA]:Feature request: Add in-app language settings / Simplified Chinese support",
+          "url": "https://github.com/ProfessorQuantumUniverse/reReminder/issues/28",
+          "createdAt": "2026-12-05T16:48:52Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-device",
-      "title": "Feature Request",
-      "summary": "Backup and Restore with device sync with bitchord mobile app just like the mobile app syncs across devices I just switched to bitchord, y'all are doing an amazing work keeping this project alive, the only thing stopping me from completely switching is stats sync. hope you will ad",
+      "id": "emerging-feature-request-home",
+      "title": "A very tiny feature request/suggestion",
+      "summary": "the Notes by default on the home screen is nice for short note. - can there be a feature which can link that particular (notes) icon to any app ( so i can just connect my notes app to it ) - totally understandable if it goes against the philosophy of the system | awesome work her",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -171,62 +83,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-04T16:42:50Z",
+      "latestSignal": "2026-12-05T16:55:28Z",
       "keywords": [
         "feature",
         "request",
-        "device",
+        "home",
         "app",
-        "across"
+        "just"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature Request",
-          "url": "https://github.com/Bntagaaa/BitChord-Desktop-Revived/issues/251",
-          "createdAt": "2026-12-04T16:42:50Z"
+          "label": "A very tiny feature request/suggestion",
+          "url": "https://github.com/Medvedev91/timeto.me/issues/309",
+          "createdAt": "2026-12-05T16:55:28Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: External Progress Syncing Support",
-          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
-          "createdAt": "2026-08-16T02:34:17Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-rustyfiles",
-      "title": "Feature request: Rustyfiles system Settings menu for shell mode",
-      "summary": "Nice to have: A Rustyfiles equivalent to the Windows Settings menu, separate from the existing Rustyfiles app preferences. A central place for common system settings would make rustyfiles feel more complete. ### rustyfiles version rustyfiles 1.1.1 · 6037487 · 04.12.2026 16:30",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-04T16:39:16Z",
-      "keywords": [
-        "feature",
-        "request",
-        "rustyfiles",
-        "shell",
-        "mode"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: Rustyfiles system Settings menu for shell mode",
-          "url": "https://github.com/gelenmedya/rustyfiles/issues/1098",
-          "createdAt": "2026-12-04T16:39:16Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Rustyfiles Task Manager equivalent for shell mode",
-          "url": "https://github.com/gelenmedya/rustyfiles/issues/1096",
-          "createdAt": "2026-12-04T16:39:11Z"
+          "label": "[feature request] make arc into a launcher?",
+          "url": "https://github.com/ysosrs123/NuvioTV-Fork/issues/201",
+          "createdAt": "2026-12-05T16:38:14Z"
         }
       ]
     }

@@ -1,23 +1,611 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:59:42.074Z",
-  "input": 249,
-  "accepted": 31,
-  "rejected": 218,
+  "generatedAt": "2026-12-05T17:13:07.003Z",
+  "input": 259,
+  "accepted": 35,
+  "rejected": 224,
   "reasons": {
-    "low-request-intent": 218,
-    "title-too-short": 1,
-    "duplicate-evidence": 1
+    "low-request-intent": 223,
+    "title-too-short": 3
   },
   "items": [
     {
-      "id": "hn-50763460",
+      "id": "hn-50775490",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50763444",
+      "id": "hn-50775479",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775419",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775418",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775393",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775389",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775370",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775353",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775342",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775326",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775223",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775222",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775156",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50775081",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774988",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774902",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774888",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774869",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774836",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774765",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774718",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774529",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774418",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774269",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774262",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774239",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774221",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774197",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774104",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50774087",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773976",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773768",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773652",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773645",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773512",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773504",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773479",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773396",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773355",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773304",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773284",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773236",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773182",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50773056",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772908",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772780",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772720",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772499",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772496",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772483",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772451",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772356",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772353",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772337",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772213",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772182",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50772028",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50771681",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50771580",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50771404",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50771380",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50771213",
+      "reasons": [
+        "title-too-short",
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50771037",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50770749",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50770420",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50770406",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50770324",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50770282",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50770016",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50769832",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50769706",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50769097",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768864",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768829",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768780",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768759",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768624",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768620",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768589",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768551",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50768287",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50767961",
+      "reasons": [
+        "title-too-short"
+      ]
+    },
+    {
+      "id": "hn-50767728",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50767704",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50767121",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50767080",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50766978",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50766939",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50766861",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50766676",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50766543",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50766440",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50765722",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50765512",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50765489",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50765379",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50765265",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50765140",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50764206",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50763837",
       "reasons": [
         "low-request-intent"
       ]
@@ -29,175 +617,13 @@
       ]
     },
     {
-      "id": "hn-50763371",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50763313",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50763296",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50763257",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50763227",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50763167",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50763157",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762939",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762918",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762807",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762806",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762797",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762656",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762631",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762629",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50762612",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762603",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762565",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762558",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762544",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762520",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762448",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762423",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762338",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762231",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762127",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50762021",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761986",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761947",
       "reasons": [
         "low-request-intent"
       ]
@@ -216,55 +642,7 @@
       ]
     },
     {
-      "id": "hn-50761925",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761857",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761819",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761797",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761782",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50761708",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761699",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761690",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761646",
       "reasons": [
         "low-request-intent"
       ]
@@ -276,85 +654,7 @@
       ]
     },
     {
-      "id": "hn-50761570",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761567",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50761566",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761536",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761505",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761427",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761382",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761134",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50761069",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760971",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760959",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760894",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760806",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760779",
       "reasons": [
         "low-request-intent"
       ]
@@ -378,42 +678,6 @@
       ]
     },
     {
-      "id": "hn-50760417",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760381",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760356",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760304",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760272",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50760122",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50760036",
       "reasons": [
         "low-request-intent"
@@ -421,48 +685,6 @@
     },
     {
       "id": "hn-50759994",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759946",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759921",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759893",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759849",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759636",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759545",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759507",
       "reasons": [
         "low-request-intent"
       ]
@@ -480,19 +702,7 @@
       ]
     },
     {
-      "id": "hn-50759041",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50759033",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50759022",
       "reasons": [
         "low-request-intent"
       ]
@@ -504,16 +714,9 @@
       ]
     },
     {
-      "id": "hn-50758695",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50758478",
       "reasons": [
-        "low-request-intent",
-        "duplicate-evidence"
+        "low-request-intent"
       ]
     },
     {
@@ -542,6 +745,12 @@
     },
     {
       "id": "hn-50751479",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50751471",
       "reasons": [
         "low-request-intent"
       ]
@@ -589,13 +798,13 @@
       ]
     },
     {
-      "id": "hn-50747535",
+      "id": "hn-50747123",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50747123",
+      "id": "hn-50746858",
       "reasons": [
         "low-request-intent"
       ]
@@ -619,7 +828,31 @@
       ]
     },
     {
+      "id": "hn-50744562",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50744178",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50744092",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
       "id": "hn-50743003",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50742259",
       "reasons": [
         "low-request-intent"
       ]
@@ -637,7 +870,7 @@
       ]
     },
     {
-      "id": "hn-50739139",
+      "id": "hn-50740545",
       "reasons": [
         "low-request-intent"
       ]
@@ -655,12 +888,6 @@
       ]
     },
     {
-      "id": "hn-50735725",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50735454",
       "reasons": [
         "low-request-intent"
@@ -673,37 +900,13 @@
       ]
     },
     {
-      "id": "hn-50733471",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50733032",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50731291",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50731263",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50730767",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50730306",
+      "reasons": [
+        "low-request-intent"
+      ]
+    },
+    {
+      "id": "hn-50729554",
       "reasons": [
         "low-request-intent"
       ]
@@ -733,12 +936,6 @@
       ]
     },
     {
-      "id": "hn-50724697",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50723971",
       "reasons": [
         "low-request-intent"
@@ -751,97 +948,13 @@
       ]
     },
     {
-      "id": "hn-50721576",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50720619",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50719753",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50717606",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50717511",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50716948",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50716724",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50716667",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50716626",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50716606",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50716422",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50716004",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50715708",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
       "id": "hn-50715415",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50714982",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "hn-50714404",
       "reasons": [
         "low-request-intent"
       ]
@@ -865,295 +978,223 @@
       ]
     },
     {
-      "id": "hn-50690208",
+      "id": "github-6814804663",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50688688",
+      "id": "github-6814801627",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50687875",
+      "id": "github-6814785532",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50684981",
+      "id": "github-6814741104",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50664795",
+      "id": "github-6814729307",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50661248",
+      "id": "github-6814674850",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50657957",
+      "id": "github-6814670664",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50656106",
+      "id": "github-6814669994",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50651470",
+      "id": "github-6814650392",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "hn-50645873",
+      "id": "github-6814610174",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6797106959",
+      "id": "github-6814482758",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6797043368",
+      "id": "github-6814396583",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6797035943",
+      "id": "github-6814352220",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6797012392",
+      "id": "github-6814352225",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796959818",
+      "id": "github-6814347929",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796905494",
+      "id": "github-6814328232",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796858361",
+      "id": "github-6814286694",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796855608",
+      "id": "github-6813787907",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796852994",
+      "id": "github-6813645358",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796846412",
+      "id": "github-6813509863",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796846265",
+      "id": "github-6813076954",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796843303",
+      "id": "github-6813038695",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796840567",
+      "id": "github-6812567287",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796839772",
+      "id": "github-6812148429",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796821695",
+      "id": "github-6812032564",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796791898",
+      "id": "github-6812020511",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796789890",
+      "id": "github-6811685339",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796763182",
+      "id": "github-6811644000",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796753914",
+      "id": "github-6810594883",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796748428",
+      "id": "github-6809999355",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796693394",
+      "id": "github-6809621261",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796692427",
+      "id": "github-6809520937",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6796579229",
+      "id": "github-6809263772",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6795453146",
+      "id": "github-6809234922",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6794283404",
+      "id": "github-6809067270",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6792953328",
+      "id": "github-6808639226",
       "reasons": [
         "low-request-intent"
       ]
     },
     {
-      "id": "github-6792118095",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6791625821",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6791362425",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6791062936",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6790756074",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6789911761",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6789881970",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6788881994",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6788764090",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6788338074",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6787913264",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6787675479",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-6787078369",
+      "id": "github-6799654770",
       "reasons": [
         "low-request-intent"
       ]
@@ -1310,12 +1351,6 @@
     },
     {
       "id": "github-4692171388",
-      "reasons": [
-        "low-request-intent"
-      ]
-    },
-    {
-      "id": "github-4655522766",
       "reasons": [
         "low-request-intent"
       ]

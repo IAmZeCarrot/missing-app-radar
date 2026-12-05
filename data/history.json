@@ -2,29 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-04",
-      "clusters": 3,
-      "requests": 9,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-useful-feature-request",
-          "score": 75,
-          "requests": 3
-        },
-        {
-          "id": "emerging-feature-request-checklist",
-          "score": 61,
-          "requests": 3
-        },
-        {
-          "id": "emerging-feature-request-related",
-          "score": 61,
-          "requests": 3
-        }
-      ]
-    },
-    {
       "date": "2026-09-05",
       "clusters": 5,
       "requests": 17,
@@ -2251,6 +2228,29 @@
         },
         {
           "id": "emerging-feature-request-device",
+          "score": 50,
+          "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "clusters": 3,
+      "requests": 6,
+      "sources": 1,
+      "topClusters": [
+        {
+          "id": "emerging-all-been-software",
+          "score": 57,
+          "requests": 2
+        },
+        {
+          "id": "emerging-support-feature-request",
+          "score": 50,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-home",
           "score": 50,
           "requests": 2
         }
