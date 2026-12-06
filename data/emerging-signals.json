@@ -1,109 +1,116 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T17:13:07.003Z",
+  "generatedAt": "2026-12-06T17:08:53.257Z",
   "clusters": [
     {
-      "id": "emerging-all-been-software",
-      "title": "Feedback, Bug Reports and Feature Suggestions",
-      "summary": "First of all, really great project, I've been looking for software like this for a long time. Overall it works really well. The UI is intuitive, the workflow is straightforward, and the exports work as expected. After spending some time with it, I noticed a few bugs, some usabili",
-      "score": 57,
+      "id": "emerging-feature-request-add",
+      "title": "[Feature request] Kindly add Clipboard Enhancements patch",
+      "summary": "Kindly add [Clipboard Enhancements](https://morphe-patches.software/?app=com.google.android.inputmethod.latin&patch=clipboard+enhancements) patch similar to [Gboard-patches](https://github.com/jasonwu1994/Gboard-patches) ### Clipboard Enhancements patch items (not all from [Gboar",
+      "score": 75,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
-        "engagement": 7
+        "volume": 33,
+        "engagement": 14
       },
-      "requests": 2,
-      "latestSignal": "2026-12-05T11:40:20Z",
+      "requests": 3,
+      "latestSignal": "2026-12-06T16:52:58Z",
       "keywords": [
+        "feature",
+        "request",
+        "add",
         "all",
-        "been",
-        "software",
-        "like",
-        "work"
+        "not"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feedback, Bug Reports and Feature Suggestions",
-          "url": "https://github.com/holdenitdown/Disc-Forge-Studio/issues/1",
-          "createdAt": "2026-12-05T11:40:20Z"
+          "label": "[Feature request] Kindly add Clipboard Enhancements patch",
+          "url": "https://github.com/Akshayykadam/PixelBoard/issues/233",
+          "createdAt": "2026-12-06T16:52:58Z"
         },
         {
           "source": "GitHub",
-          "label": "can't get this whole thing to work on windows via virtualbox..",
-          "url": "https://github.com/hannahbee91/nuxbt/issues/76",
-          "createdAt": "2026-09-05T05:04:54Z"
+          "label": "fr : [Android] Add \"Select All\" and \"Invert Selection\" buttons for Media selection to support Accessibility Mode",
+          "url": "https://github.com/localsend/localsend/issues/3823",
+          "createdAt": "2026-12-06T16:51:12Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Make the catalog available for other developers to use",
+          "url": "https://github.com/elripalda/RecompLauncher/issues/1118",
+          "createdAt": "2026-12-06T12:29:48Z"
         }
       ]
     },
     {
-      "id": "emerging-support-feature-request",
-      "title": "[Enhancement] Support more log levels than debug and error",
-      "summary": "> [!NOTE] > This issue was drafted by an AI coding assistant. > Assisted-by: Claude:claude-fable-5-2 ### Is your feature request related to a problem? Please describe. LibreBooking only has two log levels. The `Log` class (`lib/Common/Logging/Log.php`) exposes `Log::Debug()` and",
-      "score": 50,
+      "id": "emerging-feature-request-related",
+      "title": "Limit maps to Miagao with a bounds constant",
+      "summary": "**Is your feature request related to a problem? Please describe.** Every map uses the shared `Map` in `apps/web/src/components/map.tsx`, which sets a center (`DEFAULT_CENTER`) and zoom but no bounds. Users can pan and zoom anywhere in the world, so it's easy to lose Miagao or pic",
+      "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
+        "volume": 44,
         "engagement": 0
       },
-      "requests": 2,
-      "latestSignal": "2026-12-05T17:00:31Z",
+      "requests": 8,
+      "latestSignal": "2026-12-06T17:08:30Z",
       "keywords": [
-        "support",
         "feature",
         "request",
         "related",
-        "problem"
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Enhancement] Support more log levels than debug and error",
-          "url": "https://github.com/LibreBooking/librebooking/issues/2110",
-          "createdAt": "2026-12-05T17:00:31Z"
+          "label": "Limit maps to Miagao with a bounds constant",
+          "url": "https://github.com/sleeping-angels/migo/issues/225",
+          "createdAt": "2026-12-06T17:08:30Z"
         },
         {
           "source": "GitHub",
-          "label": "[IDEA]:Feature request: Add in-app language settings / Simplified Chinese support",
-          "url": "https://github.com/ProfessorQuantumUniverse/reReminder/issues/28",
-          "createdAt": "2026-12-05T16:48:52Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-home",
-      "title": "A very tiny feature request/suggestion",
-      "summary": "the Notes by default on the home screen is nice for short note. - can there be a feature which can link that particular (notes) icon to any app ( so i can just connect my notes app to it ) - totally understandable if it goes against the philosophy of the system | awesome work her",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-05T16:55:28Z",
-      "keywords": [
-        "feature",
-        "request",
-        "home",
-        "app",
-        "just"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "A very tiny feature request/suggestion",
-          "url": "https://github.com/Medvedev91/timeto.me/issues/309",
-          "createdAt": "2026-12-05T16:55:28Z"
+          "label": "Restore and scheduled backups",
+          "url": "https://github.com/openinvento/openinvento/issues/226",
+          "createdAt": "2026-12-06T16:44:12Z"
         },
         {
           "source": "GitHub",
-          "label": "[feature request] make arc into a launcher?",
-          "url": "https://github.com/ysosrs123/NuvioTV-Fork/issues/201",
-          "createdAt": "2026-12-05T16:38:14Z"
+          "label": "Loans: reservations, calendar and kits",
+          "url": "https://github.com/openinvento/openinvento/issues/224",
+          "createdAt": "2026-12-06T16:44:10Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Shopping list from low stock",
+          "url": "https://github.com/openinvento/openinvento/issues/223",
+          "createdAt": "2026-12-06T16:44:09Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Stocktake: check an area by scanning",
+          "url": "https://github.com/openinvento/openinvento/issues/221",
+          "createdAt": "2026-12-06T16:44:07Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Maintenance log with recurring intervals",
+          "url": "https://github.com/openinvento/openinvento/issues/220",
+          "createdAt": "2026-12-06T16:44:06Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Purchase details and inventory value",
+          "url": "https://github.com/openinvento/openinvento/issues/216",
+          "createdAt": "2026-12-06T16:44:01Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Send notifications outside the app (email, ntfy, Matrix, webhooks)",
+          "url": "https://github.com/openinvento/openinvento/issues/215",
+          "createdAt": "2026-12-06T16:44:00Z"
         }
       ]
     }
