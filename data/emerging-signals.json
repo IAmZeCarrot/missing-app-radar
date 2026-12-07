@@ -1,60 +1,19 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T17:08:53.257Z",
+  "generatedAt": "2026-12-07T21:53:07.740Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-add",
-      "title": "[Feature request] Kindly add Clipboard Enhancements patch",
-      "summary": "Kindly add [Clipboard Enhancements](https://morphe-patches.software/?app=com.google.android.inputmethod.latin&patch=clipboard+enhancements) patch similar to [Gboard-patches](https://github.com/jasonwu1994/Gboard-patches) ### Clipboard Enhancements patch items (not all from [Gboar",
-      "score": 75,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 14
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-06T16:52:58Z",
-      "keywords": [
-        "feature",
-        "request",
-        "add",
-        "all",
-        "not"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature request] Kindly add Clipboard Enhancements patch",
-          "url": "https://github.com/Akshayykadam/PixelBoard/issues/233",
-          "createdAt": "2026-12-06T16:52:58Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "fr : [Android] Add \"Select All\" and \"Invert Selection\" buttons for Media selection to support Accessibility Mode",
-          "url": "https://github.com/localsend/localsend/issues/3823",
-          "createdAt": "2026-12-06T16:51:12Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Make the catalog available for other developers to use",
-          "url": "https://github.com/elripalda/RecompLauncher/issues/1118",
-          "createdAt": "2026-12-06T12:29:48Z"
-        }
-      ]
-    },
-    {
       "id": "emerging-feature-request-related",
-      "title": "Limit maps to Miagao with a bounds constant",
-      "summary": "**Is your feature request related to a problem? Please describe.** Every map uses the shared `Map` in `apps/web/src/components/map.tsx`, which sets a center (`DEFAULT_CENTER`) and zoom but no bounds. Users can pan and zoom anywhere in the world, so it's easy to lose Miagao or pic",
-      "score": 72,
+      "title": "Android: pass AutomationProperties.HeadingLevel and LiveSetting on to TalkBack",
+      "summary": "### Is your feature request related to a problem? Please describe. On Android, `AutomationProperties.HeadingLevel` and `AutomationProperties.LiveSetting` have no effect. TalkBack cannot move from heading to heading, and a control marked as a live region is not announced when it c",
+      "score": 88,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
-        "engagement": 0
+        "engagement": 16
       },
-      "requests": 8,
-      "latestSignal": "2026-12-06T17:08:30Z",
+      "requests": 6,
+      "latestSignal": "2026-12-07T21:52:37Z",
       "keywords": [
         "feature",
         "request",
@@ -66,51 +25,115 @@
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Limit maps to Miagao with a bounds constant",
-          "url": "https://github.com/sleeping-angels/migo/issues/225",
-          "createdAt": "2026-12-06T17:08:30Z"
+          "label": "Android: pass AutomationProperties.HeadingLevel and LiveSetting on to TalkBack",
+          "url": "https://github.com/AvaloniaUI/Avalonia/issues/23142",
+          "createdAt": "2026-12-07T21:52:37Z"
         },
         {
           "source": "GitHub",
-          "label": "Restore and scheduled backups",
-          "url": "https://github.com/openinvento/openinvento/issues/226",
-          "createdAt": "2026-12-06T16:44:12Z"
+          "label": "Android: let an app disable the back callback so predictive back-to-home can play",
+          "url": "https://github.com/AvaloniaUI/Avalonia/issues/23141",
+          "createdAt": "2026-12-07T21:52:36Z"
         },
         {
           "source": "GitHub",
-          "label": "Loans: reservations, calendar and kits",
-          "url": "https://github.com/openinvento/openinvento/issues/224",
-          "createdAt": "2026-12-06T16:44:10Z"
+          "label": "[Feature Request] Add SABnzbd as an Application (sync Usenet indexers to SABnzbd)",
+          "url": "https://github.com/Prowlarr/Prowlarr/issues/2948",
+          "createdAt": "2026-12-07T21:03:18Z"
         },
         {
           "source": "GitHub",
-          "label": "Shopping list from low stock",
-          "url": "https://github.com/openinvento/openinvento/issues/223",
-          "createdAt": "2026-12-06T16:44:09Z"
+          "label": "Time picker: option to carry minute/second overflow into the next unit",
+          "url": "https://github.com/Vuepic/vue-datepicker/issues/1323",
+          "createdAt": "2026-12-07T20:58:44Z"
         },
         {
           "source": "GitHub",
-          "label": "Stocktake: check an area by scanning",
-          "url": "https://github.com/openinvento/openinvento/issues/221",
-          "createdAt": "2026-12-06T16:44:07Z"
+          "label": "Let a Server Card point to a sandbox remote for evaluation",
+          "url": "https://github.com/modelcontextprotocol/ext-server-card/issues/60",
+          "createdAt": "2026-12-07T20:58:43Z"
         },
         {
           "source": "GitHub",
-          "label": "Maintenance log with recurring intervals",
-          "url": "https://github.com/openinvento/openinvento/issues/220",
-          "createdAt": "2026-12-06T16:44:06Z"
+          "label": "Metadata time travel",
+          "url": "https://github.com/amazon-mq/rabbitmq-stream-s3/issues/394",
+          "createdAt": "2026-12-07T16:15:52Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-show-all-user",
+      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "summary": "We all know searching the messages app on macOS is a frustrating experience. Looking for a link that was sent 3 months ago? Or wish you could bookmark a message? Impossible. Messages is 14 years old and is central to user&#x27;s lives in the Apple ecosystem as almost all iPhone&#",
+      "score": 84,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 23
+      },
+      "requests": 3,
+      "latestSignal": "2026-12-07T20:52:42Z",
+      "keywords": [
+        "show",
+        "all",
+        "user",
+        "x27",
+        "app"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Show HN: The missing search feature for Messages that Apple refuses to build",
+          "url": "https://news.ycombinator.com/item?id=50800511",
+          "createdAt": "2026-12-07T20:52:42Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
+          "url": "https://news.ycombinator.com/item?id=50797908",
+          "createdAt": "2026-12-07T17:31:20Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Agum – A Good User Messenger",
+          "url": "https://news.ycombinator.com/item?id=50789218",
+          "createdAt": "2026-12-06T23:57:47Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-searched",
+      "title": "[Feature Request]",
+      "summary": "### 작성 전 확인 / Before you file - [x] 열린 이슈와 닫힌 이슈를 검색했고, 아직 제안되지 않았습니다. / I searched the open and closed issues and this isn't requested yet. ### 어떤 화면에 대한 제안인가요? / Which look is this for? 둘 다 / Both ### 원하는 기능과 이유 / What you'd like, and why Would be cool to have an option to chan",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-07T21:40:05Z",
+      "keywords": [
+        "feature",
+        "request",
+        "searched",
+        "requested",
+        "yet"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature Request]",
+          "url": "https://github.com/oneulddu/Retrine/issues/141",
+          "createdAt": "2026-12-07T21:40:05Z"
         },
         {
           "source": "GitHub",
-          "label": "Purchase details and inventory value",
-          "url": "https://github.com/openinvento/openinvento/issues/216",
-          "createdAt": "2026-12-06T16:44:01Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Send notifications outside the app (email, ntfy, Matrix, webhooks)",
-          "url": "https://github.com/openinvento/openinvento/issues/215",
-          "createdAt": "2026-12-06T16:44:00Z"
+          "label": "[FEATURE] MCP servers are all spawned at session start, no way to make one start only when it's needed",
+          "url": "https://github.com/anthropics/claude-code/issues/114970",
+          "createdAt": "2026-12-07T21:14:48Z"
         }
       ]
     }
