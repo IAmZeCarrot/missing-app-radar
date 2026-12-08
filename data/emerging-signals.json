@@ -1,111 +1,93 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T21:53:07.740Z",
+  "generatedAt": "2026-12-08T20:26:17.007Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "Android: pass AutomationProperties.HeadingLevel and LiveSetting on to TalkBack",
-      "summary": "### Is your feature request related to a problem? Please describe. On Android, `AutomationProperties.HeadingLevel` and `AutomationProperties.LiveSetting` have no effect. TalkBack cannot move from heading to heading, and a control marked as a live region is not announced when it c",
-      "score": 88,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 44,
-        "engagement": 16
-      },
-      "requests": 6,
-      "latestSignal": "2026-12-07T21:52:37Z",
-      "keywords": [
-        "feature",
-        "request",
-        "related",
-        "problem",
-        "please"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Android: pass AutomationProperties.HeadingLevel and LiveSetting on to TalkBack",
-          "url": "https://github.com/AvaloniaUI/Avalonia/issues/23142",
-          "createdAt": "2026-12-07T21:52:37Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Android: let an app disable the back callback so predictive back-to-home can play",
-          "url": "https://github.com/AvaloniaUI/Avalonia/issues/23141",
-          "createdAt": "2026-12-07T21:52:36Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Add SABnzbd as an Application (sync Usenet indexers to SABnzbd)",
-          "url": "https://github.com/Prowlarr/Prowlarr/issues/2948",
-          "createdAt": "2026-12-07T21:03:18Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Time picker: option to carry minute/second overflow into the next unit",
-          "url": "https://github.com/Vuepic/vue-datepicker/issues/1323",
-          "createdAt": "2026-12-07T20:58:44Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Let a Server Card point to a sandbox remote for evaluation",
-          "url": "https://github.com/modelcontextprotocol/ext-server-card/issues/60",
-          "createdAt": "2026-12-07T20:58:43Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Metadata time travel",
-          "url": "https://github.com/amazon-mq/rabbitmq-stream-s3/issues/394",
-          "createdAt": "2026-12-07T16:15:52Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-show-all-user",
-      "title": "Show HN: The missing search feature for Messages that Apple refuses to build",
-      "summary": "We all know searching the messages app on macOS is a frustrating experience. Looking for a link that was sent 3 months ago? Or wish you could bookmark a message? Impossible. Messages is 14 years old and is central to user&#x27;s lives in the Apple ecosystem as almost all iPhone&#",
-      "score": 84,
+      "id": "emerging-feature-request-chamfer",
+      "title": "Feature request: Fillet and Chamfer – Setback distance per corner",
+      "summary": "## Problem (MitCad 0.84.0, Windows) Where three or more rounded or bevelled edges meet, MitCad can stop them short of the vertex and close the corner with a patch. How far from the vertex they stop (the setback) is always computed, never set: - **Fillet, Corner Type Setback:** 1.",
+      "score": 61,
       "scoreComponents": {
         "base": 28,
         "volume": 33,
-        "engagement": 23
+        "engagement": 0
       },
       "requests": 3,
-      "latestSignal": "2026-12-07T20:52:42Z",
+      "latestSignal": "2026-12-08T20:16:31Z",
       "keywords": [
-        "show",
-        "all",
-        "user",
-        "x27",
-        "app"
+        "feature",
+        "request",
+        "chamfer",
+        "corner",
+        "problem"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
-          "source": "Hacker News",
-          "label": "Show HN: The missing search feature for Messages that Apple refuses to build",
-          "url": "https://news.ycombinator.com/item?id=50800511",
-          "createdAt": "2026-12-07T20:52:42Z"
+          "source": "GitHub",
+          "label": "Feature request: Fillet and Chamfer – Setback distance per corner",
+          "url": "https://github.com/mitcad/Mitcad/issues/1364",
+          "createdAt": "2026-12-08T20:16:31Z"
         },
         {
-          "source": "Hacker News",
-          "label": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
-          "url": "https://news.ycombinator.com/item?id=50797908",
-          "createdAt": "2026-12-07T17:31:20Z"
+          "source": "GitHub",
+          "label": "Feature request: Chamfer – Vertex chamfer at three-edge corners",
+          "url": "https://github.com/mitcad/Mitcad/issues/1363",
+          "createdAt": "2026-12-08T20:15:00Z"
         },
         {
-          "source": "Hacker News",
-          "label": "Show HN: Agum – A Good User Messenger",
-          "url": "https://news.ycombinator.com/item?id=50789218",
-          "createdAt": "2026-12-06T23:57:47Z"
+          "source": "GitHub",
+          "label": "Feature request: Sketch – Chamfer by corner points and several corners at once",
+          "url": "https://github.com/mitcad/Mitcad/issues/1362",
+          "createdAt": "2026-12-08T20:13:59Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-searched",
-      "title": "[Feature Request]",
-      "summary": "### 작성 전 확인 / Before you file - [x] 열린 이슈와 닫힌 이슈를 검색했고, 아직 제안되지 않았습니다. / I searched the open and closed issues and this isn't requested yet. ### 어떤 화면에 대한 제안인가요? / Which look is this for? 둘 다 / Both ### 원하는 기능과 이유 / What you'd like, and why Would be cool to have an option to chan",
+      "id": "emerging-feature-there-way",
+      "title": "Add WebAPI commands to delete or overwrite an existing show",
+      "summary": "### Describe the feature Currently, there is no way to delete an existing show or overwrite it when creating/importing a new one via the WebAPI It would be useful to add API support for deleting shows and optionally overwriting existing ones ### Use case When automatically syncin",
+      "score": 61,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 0
+      },
+      "requests": 3,
+      "latestSignal": "2026-12-08T19:37:21Z",
+      "keywords": [
+        "feature",
+        "there",
+        "way",
+        "support",
+        "existing"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Add WebAPI commands to delete or overwrite an existing show",
+          "url": "https://github.com/ChurchApps/FreeShow/issues/4117",
+          "createdAt": "2026-12-08T19:37:21Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[FEAT] Support for pass and gopass password managers",
+          "url": "https://github.com/AChep/keyguard-app/issues/1739",
+          "createdAt": "2026-12-08T14:30:33Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: External Progress Syncing Support",
+          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
+          "createdAt": "2026-08-16T02:34:17Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-please-add-feature",
+      "title": "Please add extended bolus option in open & closed loop",
+      "summary": "## Is your feature request related to a problem? No There is no option in open loop for an extended bolus feature. This is quite needed and big feature lacking while in open loop. I’ve tried the manual bolus option but then it stops the real basal I need thats in the therapy sett",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -113,27 +95,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-07T21:40:05Z",
+      "latestSignal": "2026-12-08T20:19:27Z",
       "keywords": [
+        "please",
+        "add",
         "feature",
         "request",
-        "searched",
-        "requested",
-        "yet"
+        "related"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request]",
-          "url": "https://github.com/oneulddu/Retrine/issues/141",
-          "createdAt": "2026-12-07T21:40:05Z"
+          "label": "Please add extended bolus option in open & closed loop",
+          "url": "https://github.com/nightscout/Trio/issues/1862",
+          "createdAt": "2026-12-08T20:19:27Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE] MCP servers are all spawned at session start, no way to make one start only when it's needed",
-          "url": "https://github.com/anthropics/claude-code/issues/114970",
-          "createdAt": "2026-12-07T21:14:48Z"
+          "label": "Add '--deps' to 'kcl vet' to resolve the dependencies declared in kcl.mod",
+          "url": "https://github.com/kcl-lang/cli/issues/427",
+          "createdAt": "2026-12-08T19:48:47Z"
         }
       ]
     }
