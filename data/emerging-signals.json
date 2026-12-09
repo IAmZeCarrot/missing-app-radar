@@ -1,93 +1,58 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T20:26:17.007Z",
+  "generatedAt": "2026-12-09T23:27:10.587Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-chamfer",
-      "title": "Feature request: Fillet and Chamfer – Setback distance per corner",
-      "summary": "## Problem (MitCad 0.84.0, Windows) Where three or more rounded or bevelled edges meet, MitCad can stop them short of the vertex and close the corner with a patch. How far from the vertex they stop (the setback) is always computed, never set: - **Fillet, Corner Type Setback:** 1.",
-      "score": 61,
+      "id": "emerging-feature-request-app",
+      "title": "[Feature Request] add openbeacon to available apps",
+      "summary": "OpenBeacon is a family location sharing app for Android. It encrypts your location on your phone, so the people in your group can see it and the server can't. > Encrypted on your phone - The server stores your location and can't read it. > Never sold - We don't sell your data, an",
+      "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 33,
+        "volume": 44,
         "engagement": 0
       },
-      "requests": 3,
-      "latestSignal": "2026-12-08T20:16:31Z",
+      "requests": 4,
+      "latestSignal": "2026-12-09T23:20:53Z",
       "keywords": [
         "feature",
         "request",
-        "chamfer",
-        "corner",
-        "problem"
+        "app",
+        "add",
+        "available"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: Fillet and Chamfer – Setback distance per corner",
-          "url": "https://github.com/mitcad/Mitcad/issues/1364",
-          "createdAt": "2026-12-08T20:16:31Z"
+          "label": "[Feature Request] add openbeacon to available apps",
+          "url": "https://github.com/GhostWriters/DockSTARTer-Templates/issues/220",
+          "createdAt": "2026-12-09T23:20:53Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Chamfer – Vertex chamfer at three-edge corners",
-          "url": "https://github.com/mitcad/Mitcad/issues/1363",
-          "createdAt": "2026-12-08T20:15:00Z"
+          "label": "[Feature Request] Add traccar to app list",
+          "url": "https://github.com/GhostWriters/DockSTARTer-Templates/issues/219",
+          "createdAt": "2026-12-09T23:15:22Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Sketch – Chamfer by corner points and several corners at once",
-          "url": "https://github.com/mitcad/Mitcad/issues/1362",
-          "createdAt": "2026-12-08T20:13:59Z"
+          "label": "[Feature Request] Default Autosave",
+          "url": "https://github.com/OpenAEC-Foundation/open-planner-studio/issues/1676",
+          "createdAt": "2026-12-09T22:19:39Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: Coarse battery tracking for MX Master 3 (estimate % between reported levels)",
+          "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/issues/4291",
+          "createdAt": "2026-12-09T22:10:38Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-there-way",
-      "title": "Add WebAPI commands to delete or overwrite an existing show",
-      "summary": "### Describe the feature Currently, there is no way to delete an existing show or overwrite it when creating/importing a new one via the WebAPI It would be useful to add API support for deleting shows and optionally overwriting existing ones ### Use case When automatically syncin",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 0
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-08T19:37:21Z",
-      "keywords": [
-        "feature",
-        "there",
-        "way",
-        "support",
-        "existing"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Add WebAPI commands to delete or overwrite an existing show",
-          "url": "https://github.com/ChurchApps/FreeShow/issues/4117",
-          "createdAt": "2026-12-08T19:37:21Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEAT] Support for pass and gopass password managers",
-          "url": "https://github.com/AChep/keyguard-app/issues/1739",
-          "createdAt": "2026-12-08T14:30:33Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: External Progress Syncing Support",
-          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
-          "createdAt": "2026-08-16T02:34:17Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-please-add-feature",
-      "title": "Please add extended bolus option in open & closed loop",
-      "summary": "## Is your feature request related to a problem? No There is no option in open loop for an extended bolus feature. This is quite needed and big feature lacking while in open loop. I’ve tried the manual bolus option but then it stops the real basal I need thats in the therapy sett",
+      "id": "emerging-feature-frigate-camera",
+      "title": "[Feature] Use reduced-quality video (Frigate sub streams, smaller snapshots) in camera preview views",
+      "summary": "## Feature Request ### Is your feature request related to a problem? Please describe. Every live view of a Frigate camera plays the camera's **main** go2rtc stream (`stream_names[0]` in `FrigateConnector.get_entity_video_stream`), and every snapshot fetches a **full-size** `lates",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -95,11 +60,11 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-08T20:19:27Z",
+      "latestSignal": "2026-12-09T23:20:53Z",
       "keywords": [
-        "please",
-        "add",
         "feature",
+        "frigate",
+        "camera",
         "request",
         "related"
       ],
@@ -107,15 +72,85 @@
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Please add extended bolus option in open & closed loop",
-          "url": "https://github.com/nightscout/Trio/issues/1862",
-          "createdAt": "2026-12-08T20:19:27Z"
+          "label": "[Feature] Use reduced-quality video (Frigate sub streams, smaller snapshots) in camera preview views",
+          "url": "https://github.com/cassandra/home-information/issues/513",
+          "createdAt": "2026-12-09T23:20:53Z"
         },
         {
           "source": "GitHub",
-          "label": "Add '--deps' to 'kcl vet' to resolve the dependencies declared in kcl.mod",
-          "url": "https://github.com/kcl-lang/cli/issues/427",
-          "createdAt": "2026-12-08T19:48:47Z"
+          "label": "[Feature] Surface live-stream-to-snapshot fallback in Frigate sync results and the live view",
+          "url": "https://github.com/cassandra/home-information/issues/512",
+          "createdAt": "2026-12-09T22:16:52Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-related",
+      "title": "[Feature] CLI interfaces with partial display updates",
+      "summary": "**Is your feature request related to a problem? Please describe.** I'd like to be able to build an Urwid interface that works with the CLI without switching to an alternate screen. The application should claim (or scroll down into) some number of screen rows and only redraw those",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-09T23:04:57Z",
+      "keywords": [
+        "feature",
+        "request",
+        "related",
+        "problem",
+        "please"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature] CLI interfaces with partial display updates",
+          "url": "https://github.com/urwid/urwid/issues/1852",
+          "createdAt": "2026-12-09T23:04:57Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Built-in Inventory Analytics and Filament Usage Statistics",
+          "url": "https://github.com/Donkie/Spoolman/issues/1352",
+          "createdAt": "2026-12-09T22:53:22Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-support",
+      "title": "Feature Request: Built-in Web UI with MCP Support and Free Web Search",
+      "summary": "## Feature Request It would be great to have a lightweight, built-in Web UI for Strata-HotRod, similar to the one provided by llama.cpp, with native MCP (Model Context Protocol) support and free, ready-to-use web search capabilities. ## Suggested Features - **Built-in Web UI:** A",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-09T23:00:58Z",
+      "keywords": [
+        "feature",
+        "request",
+        "support",
+        "similar",
+        "native"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Built-in Web UI with MCP Support and Free Web Search",
+          "url": "https://github.com/sangharshadhyeta/Strata-HotRod/issues/18",
+          "createdAt": "2026-12-09T23:00:58Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Add Native Gnani AI Support for STT, TTS and LLM",
+          "url": "https://github.com/GetStream/Agents/issues/3254",
+          "createdAt": "2026-12-09T19:08:47Z"
         }
       ]
     }
