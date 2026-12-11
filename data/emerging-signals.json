@@ -1,128 +1,105 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T23:27:10.587Z",
+  "generatedAt": "2026-12-11T01:33:05.722Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-app",
-      "title": "[Feature Request] add openbeacon to available apps",
-      "summary": "OpenBeacon is a family location sharing app for Android. It encrypts your location on your phone, so the people in your group can see it and the server can't. > Encrypted on your phone - The server stores your location and can't read it. > Never sold - We don't sell your data, an",
-      "score": 72,
+      "id": "emerging-feature-request-related",
+      "title": "Visual editor for functional key layouts",
+      "summary": "**Is your feature request related to a problem? Please describe.** Customising a layout today means hand-editing JSON in a raw text box (`LayoutEditDialog`): selectors nested in selectors, magic numbers for `labelFlags` (`1073741824`), widths whose meaning (`0`, `-1`, `-0.12`) yo",
+      "score": 86,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
-        "engagement": 0
+        "engagement": 14
       },
-      "requests": 4,
-      "latestSignal": "2026-12-09T23:20:53Z",
-      "keywords": [
-        "feature",
-        "request",
-        "app",
-        "add",
-        "available"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] add openbeacon to available apps",
-          "url": "https://github.com/GhostWriters/DockSTARTer-Templates/issues/220",
-          "createdAt": "2026-12-09T23:20:53Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Add traccar to app list",
-          "url": "https://github.com/GhostWriters/DockSTARTer-Templates/issues/219",
-          "createdAt": "2026-12-09T23:15:22Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Default Autosave",
-          "url": "https://github.com/OpenAEC-Foundation/open-planner-studio/issues/1676",
-          "createdAt": "2026-12-09T22:19:39Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Coarse battery tracking for MX Master 3 (estimate % between reported levels)",
-          "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/issues/4291",
-          "createdAt": "2026-12-09T22:10:38Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-frigate-camera",
-      "title": "[Feature] Use reduced-quality video (Frigate sub streams, smaller snapshots) in camera preview views",
-      "summary": "## Feature Request ### Is your feature request related to a problem? Please describe. Every live view of a Frigate camera plays the camera's **main** go2rtc stream (`stream_names[0]` in `FrigateConnector.get_entity_video_stream`), and every snapshot fetches a **full-size** `lates",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-09T23:20:53Z",
-      "keywords": [
-        "feature",
-        "frigate",
-        "camera",
-        "request",
-        "related"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature] Use reduced-quality video (Frigate sub streams, smaller snapshots) in camera preview views",
-          "url": "https://github.com/cassandra/home-information/issues/513",
-          "createdAt": "2026-12-09T23:20:53Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature] Surface live-stream-to-snapshot fallback in Frigate sync results and the live view",
-          "url": "https://github.com/cassandra/home-information/issues/512",
-          "createdAt": "2026-12-09T22:16:52Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-related",
-      "title": "[Feature] CLI interfaces with partial display updates",
-      "summary": "**Is your feature request related to a problem? Please describe.** I'd like to be able to build an Urwid interface that works with the CLI without switching to an alternate screen. The application should claim (or scroll down into) some number of screen rows and only redraw those",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-09T23:04:57Z",
+      "requests": 6,
+      "latestSignal": "2026-12-11T01:32:09Z",
       "keywords": [
         "feature",
         "request",
         "related",
         "problem",
-        "please"
+        "describe"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature] CLI interfaces with partial display updates",
-          "url": "https://github.com/urwid/urwid/issues/1852",
-          "createdAt": "2026-12-09T23:04:57Z"
+          "label": "Visual editor for functional key layouts",
+          "url": "https://github.com/dazewell/DwellBoard/issues/93",
+          "createdAt": "2026-12-11T01:32:09Z"
         },
         {
           "source": "GitHub",
-          "label": "Built-in Inventory Analytics and Filament Usage Statistics",
-          "url": "https://github.com/Donkie/Spoolman/issues/1352",
-          "createdAt": "2026-12-09T22:53:22Z"
+          "label": "[REQUEST] Hyperliquid block for Sim",
+          "url": "https://github.com/simstudioai/sim/issues/10965",
+          "createdAt": "2026-12-11T00:48:14Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "🤖 Move PRs to draft automatically while their issue is in triage",
+          "url": "https://github.com/gemaraproj/gemara/issues/724",
+          "createdAt": "2026-12-11T00:43:00Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Vertical tabs: distinguish \"needs attention\" from \"unread\" in the per-row activity dot",
+          "url": "https://github.com/warpdotdev/warp/issues/17148",
+          "createdAt": "2026-12-11T00:22:44Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Python example: user memory across sessions with supermemory (python/examples/memory)",
+          "url": "https://github.com/i-am-bee/beeai-framework/issues/2141",
+          "createdAt": "2026-12-11T00:07:04Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Allow users to set github token for api rate limiting",
+          "url": "https://github.com/starcitizen-lug/lug-helper/issues/145",
+          "createdAt": "2026-12-10T13:24:37Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-support",
-      "title": "Feature Request: Built-in Web UI with MCP Support and Free Web Search",
-      "summary": "## Feature Request It would be great to have a lightweight, built-in Web UI for Strata-HotRod, similar to the one provided by llama.cpp, with native MCP (Model Context Protocol) support and free, ready-to-use web search capabilities. ## Suggested Features - **Built-in Web UI:** A",
+      "id": "emerging-show-built-hey",
+      "title": "Show HN: I built a desktop app for creating and exporting color systems",
+      "summary": "Hey folks! I got tired of the &quot;5 color combo&quot; websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB, HSLuv, HCT, etc). After years of working on the app&#x27; looking at it more, and the advent of A",
+      "score": 78,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 28
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-10T23:30:11Z",
+      "keywords": [
+        "show",
+        "built",
+        "hey",
+        "wanted",
+        "every"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Show HN: I built a desktop app for creating and exporting color systems",
+          "url": "https://news.ycombinator.com/item?id=50846278",
+          "createdAt": "2026-12-10T23:30:11Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+          "url": "https://news.ycombinator.com/item?id=50747906",
+          "createdAt": "2026-12-03T16:07:38Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-desktop-code",
+      "title": "[FEATURE] screen recording for the Browser pane in the Claude desktop app (Code tab)",
+      "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -130,27 +107,62 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-09T23:00:58Z",
+      "latestSignal": "2026-12-11T00:46:31Z",
       "keywords": [
         "feature",
-        "request",
-        "support",
-        "similar",
-        "native"
+        "desktop",
+        "code",
+        "tab",
+        "preflight"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature Request: Built-in Web UI with MCP Support and Free Web Search",
-          "url": "https://github.com/sangharshadhyeta/Strata-HotRod/issues/18",
-          "createdAt": "2026-12-09T23:00:58Z"
+          "label": "[FEATURE] screen recording for the Browser pane in the Claude desktop app (Code tab)",
+          "url": "https://github.com/anthropics/claude-code/issues/116241",
+          "createdAt": "2026-12-11T00:46:31Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] Add Native Gnani AI Support for STT, TTS and LLM",
-          "url": "https://github.com/GetStream/Agents/issues/3254",
-          "createdAt": "2026-12-09T19:08:47Z"
+          "label": "[FEATURE] Desktop Code tab: always show the current permission mode in the row under the prompt box",
+          "url": "https://github.com/anthropics/claude-code/issues/116232",
+          "createdAt": "2026-12-11T00:15:02Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-unnecessary-changes-caused",
+      "title": "Unnecessary tool changes caused by internal color segmentation in painted multicolor models",
+      "summary": "### Is there an existing issue for this problem? - [x] I have searched the existing issues ### Snapmaker_Orca Version 2.4.2 ### Operating System (OS) Windows ### OS Version windows 11 ### Additional system information _No response_ ### Printer snapmaker u1 ### How to reproduce I",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-10T18:40:11Z",
+      "keywords": [
+        "unnecessary",
+        "changes",
+        "caused",
+        "internal",
+        "color"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Unnecessary tool changes caused by internal color segmentation in painted multicolor models",
+          "url": "https://github.com/Snapmaker/OrcaSlicer/issues/1350",
+          "createdAt": "2026-12-10T18:40:11Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Unnecessary tool changes caused by internal color segmentation in painted multicolor models",
+          "url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/18303",
+          "createdAt": "2026-12-10T18:40:07Z"
         }
       ]
     }

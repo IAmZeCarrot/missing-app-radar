@@ -2,24 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-09",
-      "clusters": 2,
-      "requests": 8,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-related",
-          "score": 83,
-          "requests": 6
-        },
-        {
-          "id": "emerging-context-not-feature",
-          "score": 64,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-10",
       "clusters": 4,
       "requests": 14,
@@ -2226,6 +2208,34 @@
         },
         {
           "id": "emerging-feature-request-support",
+          "score": 50,
+          "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "clusters": 4,
+      "requests": 12,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-related",
+          "score": 86,
+          "requests": 6
+        },
+        {
+          "id": "emerging-show-built-hey",
+          "score": 78,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-desktop-code",
+          "score": 50,
+          "requests": 2
+        },
+        {
+          "id": "emerging-unnecessary-changes-caused",
           "score": 50,
           "requests": 2
         }
