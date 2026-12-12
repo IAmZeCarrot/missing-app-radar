@@ -2,34 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-10",
-      "clusters": 4,
-      "requests": 14,
-      "sources": 2,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-related",
-          "score": 90,
-          "requests": 6
-        },
-        {
-          "id": "emerging-feature-request-add",
-          "score": 79,
-          "requests": 4
-        },
-        {
-          "id": "emerging-there-trying-software",
-          "score": 61,
-          "requests": 2
-        },
-        {
-          "id": "emerging-before-issues-not",
-          "score": 57,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-11",
       "clusters": 3,
       "requests": 16,
@@ -2236,6 +2208,24 @@
         },
         {
           "id": "emerging-unnecessary-changes-caused",
+          "score": 50,
+          "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "clusters": 2,
+      "requests": 4,
+      "sources": 1,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-first",
+          "score": 66,
+          "requests": 2
+        },
+        {
+          "id": "emerging-enhancement-feature-request",
           "score": 50,
           "requests": 2
         }

@@ -1,105 +1,46 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T01:33:05.722Z",
+  "generatedAt": "2026-12-12T01:30:28.225Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "Visual editor for functional key layouts",
-      "summary": "**Is your feature request related to a problem? Please describe.** Customising a layout today means hand-editing JSON in a raw text box (`LayoutEditDialog`): selectors nested in selectors, magic numbers for `labelFlags` (`1073741824`), widths whose meaning (`0`, `-1`, `-0.12`) yo",
-      "score": 86,
+      "id": "emerging-feature-request-first",
+      "title": "Feature Request: Advanced ROM Collection Management, Game Selection and Filtering",
+      "summary": "First of all, thanks again for your continued work on ReBOX and ReBOX ROM Copy. Version 1.1.0 has already introduced some excellent improvements, particularly automatic cover art import and the ability to select which systems to transfer. I have a few additional ideas that could",
+      "score": 66,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
-        "engagement": 14
+        "volume": 22,
+        "engagement": 16
       },
-      "requests": 6,
-      "latestSignal": "2026-12-11T01:32:09Z",
+      "requests": 2,
+      "latestSignal": "2026-12-12T00:12:25Z",
       "keywords": [
         "feature",
         "request",
-        "related",
-        "problem",
-        "describe"
+        "first",
+        "continued",
+        "work"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Visual editor for functional key layouts",
-          "url": "https://github.com/dazewell/DwellBoard/issues/93",
-          "createdAt": "2026-12-11T01:32:09Z"
+          "label": "Feature Request: Advanced ROM Collection Management, Game Selection and Filtering",
+          "url": "https://github.com/Reyanon/ReBOX/issues/45",
+          "createdAt": "2026-12-12T00:12:25Z"
         },
         {
           "source": "GitHub",
-          "label": "[REQUEST] Hyperliquid block for Sim",
-          "url": "https://github.com/simstudioai/sim/issues/10965",
-          "createdAt": "2026-12-11T00:48:14Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "🤖 Move PRs to draft automatically while their issue is in triage",
-          "url": "https://github.com/gemaraproj/gemara/issues/724",
-          "createdAt": "2026-12-11T00:43:00Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Vertical tabs: distinguish \"needs attention\" from \"unread\" in the per-row activity dot",
-          "url": "https://github.com/warpdotdev/warp/issues/17148",
-          "createdAt": "2026-12-11T00:22:44Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Python example: user memory across sessions with supermemory (python/examples/memory)",
-          "url": "https://github.com/i-am-bee/beeai-framework/issues/2141",
-          "createdAt": "2026-12-11T00:07:04Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Allow users to set github token for api rate limiting",
-          "url": "https://github.com/starcitizen-lug/lug-helper/issues/145",
-          "createdAt": "2026-12-10T13:24:37Z"
+          "label": "Feature Request For Frame Generation On/Off",
+          "url": "https://github.com/NIGos/dcs-control/issues/68",
+          "createdAt": "2026-12-11T16:55:51Z"
         }
       ]
     },
     {
-      "id": "emerging-show-built-hey",
-      "title": "Show HN: I built a desktop app for creating and exporting color systems",
-      "summary": "Hey folks! I got tired of the &quot;5 color combo&quot; websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB, HSLuv, HCT, etc). After years of working on the app&#x27; looking at it more, and the advent of A",
-      "score": 78,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 28
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-10T23:30:11Z",
-      "keywords": [
-        "show",
-        "built",
-        "hey",
-        "wanted",
-        "every"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Show HN: I built a desktop app for creating and exporting color systems",
-          "url": "https://news.ycombinator.com/item?id=50846278",
-          "createdAt": "2026-12-10T23:30:11Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-          "url": "https://news.ycombinator.com/item?id=50747906",
-          "createdAt": "2026-12-03T16:07:38Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-desktop-code",
-      "title": "[FEATURE] screen recording for the Browser pane in the Claude desktop app (Code tab)",
-      "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
+      "id": "emerging-enhancement-feature-request",
+      "title": "[Enhancement] Muscle group monthly challenge: tap to see which groups are hit / missing",
+      "summary": "**Is your feature request related to a problem?** The monthly challenges card shows muscle groups as a bare fraction (e.g. \"4/6\"). There's no way to see *which* four groups you've trained this month and which two are still missing — you have to remember or go dig through your wor",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -107,62 +48,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-11T00:46:31Z",
+      "latestSignal": "2026-12-12T01:09:57Z",
       "keywords": [
+        "enhancement",
         "feature",
-        "desktop",
-        "code",
-        "tab",
-        "preflight"
+        "request",
+        "related",
+        "problem"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEATURE] screen recording for the Browser pane in the Claude desktop app (Code tab)",
-          "url": "https://github.com/anthropics/claude-code/issues/116241",
-          "createdAt": "2026-12-11T00:46:31Z"
+          "label": "[Enhancement] Muscle group monthly challenge: tap to see which groups are hit / missing",
+          "url": "https://github.com/DuarteSantos8/openGym/issues/1981",
+          "createdAt": "2026-12-12T01:09:57Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE] Desktop Code tab: always show the current permission mode in the row under the prompt box",
-          "url": "https://github.com/anthropics/claude-code/issues/116232",
-          "createdAt": "2026-12-11T00:15:02Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-unnecessary-changes-caused",
-      "title": "Unnecessary tool changes caused by internal color segmentation in painted multicolor models",
-      "summary": "### Is there an existing issue for this problem? - [x] I have searched the existing issues ### Snapmaker_Orca Version 2.4.2 ### Operating System (OS) Windows ### OS Version windows 11 ### Additional system information _No response_ ### Printer snapmaker u1 ### How to reproduce I",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-10T18:40:11Z",
-      "keywords": [
-        "unnecessary",
-        "changes",
-        "caused",
-        "internal",
-        "color"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Unnecessary tool changes caused by internal color segmentation in painted multicolor models",
-          "url": "https://github.com/Snapmaker/OrcaSlicer/issues/1350",
-          "createdAt": "2026-12-10T18:40:11Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Unnecessary tool changes caused by internal color segmentation in painted multicolor models",
-          "url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/18303",
-          "createdAt": "2026-12-10T18:40:07Z"
+          "label": "[Enhancement] Customize · Home: add a drag handle to each card row",
+          "url": "https://github.com/DuarteSantos8/openGym/issues/1980",
+          "createdAt": "2026-12-12T00:58:34Z"
         }
       ]
     }
