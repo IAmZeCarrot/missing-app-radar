@@ -1,111 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T00:07:12.137Z",
+  "generatedAt": "2026-12-13T23:47:06.068Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "[Feature] Request Hungarian translation.",
-      "summary": "### Is your feature request related to a problem? It's not related to a problem, I just want to ask for help with an explanation. ### Proposed solution Hi! Here is a Hungarian translation for the `strings.xml` part of the app. I noticed that most UI texts are now located in the `",
-      "score": 79,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 18
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-12T23:42:23Z",
-      "keywords": [
-        "feature",
-        "request",
-        "related",
-        "problem",
-        "app"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature] Request Hungarian translation.",
-          "url": "https://github.com/Arusaky/Dynamic-Island-/issues/99",
-          "createdAt": "2026-12-12T23:42:23Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE_REQUEST] Full State Control",
-          "url": "https://github.com/MultihogAurelius/MultihogDnDFramework-Standalone/issues/8",
-          "createdAt": "2026-12-12T23:34:45Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Device-code (codepair) login works with the Alexa app device type: alternative to scraped sign-in",
-          "url": "https://github.com/chemelli74/aioamazondevices/issues/1405",
-          "createdAt": "2026-12-12T23:26:27Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-add",
-      "title": "Security & Privacy: Prevent exposure of NFC card numbers via MQTT",
-      "summary": "### Is there an existing feature request for this? - [x] I have searched the existing issues ### App Doorbell ### Your feature request Hi Fabio, First of all, thank you for your work on this excellent add-on. I noticed a potential security and privacy concern regarding the exposu",
-      "score": 72,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 44,
-        "engagement": 0
-      },
-      "requests": 6,
-      "latestSignal": "2026-12-12T23:58:41Z",
-      "keywords": [
-        "feature",
-        "request",
-        "add",
-        "there",
-        "app"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Security & Privacy: Prevent exposure of NFC card numbers via MQTT",
-          "url": "https://github.com/pergolafabio/Hikvision-Addons/issues/413",
-          "createdAt": "2026-12-12T23:58:41Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Support for a link in notices",
-          "url": "https://github.com/ItsNoted/NoticeDeck/issues/47",
-          "createdAt": "2026-12-12T23:50:41Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE REQUEST] Screenshots/demo-videos of ElyOffice",
-          "url": "https://github.com/ELY-Open-Source/ElyOffice/issues/225",
-          "createdAt": "2026-12-12T23:45:06Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Add Tracked Library & Backlog Progress Bars to Statistics Page",
-          "url": "https://github.com/ellite/scrob/issues/642",
-          "createdAt": "2026-12-12T23:41:40Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: save email drafts",
-          "url": "https://github.com/n24q02m/email/issues/1319",
-          "createdAt": "2026-12-12T21:00:54Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: YAML export and individual Lovelace view restoration",
-          "url": "https://github.com/saihgupr/HomeAssistantTimeMachine/issues/86",
-          "createdAt": "2026-12-12T15:37:49Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-system",
-      "title": "[Feature Request] One-Click Privacy & Telemetry Hardening Hub (ShutUp10-style System Tweaks)",
-      "summary": "### Please check before submitting - [x] I have read [`CONTRIBUTING.md`](https://github.com/SysAdminDoc/AppManagerNG/blob/main/CONTRIBUTING.md) and the relevant sections of the [`ROADMAP.md`](https://github.com/SysAdminDoc/AppManagerNG/blob/main/ROADMAP.md). - [x] I have searched",
+      "id": "emerging-feature-request-optional",
+      "title": "Feature request: optional Sequenzy email provider in generated projects",
+      "summary": "Hey! I'm one of the founders of [Sequenzy](https://sequenzy.com) (a transactional + lifecycle email platform for SaaS apps). Read `CONTRIBUTING.md` and completely understand why changes to generated templates should be discussed in an issue first since they affect downstream proj",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -113,34 +13,104 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-13T00:04:20Z",
+      "latestSignal": "2026-12-13T23:40:50Z",
       "keywords": [
         "feature",
         "request",
-        "system",
+        "optional",
+        "sequenzy",
+        "email"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature request: optional Sequenzy email provider in generated projects",
+          "url": "https://github.com/MUKE-coder/grit/issues/331",
+          "createdAt": "2026-12-13T23:40:50Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: optional Sequenzy HTTP email transport (or documented SMTP recipe)",
+          "url": "https://github.com/loco-rs/loco/issues/1941",
+          "createdAt": "2026-12-13T23:40:45Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-integration-voice-feature",
+      "title": "Integration with voice assistant like google voice assistant",
+      "summary": "Hello, this is a feature request, i couldnt choose any label because github said \"no labels\", i really like your app in both design and functionality. I would really like the idea to be able to start my pc hands free. Thanks for this app!",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-13T23:16:19Z",
+      "keywords": [
+        "integration",
+        "voice",
+        "feature",
+        "request",
+        "choose"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Integration with voice assistant like google voice assistant",
+          "url": "https://github.com/sasas991/android_wol_panel/issues/5",
+          "createdAt": "2026-12-13T23:16:19Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Custom Lobbies + Voice Chat UI (Insignia)",
+          "url": "https://github.com/JDewitz/HakuX-Advanced/issues/9",
+          "createdAt": "2026-12-13T23:15:18Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-please-confirm-following",
+      "title": "Better Rog Ally/Handheld PC Support",
+      "summary": "### Please confirm the following. - [x] I checked the [existing issues](https://github.com/modrinth/code/issues?q=is%3Aissue) for duplicate feature requests ### What parts of Modrinth is your feature request related too? _No response_ ### Is your suggested feature related to a pr",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-13T23:06:32Z",
+      "keywords": [
         "please",
-        "check"
+        "confirm",
+        "following",
+        "checked",
+        "existing"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request] One-Click Privacy & Telemetry Hardening Hub (ShutUp10-style System Tweaks)",
-          "url": "https://github.com/SysAdminDoc/AppManagerNG/issues/177",
-          "createdAt": "2026-12-13T00:04:20Z"
+          "label": "Better Rog Ally/Handheld PC Support",
+          "url": "https://github.com/modrinth/code/issues/8653",
+          "createdAt": "2026-12-13T23:06:32Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: In-App Updates for Windows & Android and Captive Portal Bypass",
-          "url": "https://github.com/g62862560-ctrl/AetherGui/issues/2",
-          "createdAt": "2026-12-12T23:55:24Z"
+          "label": "Allow missing versions from early Minecraft to be filtered",
+          "url": "https://github.com/modrinth/code/issues/8652",
+          "createdAt": "2026-12-13T23:00:29Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-claude",
-      "title": "Feature request: enforceable file access control for plugins in Claude Desktop",
-      "summary": "### Problem Statement ### Summary Plugins need a reliable way to stop Claude from reading specific files in a connected folder. ### Use case I maintain [ai-guard](https://github.com/ampspaul/ai-guard), an open-source plugin that keeps sensitive files (.env files, private keys, pa",
+      "id": "emerging-feature-request-problem",
+      "title": "[FEATURE REQUEST] Optional tab grid view with page thumbnails",
+      "summary": "### What problem would it solve? When I have a lot of unpinned tabs open in a workspace, it is hard to spot the right one from just the title and favicon, especially when several tabs are from the same site. I installed Dejavu v4.2.0 (Play Store) for the native Zen workspace, con",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -148,27 +118,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-12T23:58:37Z",
+      "latestSignal": "2026-12-13T23:05:17Z",
       "keywords": [
         "feature",
         "request",
-        "claude",
-        "desktop",
-        "problem"
+        "problem",
+        "especially",
+        "several"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: enforceable file access control for plugins in Claude Desktop",
-          "url": "https://github.com/anthropics/claude-ai-mcp/issues/1419",
-          "createdAt": "2026-12-12T23:58:37Z"
+          "label": "[FEATURE REQUEST] Optional tab grid view with page thumbnails",
+          "url": "https://github.com/by-architect/Dejavu/issues/332",
+          "createdAt": "2026-12-13T23:05:17Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE] Mod and hook events for voice dictation start and stop, so the CLI can play cues like Desktop",
-          "url": "https://github.com/anthropics/claude-code/issues/116731",
-          "createdAt": "2026-12-12T23:38:07Z"
+          "label": "[Feature] Container Groups with Collapsible Cards and Bulk Actions",
+          "url": "https://github.com/ReCasaOS/CasaOS/issues/327",
+          "createdAt": "2026-12-13T15:52:29Z"
         }
       ]
     }
