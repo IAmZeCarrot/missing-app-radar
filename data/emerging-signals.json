@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T23:47:06.068Z",
+  "generatedAt": "2026-12-15T05:06:32.153Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-optional",
-      "title": "Feature request: optional Sequenzy email provider in generated projects",
-      "summary": "Hey! I'm one of the founders of [Sequenzy](https://sequenzy.com) (a transactional + lifecycle email platform for SaaS apps). Read `CONTRIBUTING.md` and completely understand why changes to generated templates should be discussed in an issue first since they affect downstream proj",
+      "id": "emerging-feature-desktop-code",
+      "title": "[FEATURE] Desktop (Code tab): add a bindable \"New side chat\" action that always opens an additional side chat",
+      "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -13,34 +13,34 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-13T23:40:50Z",
+      "latestSignal": "2026-12-15T04:50:09Z",
       "keywords": [
         "feature",
-        "request",
-        "optional",
-        "sequenzy",
-        "email"
+        "desktop",
+        "code",
+        "tab",
+        "add"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: optional Sequenzy email provider in generated projects",
-          "url": "https://github.com/MUKE-coder/grit/issues/331",
-          "createdAt": "2026-12-13T23:40:50Z"
+          "label": "[FEATURE] Desktop (Code tab): add a bindable \"New side chat\" action that always opens an additional side chat",
+          "url": "https://github.com/anthropics/claude-code/issues/117377",
+          "createdAt": "2026-12-15T04:50:09Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: optional Sequenzy HTTP email transport (or documented SMTP recipe)",
-          "url": "https://github.com/loco-rs/loco/issues/1941",
-          "createdAt": "2026-12-13T23:40:45Z"
+          "label": "Feature request: show and copy the session ID (and name) from the Claude desktop sidebar",
+          "url": "https://github.com/anthropics/claude-code/issues/117370",
+          "createdAt": "2026-12-15T04:21:57Z"
         }
       ]
     },
     {
-      "id": "emerging-integration-voice-feature",
-      "title": "Integration with voice assistant like google voice assistant",
-      "summary": "Hello, this is a feature request, i couldnt choose any label because github said \"no labels\", i really like your app in both design and functionality. I would really like the idea to be able to start my pc hands free. Thanks for this app!",
+      "id": "emerging-feature-request-related",
+      "title": "[FEAT] Browser extension: card autofill",
+      "summary": "**Is your feature request related to a problem? Please describe.** Being able to autofill card details instead of copypasting from app **Describe the solution you'd like** extension should support detecting card forms and filling them **Describe alternatives you've considered** c",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -48,97 +48,62 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-13T23:16:19Z",
-      "keywords": [
-        "integration",
-        "voice",
-        "feature",
-        "request",
-        "choose"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Integration with voice assistant like google voice assistant",
-          "url": "https://github.com/sasas991/android_wol_panel/issues/5",
-          "createdAt": "2026-12-13T23:16:19Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Custom Lobbies + Voice Chat UI (Insignia)",
-          "url": "https://github.com/JDewitz/HakuX-Advanced/issues/9",
-          "createdAt": "2026-12-13T23:15:18Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-please-confirm-following",
-      "title": "Better Rog Ally/Handheld PC Support",
-      "summary": "### Please confirm the following. - [x] I checked the [existing issues](https://github.com/modrinth/code/issues?q=is%3Aissue) for duplicate feature requests ### What parts of Modrinth is your feature request related too? _No response_ ### Is your suggested feature related to a pr",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-13T23:06:32Z",
-      "keywords": [
-        "please",
-        "confirm",
-        "following",
-        "checked",
-        "existing"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Better Rog Ally/Handheld PC Support",
-          "url": "https://github.com/modrinth/code/issues/8653",
-          "createdAt": "2026-12-13T23:06:32Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Allow missing versions from early Minecraft to be filtered",
-          "url": "https://github.com/modrinth/code/issues/8652",
-          "createdAt": "2026-12-13T23:00:29Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-problem",
-      "title": "[FEATURE REQUEST] Optional tab grid view with page thumbnails",
-      "summary": "### What problem would it solve? When I have a lot of unpinned tabs open in a workspace, it is hard to spot the right one from just the title and favicon, especially when several tabs are from the same site. I installed Dejavu v4.2.0 (Play Store) for the native Zen workspace, con",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-13T23:05:17Z",
+      "latestSignal": "2026-12-15T04:32:18Z",
       "keywords": [
         "feature",
         "request",
+        "related",
         "problem",
-        "especially",
-        "several"
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEATURE REQUEST] Optional tab grid view with page thumbnails",
-          "url": "https://github.com/by-architect/Dejavu/issues/332",
-          "createdAt": "2026-12-13T23:05:17Z"
+          "label": "[FEAT] Browser extension: card autofill",
+          "url": "https://github.com/AChep/keyguard-app/issues/1761",
+          "createdAt": "2026-12-15T04:32:18Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature] Container Groups with Collapsible Cards and Bulk Actions",
-          "url": "https://github.com/ReCasaOS/CasaOS/issues/327",
-          "createdAt": "2026-12-13T15:52:29Z"
+          "label": "Add a public-only GitHub login mode",
+          "url": "https://github.com/numtide/nix-auth/issues/374",
+          "createdAt": "2026-12-15T04:06:39Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-same",
+      "title": "Feature Request: Add Same-Format Convert Option",
+      "summary": "Currently, when selecting an image or audio file for conversion, the application provides options to convert it into **other** supported formats. However, it would be useful to have additional options that allow users to customize or optimize the file while keeping its original f",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-15T03:16:00Z",
+      "keywords": [
+        "feature",
+        "request",
+        "same",
+        "selecting",
+        "audio"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Add Same-Format Convert Option",
+          "url": "https://github.com/gelenmedya/rustyfiles/issues/2847",
+          "createdAt": "2026-12-15T03:16:00Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Multiple External Audio Sources per Video Clip",
+          "url": "https://github.com/wtembundit/WaveformMatcher/issues/1",
+          "createdAt": "2026-12-14T22:07:18Z"
         }
       ]
     }
