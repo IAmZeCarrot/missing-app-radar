@@ -1,81 +1,58 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T03:43:45.295Z",
+  "generatedAt": "2026-12-16T18:56:28.946Z",
   "clusters": [
     {
-      "id": "emerging-open-source-attention",
-      "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-      "summary": "Part of that could be the frequency illusion... combined with more frequent AI writing. It was common before, though no one paid much attention to it. Now because it&#x27;s a sign of generative AI writing, people are looking for it and find it in all the common places because it",
-      "score": 50,
+      "id": "emerging-feature-request-related",
+      "title": "Add opensearch_security.cookie.secure to the production config (4.14.13)",
+      "summary": "**Is your feature request related to a problem? Please describe.** The default configuration file shipped in the dashboard package, [`config/opensearch_dashboards.prod.yml`](https://github.com/wazuh/wazuh-dashboard/blob/4.14.13/config/opensearch_dashboards.prod.yml), does not set",
+      "score": 88,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
-        "engagement": 0
+        "volume": 44,
+        "engagement": 16
       },
-      "requests": 2,
-      "latestSignal": "2026-12-15T20:58:06Z",
-      "keywords": [
-        "open",
-        "source",
-        "attention",
-        "x27",
-        "looking"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-          "url": "https://news.ycombinator.com/item?id=50865383",
-          "createdAt": "2026-12-15T20:58:06Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Chartreuse – Open-source charts with motion and sound",
-          "url": "https://news.ycombinator.com/item?id=50908957",
-          "createdAt": "2026-12-15T18:49:31Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-quiet",
-      "title": "[Feature request] Voice dictation, especially on mobile",
-      "summary": "Hi! Quiet has become my main notes app after moving from Obsidian. One thing Obsidian has that I really praised it for is voice dictation, especially on mobile, where typing a longer note is a pain. If Quiet could get voice dictation down (ideally using the platform's built-in sp",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-16T03:39:12Z",
+      "requests": 4,
+      "latestSignal": "2026-12-16T18:50:46Z",
       "keywords": [
         "feature",
         "request",
-        "quiet",
-        "main",
-        "notes"
+        "related",
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature request] Voice dictation, especially on mobile",
-          "url": "https://github.com/s1dashu/quiet-md/issues/780",
-          "createdAt": "2026-12-16T03:39:12Z"
+          "label": "Add opensearch_security.cookie.secure to the production config (4.14.13)",
+          "url": "https://github.com/wazuh/wazuh-dashboard/issues/1861",
+          "createdAt": "2026-12-16T18:50:46Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature request] Web clipper: save a web page / selection into a note",
-          "url": "https://github.com/s1dashu/quiet-md/issues/779",
-          "createdAt": "2026-12-16T03:38:52Z"
+          "label": "Feature Request: Fullscreen on mobile",
+          "url": "https://github.com/nicholas-eden/townsquare/issues/78",
+          "createdAt": "2026-12-16T18:37:36Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Tag a user/usecase and create separate statistics for the tagged user/usecase",
+          "url": "https://github.com/evcc-io/evcc/issues/37212",
+          "createdAt": "2026-12-16T18:37:23Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Embeddable map cards for partner sites",
+          "url": "https://github.com/SatcherInstitute/health-equity-tracker/issues/5459",
+          "createdAt": "2026-12-16T18:32:52Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-desktop-preflight",
-      "title": "[FEATURE] Desktop Code tab: keep scheduled task runs in the Routines section after I reply in them",
-      "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
+      "id": "emerging-feature-request-selected",
+      "title": "Feature Request: Backup installed apps as .apk files to a user-selected internal storage path",
+      "summary": "### Summary Allow backing up installed applications on the device as `.apk` files into a configurable path on internal storage (for example, `/backup/sample.apk` or a custom backup directory), enabling users to keep original installer APKs and reinstall them later when needed. ##",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -83,62 +60,62 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-16T03:37:19Z",
+      "latestSignal": "2026-12-16T18:56:15Z",
       "keywords": [
         "feature",
-        "desktop",
-        "preflight",
+        "request",
+        "selected",
+        "users",
+        "keep"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Backup installed apps as .apk files to a user-selected internal storage path",
+          "url": "https://github.com/l930203811/ZenFile/issues/117",
+          "createdAt": "2026-12-16T18:56:15Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: Add a “Hide and lock chat” option",
+          "url": "https://github.com/entinyGram/android/issues/219",
+          "createdAt": "2026-12-16T18:32:15Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-checklist-searched-issues",
+      "title": "Implement onPlayFromSearch() and MEDIA_PLAY_FROM_SEARCH intent filter for voice song search",
+      "summary": "### Pre-submission Checklist - [x] I have searched existing issues to ensure this hasn't been requested before. - [x] This request covers a single, specific improvement. - [x] The issue title is concise and descriptive. ### Category ✨ New Feature ### Is your feature request relat",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-16T18:55:43Z",
+      "keywords": [
         "checklist",
-        "searched"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] Desktop Code tab: keep scheduled task runs in the Routines section after I reply in them",
-          "url": "https://github.com/anthropics/claude-code/issues/117678",
-          "createdAt": "2026-12-16T03:37:19Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "idk if this is a feature or not. is there auto update?",
-          "url": "https://github.com/michei69/pear-desktop/issues/104",
-          "createdAt": "2026-12-16T03:06:39Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feat-dagu-feature",
-      "title": "feat: integrate a global AI workflow assistant into the Dagu Web UI",
-      "summary": "## Is your feature request related to a problem? Dagu provides a visual workflow interface and a native MCP server that allows external AI assistants to inspect, edit and execute workflows. However, using these AI capabilities from a remote development workspace currently require",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-15T18:26:06Z",
-      "keywords": [
-        "feat",
-        "dagu",
-        "feature",
+        "searched",
+        "issues",
         "request",
-        "related"
+        "issue"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "feat: integrate a global AI workflow assistant into the Dagu Web UI",
-          "url": "https://github.com/dagucloud/dagu/issues/5117",
-          "createdAt": "2026-12-15T18:26:06Z"
+          "label": "Implement onPlayFromSearch() and MEDIA_PLAY_FROM_SEARCH intent filter for voice song search",
+          "url": "https://github.com/rukamori/ArchiveTune/issues/1689",
+          "createdAt": "2026-12-16T18:55:43Z"
         },
         {
           "source": "GitHub",
-          "label": "feat: support interactive conversational agent steps within DAG workflows",
-          "url": "https://github.com/dagucloud/dagu/issues/5115",
-          "createdAt": "2026-12-15T18:18:31Z"
+          "label": "🚀 Feature: neon preview command for full-backend Vercel preview deployments",
+          "url": "https://github.com/neondatabase/neon-pkgs/issues/1533",
+          "createdAt": "2026-12-16T18:29:54Z"
         }
       ]
     }
