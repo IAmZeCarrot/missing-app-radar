@@ -1,10 +1,80 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T05:06:32.153Z",
+  "generatedAt": "2026-12-16T03:43:45.295Z",
   "clusters": [
     {
-      "id": "emerging-feature-desktop-code",
-      "title": "[FEATURE] Desktop (Code tab): add a bindable \"New side chat\" action that always opens an additional side chat",
+      "id": "emerging-open-source-attention",
+      "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+      "summary": "Part of that could be the frequency illusion... combined with more frequent AI writing. It was common before, though no one paid much attention to it. Now because it&#x27;s a sign of generative AI writing, people are looking for it and find it in all the common places because it",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-15T20:58:06Z",
+      "keywords": [
+        "open",
+        "source",
+        "attention",
+        "x27",
+        "looking"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+          "url": "https://news.ycombinator.com/item?id=50865383",
+          "createdAt": "2026-12-15T20:58:06Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Chartreuse – Open-source charts with motion and sound",
+          "url": "https://news.ycombinator.com/item?id=50908957",
+          "createdAt": "2026-12-15T18:49:31Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-quiet",
+      "title": "[Feature request] Voice dictation, especially on mobile",
+      "summary": "Hi! Quiet has become my main notes app after moving from Obsidian. One thing Obsidian has that I really praised it for is voice dictation, especially on mobile, where typing a longer note is a pain. If Quiet could get voice dictation down (ideally using the platform's built-in sp",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-16T03:39:12Z",
+      "keywords": [
+        "feature",
+        "request",
+        "quiet",
+        "main",
+        "notes"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature request] Voice dictation, especially on mobile",
+          "url": "https://github.com/s1dashu/quiet-md/issues/780",
+          "createdAt": "2026-12-16T03:39:12Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature request] Web clipper: save a web page / selection into a note",
+          "url": "https://github.com/s1dashu/quiet-md/issues/779",
+          "createdAt": "2026-12-16T03:38:52Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-desktop-preflight",
+      "title": "[FEATURE] Desktop Code tab: keep scheduled task runs in the Routines section after I reply in them",
       "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
       "score": 50,
       "scoreComponents": {
@@ -13,34 +83,34 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-15T04:50:09Z",
+      "latestSignal": "2026-12-16T03:37:19Z",
       "keywords": [
         "feature",
         "desktop",
-        "code",
-        "tab",
-        "add"
+        "preflight",
+        "checklist",
+        "searched"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEATURE] Desktop (Code tab): add a bindable \"New side chat\" action that always opens an additional side chat",
-          "url": "https://github.com/anthropics/claude-code/issues/117377",
-          "createdAt": "2026-12-15T04:50:09Z"
+          "label": "[FEATURE] Desktop Code tab: keep scheduled task runs in the Routines section after I reply in them",
+          "url": "https://github.com/anthropics/claude-code/issues/117678",
+          "createdAt": "2026-12-16T03:37:19Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: show and copy the session ID (and name) from the Claude desktop sidebar",
-          "url": "https://github.com/anthropics/claude-code/issues/117370",
-          "createdAt": "2026-12-15T04:21:57Z"
+          "label": "idk if this is a feature or not. is there auto update?",
+          "url": "https://github.com/michei69/pear-desktop/issues/104",
+          "createdAt": "2026-12-16T03:06:39Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-related",
-      "title": "[FEAT] Browser extension: card autofill",
-      "summary": "**Is your feature request related to a problem? Please describe.** Being able to autofill card details instead of copypasting from app **Describe the solution you'd like** extension should support detecting card forms and filling them **Describe alternatives you've considered** c",
+      "id": "emerging-feat-dagu-feature",
+      "title": "feat: integrate a global AI workflow assistant into the Dagu Web UI",
+      "summary": "## Is your feature request related to a problem? Dagu provides a visual workflow interface and a native MCP server that allows external AI assistants to inspect, edit and execute workflows. However, using these AI capabilities from a remote development workspace currently require",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -48,62 +118,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-15T04:32:18Z",
+      "latestSignal": "2026-12-15T18:26:06Z",
       "keywords": [
+        "feat",
+        "dagu",
         "feature",
         "request",
-        "related",
-        "problem",
-        "please"
+        "related"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEAT] Browser extension: card autofill",
-          "url": "https://github.com/AChep/keyguard-app/issues/1761",
-          "createdAt": "2026-12-15T04:32:18Z"
+          "label": "feat: integrate a global AI workflow assistant into the Dagu Web UI",
+          "url": "https://github.com/dagucloud/dagu/issues/5117",
+          "createdAt": "2026-12-15T18:26:06Z"
         },
         {
           "source": "GitHub",
-          "label": "Add a public-only GitHub login mode",
-          "url": "https://github.com/numtide/nix-auth/issues/374",
-          "createdAt": "2026-12-15T04:06:39Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-same",
-      "title": "Feature Request: Add Same-Format Convert Option",
-      "summary": "Currently, when selecting an image or audio file for conversion, the application provides options to convert it into **other** supported formats. However, it would be useful to have additional options that allow users to customize or optimize the file while keeping its original f",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-15T03:16:00Z",
-      "keywords": [
-        "feature",
-        "request",
-        "same",
-        "selecting",
-        "audio"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Add Same-Format Convert Option",
-          "url": "https://github.com/gelenmedya/rustyfiles/issues/2847",
-          "createdAt": "2026-12-15T03:16:00Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Multiple External Audio Sources per Video Clip",
-          "url": "https://github.com/wtembundit/WaveformMatcher/issues/1",
-          "createdAt": "2026-12-14T22:07:18Z"
+          "label": "feat: support interactive conversational agent steps within DAG workflows",
+          "url": "https://github.com/dagucloud/dagu/issues/5115",
+          "createdAt": "2026-12-15T18:18:31Z"
         }
       ]
     }

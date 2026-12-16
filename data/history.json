@@ -2,34 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-13",
-      "clusters": 4,
-      "requests": 16,
-      "sources": 2,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-problem",
-          "score": 83,
-          "requests": 10
-        },
-        {
-          "id": "emerging-show-made-windows",
-          "score": 61,
-          "requests": 2
-        },
-        {
-          "id": "emerging-feature-request-during",
-          "score": 50,
-          "requests": 2
-        },
-        {
-          "id": "emerging-feature-request-der",
-          "score": 50,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-14",
       "clusters": 2,
       "requests": 10,
@@ -2221,6 +2193,34 @@
         },
         {
           "id": "emerging-feature-request-same",
+          "score": 50,
+          "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "clusters": 4,
+      "requests": 8,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-open-source-attention",
+          "score": 50,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-quiet",
+          "score": 50,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-desktop-preflight",
+          "score": 50,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feat-dagu-feature",
           "score": 50,
           "requests": 2
         }
