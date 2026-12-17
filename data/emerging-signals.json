@@ -1,121 +1,51 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T18:56:28.946Z",
+  "generatedAt": "2026-12-17T15:04:18.742Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "Add opensearch_security.cookie.secure to the production config (4.14.13)",
-      "summary": "**Is your feature request related to a problem? Please describe.** The default configuration file shipped in the dashboard package, [`config/opensearch_dashboards.prod.yml`](https://github.com/wazuh/wazuh-dashboard/blob/4.14.13/config/opensearch_dashboards.prod.yml), does not set",
-      "score": 88,
+      "id": "emerging-feature-request-describe",
+      "title": "[Feature] Play With External Player",
+      "summary": "**Is your feature request related to a problem? Please describe.** The default video player is missing a lot of features. It is being worked on though, but it is a rather present issue whenever using the app. **Describe the solution you'd like** If it is possible, the ability to",
+      "score": 83,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
-        "engagement": 16
+        "engagement": 11
       },
       "requests": 4,
-      "latestSignal": "2026-12-16T18:50:46Z",
+      "latestSignal": "2026-12-17T14:35:24Z",
       "keywords": [
         "feature",
         "request",
+        "describe",
         "related",
-        "problem",
-        "please"
+        "problem"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Add opensearch_security.cookie.secure to the production config (4.14.13)",
-          "url": "https://github.com/wazuh/wazuh-dashboard/issues/1861",
-          "createdAt": "2026-12-16T18:50:46Z"
+          "label": "[Feature] Play With External Player",
+          "url": "https://github.com/leonlatsch/Photok/issues/872",
+          "createdAt": "2026-12-17T14:35:24Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: Fullscreen on mobile",
-          "url": "https://github.com/nicholas-eden/townsquare/issues/78",
-          "createdAt": "2026-12-16T18:37:36Z"
+          "label": "[Feature Request]: MCP tools for goals, planning and delivery health",
+          "url": "https://github.com/StevenWeathers/thunderdome-planning-poker/issues/1482",
+          "createdAt": "2026-12-17T14:25:12Z"
         },
         {
           "source": "GitHub",
-          "label": "Tag a user/usecase and create separate statistics for the tagged user/usecase",
-          "url": "https://github.com/evcc-io/evcc/issues/37212",
-          "createdAt": "2026-12-16T18:37:23Z"
+          "label": "Filter training materials by creation or last updated date",
+          "url": "https://github.com/ElixirTeSS/TeSS/issues/1428",
+          "createdAt": "2026-12-17T10:15:03Z"
         },
         {
           "source": "GitHub",
-          "label": "Embeddable map cards for partner sites",
-          "url": "https://github.com/SatcherInstitute/health-equity-tracker/issues/5459",
-          "createdAt": "2026-12-16T18:32:52Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-selected",
-      "title": "Feature Request: Backup installed apps as .apk files to a user-selected internal storage path",
-      "summary": "### Summary Allow backing up installed applications on the device as `.apk` files into a configurable path on internal storage (for example, `/backup/sample.apk` or a custom backup directory), enabling users to keep original installer APKs and reinstall them later when needed. ##",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-16T18:56:15Z",
-      "keywords": [
-        "feature",
-        "request",
-        "selected",
-        "users",
-        "keep"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Backup installed apps as .apk files to a user-selected internal storage path",
-          "url": "https://github.com/l930203811/ZenFile/issues/117",
-          "createdAt": "2026-12-16T18:56:15Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Add a “Hide and lock chat” option",
-          "url": "https://github.com/entinyGram/android/issues/219",
-          "createdAt": "2026-12-16T18:32:15Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-checklist-searched-issues",
-      "title": "Implement onPlayFromSearch() and MEDIA_PLAY_FROM_SEARCH intent filter for voice song search",
-      "summary": "### Pre-submission Checklist - [x] I have searched existing issues to ensure this hasn't been requested before. - [x] This request covers a single, specific improvement. - [x] The issue title is concise and descriptive. ### Category ✨ New Feature ### Is your feature request relat",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-16T18:55:43Z",
-      "keywords": [
-        "checklist",
-        "searched",
-        "issues",
-        "request",
-        "issue"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Implement onPlayFromSearch() and MEDIA_PLAY_FROM_SEARCH intent filter for voice song search",
-          "url": "https://github.com/rukamori/ArchiveTune/issues/1689",
-          "createdAt": "2026-12-16T18:55:43Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "🚀 Feature: neon preview command for full-backend Vercel preview deployments",
-          "url": "https://github.com/neondatabase/neon-pkgs/issues/1533",
-          "createdAt": "2026-12-16T18:29:54Z"
+          "label": "Use two separately authorized Google Drive accounts in one Teammate run",
+          "url": "https://github.com/logancyang/obsidian-copilot/issues/5005",
+          "createdAt": "2026-12-17T09:10:48Z"
         }
       ]
     }

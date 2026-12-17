@@ -2,24 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-14",
-      "clusters": 2,
-      "requests": 10,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-add",
-          "score": 79,
-          "requests": 7
-        },
-        {
-          "id": "emerging-feature-request-related",
-          "score": 61,
-          "requests": 3
-        }
-      ]
-    },
-    {
       "date": "2026-09-15",
       "clusters": 1,
       "requests": 5,
@@ -2218,6 +2200,19 @@
           "id": "emerging-checklist-searched-issues",
           "score": 50,
           "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "clusters": 1,
+      "requests": 4,
+      "sources": 1,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-describe",
+          "score": 83,
+          "requests": 4
         }
       ]
     }
