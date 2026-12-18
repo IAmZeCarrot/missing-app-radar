@@ -1,51 +1,74 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T15:04:18.742Z",
+  "generatedAt": "2026-12-18T15:00:20.594Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-describe",
-      "title": "[Feature] Play With External Player",
-      "summary": "**Is your feature request related to a problem? Please describe.** The default video player is missing a lot of features. It is being worked on though, but it is a rather present issue whenever using the app. **Describe the solution you'd like** If it is possible, the ability to",
-      "score": 83,
+      "id": "emerging-feature-request-related",
+      "title": "[3.x Feature]: Show a short, readable status in the patching dialog when an app update fails",
+      "summary": "**Is your feature request related to a problem? Please describe.** When an Installomator label fails, the patching dialog list shows Installomator's own status text for that app. For example, after Alfred 6 and the Cursor rename to Grok Build, both apps failed with exit code 8 on",
+      "score": 50,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
-        "engagement": 11
+        "volume": 22,
+        "engagement": 0
       },
-      "requests": 4,
-      "latestSignal": "2026-12-17T14:35:24Z",
+      "requests": 2,
+      "latestSignal": "2026-12-18T14:38:39Z",
       "keywords": [
         "feature",
         "request",
-        "describe",
         "related",
-        "problem"
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature] Play With External Player",
-          "url": "https://github.com/leonlatsch/Photok/issues/872",
-          "createdAt": "2026-12-17T14:35:24Z"
+          "label": "[3.x Feature]: Show a short, readable status in the patching dialog when an app update fails",
+          "url": "https://github.com/App-Auto-Patch/App-Auto-Patch/issues/377",
+          "createdAt": "2026-12-18T14:38:39Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request]: MCP tools for goals, planning and delivery health",
-          "url": "https://github.com/StevenWeathers/thunderdome-planning-poker/issues/1482",
-          "createdAt": "2026-12-17T14:25:12Z"
+          "label": "[Feature]: Unified Contract Management Module (End-to-End Lifecycle & Calendar Integration)",
+          "url": "https://github.com/grokability/snipe-it/issues/20317",
+          "createdAt": "2026-12-18T14:37:30Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-add",
+      "title": "Feature Request: Add PAW Book Management and Cube View Integration Tools",
+      "summary": "### Description It would be very useful to extend the TM1 MCP Server with IBM Planning Analytics Workspace (PAW) Book management capabilities. Currently, the MCP server provides several tools for interacting with TM1 objects. However, it would be great if AI assistants could also",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-18T13:54:19Z",
+      "keywords": [
+        "feature",
+        "request",
+        "add",
+        "very",
+        "useful"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Add PAW Book Management and Cube View Integration Tools",
+          "url": "https://github.com/flameY3T1/tm1-mcp-server/issues/42",
+          "createdAt": "2026-12-18T13:54:19Z"
         },
         {
           "source": "GitHub",
-          "label": "Filter training materials by creation or last updated date",
-          "url": "https://github.com/ElixirTeSS/TeSS/issues/1428",
-          "createdAt": "2026-12-17T10:15:03Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Use two separately authorized Google Drive accounts in one Teammate run",
-          "url": "https://github.com/logancyang/obsidian-copilot/issues/5005",
-          "createdAt": "2026-12-17T09:10:48Z"
+          "label": "Feature request: add custom modifiers to a price check (\"what if\" pricing)",
+          "url": "https://github.com/Fearrrrrrrrrrwq/poe-price-check/issues/2",
+          "createdAt": "2026-12-18T12:57:52Z"
         }
       ]
     }
