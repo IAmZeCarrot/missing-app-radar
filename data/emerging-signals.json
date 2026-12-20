@@ -1,133 +1,180 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T14:10:16.605Z",
+  "generatedAt": "2026-12-20T14:32:28.739Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-add",
-      "title": "Feature Request: Add a \"Startup Location\" setting to remember the last opened folder",
-      "summary": "### What problem does this solve? ### Summary Currently, **OpenFile** always launches on the **Home** page (categories and storage). Adding a **Startup Location** option in Settings would let users resume directly in the last folder or path they were browsing. ### Requested Behav",
+      "id": "emerging-feature-request-like",
+      "title": "[Feature]: Share sazam to meetube",
+      "summary": "### Which app? MeeTube (phone or tablet) ### What would you like MeeTube to do? Feature Request: Shazam to MeeTube Auto-Play Integration Hello MeeTube Developer, Please add support for Shazam shared text. When I tap Share in Shazam and select MeeTube, I want MeeTube to: 1. Automa",
       "score": 83,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
         "engagement": 11
       },
-      "requests": 5,
-      "latestSignal": "2026-12-19T14:07:54Z",
+      "requests": 8,
+      "latestSignal": "2026-12-20T14:30:15Z",
       "keywords": [
         "feature",
         "request",
-        "add",
-        "problem",
-        "summary"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Add a \"Startup Location\" setting to remember the last opened folder",
-          "url": "https://github.com/sumon317/OpenFile/issues/19",
-          "createdAt": "2026-12-19T14:07:54Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Generate PDF page thumbnails in the file browser",
-          "url": "https://github.com/sumon317/OpenFile/issues/18",
-          "createdAt": "2026-12-19T13:42:24Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Auto-enable embedded subtitles by default and persist subtitle state across videos",
-          "url": "https://github.com/sumon317/OpenFile/issues/17",
-          "createdAt": "2026-12-19T13:37:53Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Playback controls for the read-aloud feature",
-          "url": "https://github.com/anthropics/claude-code/issues/118754",
-          "createdAt": "2026-12-19T13:34:57Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature]: Add more features?",
-          "url": "https://github.com/RavelloH/InsightFlare/issues/262",
-          "createdAt": "2026-12-19T12:02:43Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-related",
-      "title": "feat: easier access to desktop logs and logging of renderer crashes",
-      "summary": "**Is your feature request related to a problem? Please describe.** I ran into a blank main window after a long session (#3380) and could not find out what happened, for three reasons: 1. There is no way to get to the log files from the app. The settings popup has \"Show dev tools\"",
-      "score": 72,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 11
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-19T13:43:21Z",
-      "keywords": [
-        "feature",
-        "request",
-        "related",
-        "problem",
+        "like",
+        "app",
         "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "feat: easier access to desktop logs and logging of renderer crashes",
-          "url": "https://github.com/ffxiv-teamcraft/ffxiv-teamcraft/issues/3381",
-          "createdAt": "2026-12-19T13:43:21Z"
+          "label": "[Feature]: Share sazam to meetube",
+          "url": "https://github.com/yashoncode/meetube/issues/666",
+          "createdAt": "2026-12-20T14:30:15Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: Reduce repeated enumeration of OneDrive Personal shared folders in monitor mode",
-          "url": "https://github.com/abraunegg/onedrive/issues/4020",
-          "createdAt": "2026-12-19T10:31:06Z"
+          "label": "Support for SunEnergyXT BK215/BK215 Plus",
+          "url": "https://github.com/evcc-io/evcc/issues/37337",
+          "createdAt": "2026-12-20T13:55:42Z"
         },
         {
           "source": "GitHub",
-          "label": "Display backup history on the dashboard for externally managed repositories",
-          "url": "https://github.com/garethgeorge/backrest/issues/1525",
-          "createdAt": "2026-12-19T05:16:39Z"
+          "label": "Feature Request: Resume Interrupted Tasks After Usage Limit Reset",
+          "url": "https://github.com/openai/codex/issues/69608",
+          "createdAt": "2026-12-20T13:46:53Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "A key:value and/or secret store inside the app.",
+          "url": "https://github.com/ingres-si/ingressi/issues/429",
+          "createdAt": "2026-12-20T13:45:07Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request]: Explicit per-session directory/project selection in Agent View, workspace isolation on switch, and /remove-dir",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/2725",
+          "createdAt": "2026-12-20T13:37:53Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Support Searching Windows System Tools and Settings",
+          "url": "https://github.com/Rover1218/PixelPerch/issues/288",
+          "createdAt": "2026-12-20T09:26:07Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Add an option to completely hide the region capture toolbar",
+          "url": "https://github.com/ShareX/ShareX/issues/9479",
+          "createdAt": "2026-12-20T05:26:36Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Support splitting a conversation from a selected message",
+          "url": "https://github.com/openai/codex/issues/69519",
+          "createdAt": "2026-12-20T04:02:28Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-problem",
-      "title": "[Feature Request] Optional mindful opening delay for selected distracting apps",
-      "summary": "## Problem or Idea As a distraction-free launcher, adding a tiny bit of intentional friction before launching user-selected apps (social media, short-form video, etc.) helps curb mindless opening without needing a heavy digital-wellbeing suite. ## Proposed Solution - **Settings:*",
-      "score": 61,
+      "id": "emerging-feature-request-add",
+      "title": "[Feature request] Automation condition to check if an app is already running in the background",
+      "summary": "## Type Feature request ## Request Add an automation condition that checks whether a selected app is already running in the background (process running), not just whether its window is visible. Use case: an automation starts an app on a condition. Before opening it, the automatio",
+      "score": 57,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 11
+        "engagement": 7
       },
       "requests": 2,
-      "latestSignal": "2026-12-19T13:27:16Z",
+      "latestSignal": "2026-12-20T14:19:18Z",
       "keywords": [
         "feature",
         "request",
-        "problem",
-        "idea",
-        "media"
+        "add",
+        "checks",
+        "not"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request] Optional mindful opening delay for selected distracting apps",
-          "url": "https://github.com/bonfiglioalessio/openLauncher/issues/49",
-          "createdAt": "2026-12-19T13:27:16Z"
+          "label": "[Feature request] Automation condition to check if an app is already running in the background",
+          "url": "https://github.com/yash-srivastava/Overdrive-release/issues/2466",
+          "createdAt": "2026-12-20T14:19:18Z"
         },
         {
           "source": "GitHub",
-          "label": "​Feature Request] Swipe-to-dismiss bottom media card & prevent overlap with bottom favorite",
-          "url": "https://github.com/bonfiglioalessio/openLauncher/issues/48",
-          "createdAt": "2026-12-19T13:26:46Z"
+          "label": "\\[Feature Request\\] Add Android and CPU Architecture Compatibility Checks for Plugin CLI Dependencies",
+          "url": "https://github.com/Sanuu7/AndroidHarness/issues/200",
+          "createdAt": "2026-12-20T10:13:43Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-add",
+      "title": "[Feature Request] Add an \"All in\" option to find >85% CV matches ignoring job preferences",
+      "summary": "### Description It would be great to add an **\"All in\"** option to the app that searches for job openings based solely on what the app knows from the user's CV, returning any position with a match score above **85%**. Unlike the standard search, this mode should **ignore the use",
+      "score": 57,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 7
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-20T14:13:38Z",
+      "keywords": [
+        "feature",
+        "request",
+        "add",
+        "option",
+        "app"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Add an \"All in\" option to find >85% CV matches ignoring job preferences",
+          "url": "https://github.com/JaimeGR23/radar/issues/84",
+          "createdAt": "2026-12-20T14:13:38Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: theme-based fill option for selected Top Apps",
+          "url": "https://github.com/ardia-browser/ardia/issues/12581",
+          "createdAt": "2026-12-20T13:54:57Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-searched-existing-issues",
+      "title": "Maintaining Pitch in a Song",
+      "summary": "### Pre-submission Checklist - [x] I have searched existing issues to ensure this hasn't been requested before. - [x] This request covers a single, specific improvement. - [x] The issue title is concise and descriptive. ### Category ✨ New Feature ### Is your feature request relat",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-20T14:23:34Z",
+      "keywords": [
+        "searched",
+        "existing",
+        "issues",
+        "before",
+        "request"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Maintaining Pitch in a Song",
+          "url": "https://github.com/rukamori/ArchiveTune/issues/1695",
+          "createdAt": "2026-12-20T14:23:34Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Independent E2EE Private Vault for Every Drive",
+          "url": "https://github.com/Mahmud0808/TeleDrive/issues/255",
+          "createdAt": "2026-12-20T14:20:10Z"
         }
       ]
     }
