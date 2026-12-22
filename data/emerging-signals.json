@@ -1,238 +1,92 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T17:54:53.295Z",
+  "generatedAt": "2026-12-22T15:52:43.143Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-there",
-      "title": "Feature request - make the in-built chat/agent-host UI optional for external-MCP users.",
-      "summary": "## Summary I drive Conduit through its MCP server as the vault + connection backend for an external agent (VS Code Copilot with my own BYOK endpoint), rather than using Conduit's in-built chat. In v1.0.0 the in-built chat/agent-host is the primary surface and there's no way to m",
-      "score": 86,
+      "id": "emerging-feature-request-solution",
+      "title": "CPU requirement downgrade",
+      "summary": "### AI Policy Acknowledgement - [x] I have read and understood the AI policy. ### The feature request Error when trying to connect to repositories : \"CPU ISA level is lower than required\" The app fails to start on a CPU that supports x86-64-v2 but not v3. ### Proposed solution De",
+      "score": 75,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
+        "volume": 33,
         "engagement": 14
       },
-      "requests": 4,
-      "latestSignal": "2026-12-21T17:34:31Z",
+      "requests": 3,
+      "latestSignal": "2026-12-22T15:47:42Z",
       "keywords": [
         "feature",
         "request",
-        "there",
-        "way",
-        "external"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request - make the in-built chat/agent-host UI optional for external-MCP users.",
-          "url": "https://github.com/advenimus/conduit-desktop/issues/55",
-          "createdAt": "2026-12-21T17:34:31Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: keyboard shortcut to switch between custom sidebar sections",
-          "url": "https://github.com/anthropics/claude-code/issues/119318",
-          "createdAt": "2026-12-21T17:31:29Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: BooksCraft - QuickBooks alternative",
-          "url": "https://github.com/storytold/craft-launcher/issues/318",
-          "createdAt": "2026-10-13T16:26:44Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: External Progress Syncing Support",
-          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
-          "createdAt": "2026-08-16T02:34:17Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-show-app-open",
-      "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-      "summary": "Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other&#x27;s chat, including automatic switch once a limit is reached and the best part is that it needs no acco",
-      "score": 78,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 28
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-21T12:26:22Z",
-      "keywords": [
-        "show",
+        "solution",
         "app",
-        "open",
-        "source",
-        "apache"
+        "fails"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
-          "source": "Hacker News",
-          "label": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-          "url": "https://news.ycombinator.com/item?id=50989640",
-          "createdAt": "2026-12-21T12:26:22Z"
+          "source": "GitHub",
+          "label": "CPU requirement downgrade",
+          "url": "https://github.com/desktop-plus/desktop-plus/issues/355",
+          "createdAt": "2026-12-22T15:47:42Z"
         },
         {
-          "source": "Hacker News",
-          "label": "Show HN: Vespin – a Slack style workspace for coding agents",
-          "url": "https://news.ycombinator.com/item?id=50978303",
-          "createdAt": "2026-12-20T16:06:19Z"
+          "source": "GitHub",
+          "label": "[Feature]: State the notice on a rejected settings file in the settings spec",
+          "url": "https://github.com/Kiriketsuki/raktar-code/issues/202",
+          "createdAt": "2026-12-22T15:47:22Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "100khz Wideband Q65b Decoding, EME Doppler Correction & MAP65 UDP Integration.",
+          "url": "https://github.com/dividebysandwich/sdroxide/issues/1080",
+          "createdAt": "2026-12-22T10:23:20Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-search",
-      "title": "[Feature Request] Native Web Search, Web Browsing and MCP Client Support",
-      "summary": "Any plans to add web search or MCP support to the Android app? It would be really useful to let local models search the web and fetch URLs directly from the chat. Being able to add custom MCP servers in settings would be great too. Would love to see this in a future release. Than",
+      "id": "emerging-feature-searched-existing",
+      "title": "[FEATURE] Desktop: \"Copy on select\" for the conversation, not only the terminal",
+      "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
       "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 33,
-        "engagement": 11
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-21T17:39:36Z",
-      "keywords": [
-        "feature",
-        "request",
-        "search",
-        "support",
-        "add"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Native Web Search, Web Browsing and MCP Client Support",
-          "url": "https://github.com/IPADS-SAI/Mobiinfer-Android/issues/390",
-          "createdAt": "2026-12-21T17:39:36Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Metrolist support",
-          "url": "https://github.com/metaljay/firetv-voice-search/issues/2",
-          "createdAt": "2026-12-21T17:34:42Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request : Page splitting tool",
-          "url": "https://github.com/NeDDy3z/Sponka/issues/404",
-          "createdAt": "2026-12-21T13:32:51Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-add",
-      "title": "[Feature Request] Add Third party file explorer app when choosing files",
-      "summary": "Apps like Mixplorer and MT Manager etc. should be selectable when exporting importing or selecting files.",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
+        "volume": 44,
         "engagement": 0
       },
-      "requests": 3,
-      "latestSignal": "2026-12-21T17:47:27Z",
+      "requests": 4,
+      "latestSignal": "2026-12-22T15:49:56Z",
       "keywords": [
         "feature",
-        "request",
-        "add",
-        "third",
-        "party"
+        "searched",
+        "existing",
+        "hasn",
+        "been"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request] Add Third party file explorer app when choosing files",
-          "url": "https://github.com/udarmolota/RimDroid/issues/78",
-          "createdAt": "2026-12-21T17:47:27Z"
+          "label": "[FEATURE] Desktop: \"Copy on select\" for the conversation, not only the terminal",
+          "url": "https://github.com/anthropics/claude-code/issues/119624",
+          "createdAt": "2026-12-22T15:49:56Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Add Polish (pl) localization",
-          "url": "https://github.com/bearcraft-studios/pdfcraft-android/issues/117",
-          "createdAt": "2026-12-21T17:24:53Z"
+          "label": "**Feature Request: Full WPF and XAML Support with IntelliSense and Visual Designer**",
+          "url": "https://github.com/l0ng-ai/openidea/issues/12293",
+          "createdAt": "2026-12-22T15:48:18Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] Unauthorized Remote Access Detection and Prevention",
-          "url": "https://github.com/deminimis/minimalfirewall/issues/245",
-          "createdAt": "2026-12-21T15:38:53Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-like",
-      "title": "Support move operation",
-      "summary": "--- **If this is your first feature request, read our [contribution guidelines](../blob/master/CONTRIBUTING.md#requesting-a-new-feature).** --- #### Pre-Submission checklist <!-- Check items by adding an x like this: - [x] I'm checked ---> - [x] There is no existing issue that al",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-21T17:46:16Z",
-      "keywords": [
-        "feature",
-        "request",
-        "like",
-        "there",
-        "issue"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Support move operation",
-          "url": "https://github.com/thies2005/CloudBridge/issues/49",
-          "createdAt": "2026-12-21T17:46:16Z"
+          "label": "[FEATURE] Scrapbook pane: keep text snippets across sessions, readable by me and by Claude",
+          "url": "https://github.com/anthropics/claude-code/issues/119606",
+          "createdAt": "2026-12-22T15:39:38Z"
         },
         {
           "source": "GitHub",
-          "label": "Offering to help as a co-maintainer",
-          "url": "https://github.com/paladini/harness-score/issues/225",
-          "createdAt": "2026-12-21T13:50:07Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-keep",
-      "title": "Feature Request, ( Dynamic covers/Canvas: auto-expand container for Canvas and keep normal square size for static/animated covers )",
-      "summary": "(**yo i have a problem with this and I want a feature related to this**) Currently, the app forces a compromise with covers and Canvas depending on the layout/module: - Expanded/zoomed cover mode works well when a track has a Canvas, but crops regular static covers. - Normal squa",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-21T17:36:29Z",
-      "keywords": [
-        "feature",
-        "request",
-        "keep",
-        "problem",
-        "related"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature Request, ( Dynamic covers/Canvas: auto-expand container for Canvas and keep normal square size for static/animated covers )",
-          "url": "https://github.com/realidkroo/Mochy-Music/issues/769",
-          "createdAt": "2026-12-21T17:36:29Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Keep a dive center's stamp and print it in the PDF logbook",
-          "url": "https://github.com/submersion-app/submersion/issues/6013",
-          "createdAt": "2026-12-21T17:26:05Z"
+          "label": "[FEATURE] Tell Claude which device each message was sent from (Remote Control / mobile)",
+          "url": "https://github.com/anthropics/claude-code/issues/119601",
+          "createdAt": "2026-12-22T15:34:30Z"
         }
       ]
     }
