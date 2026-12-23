@@ -1,92 +1,133 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T15:52:43.143Z",
+  "generatedAt": "2026-12-23T15:47:32.271Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-solution",
-      "title": "CPU requirement downgrade",
-      "summary": "### AI Policy Acknowledgement - [x] I have read and understood the AI policy. ### The feature request Error when trying to connect to repositories : \"CPU ISA level is lower than required\" The app fails to start on a CPU that supports x86-64-v2 but not v3. ### Proposed solution De",
-      "score": 75,
+      "id": "emerging-feature-request-related",
+      "title": "API proposal: ISystemFontProvider, system fonts without the render backend",
+      "summary": "### Is your feature request related to a problem? Please describe. System fonts come from the render backend today. Font collections already match, simulate, cache and choose fallback fonts, so little is left of the font manager abstraction. `IFontManagerImpl` finds a font and re",
+      "score": 88,
       "scoreComponents": {
         "base": 28,
-        "volume": 33,
-        "engagement": 14
+        "volume": 44,
+        "engagement": 16
       },
-      "requests": 3,
-      "latestSignal": "2026-12-22T15:47:42Z",
+      "requests": 6,
+      "latestSignal": "2026-12-23T15:42:27Z",
       "keywords": [
         "feature",
         "request",
-        "solution",
-        "app",
-        "fails"
+        "related",
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "CPU requirement downgrade",
-          "url": "https://github.com/desktop-plus/desktop-plus/issues/355",
-          "createdAt": "2026-12-22T15:47:42Z"
+          "label": "API proposal: ISystemFontProvider, system fonts without the render backend",
+          "url": "https://github.com/AvaloniaUI/Avalonia/issues/23329",
+          "createdAt": "2026-12-23T15:42:27Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature]: State the notice on a rejected settings file in the settings spec",
-          "url": "https://github.com/Kiriketsuki/raktar-code/issues/202",
-          "createdAt": "2026-12-22T15:47:22Z"
+          "label": "Release workflow: publish the GitHub release independently of the Google Play upload",
+          "url": "https://github.com/austinried/subtracks/issues/225",
+          "createdAt": "2026-12-23T15:41:51Z"
         },
         {
           "source": "GitHub",
-          "label": "100khz Wideband Q65b Decoding, EME Doppler Correction & MAP65 UDP Integration.",
-          "url": "https://github.com/dividebysandwich/sdroxide/issues/1080",
-          "createdAt": "2026-12-22T10:23:20Z"
+          "label": "Temporary scrobble",
+          "url": "https://github.com/kawaiiDango/pano-scrobbler/issues/1086",
+          "createdAt": "2026-12-23T15:37:40Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature]: Run the real app in a window on a GitHub runner",
+          "url": "https://github.com/Kiriketsuki/raktar-code/issues/373",
+          "createdAt": "2026-12-23T15:18:03Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "feat(tool/setup): discover newly matching instrumentations when otel.instrumentation.go already exists",
+          "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/2096",
+          "createdAt": "2026-12-23T14:55:20Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "AutoLISP: Support transient graphics and real-time viewport events (GRDRAW, GRVECS, GRREAD)",
+          "url": "https://github.com/storytold/cadcraft/issues/4702",
+          "createdAt": "2026-12-23T13:33:10Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-searched-existing",
-      "title": "[FEATURE] Desktop: \"Copy on select\" for the conversation, not only the terminal",
-      "summary": "### Preflight Checklist - [x] I have searched [existing requests](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20label%3Aenhancement) and this feature hasn't been requested yet - [x] This is a single feature request (not multiple features) ### Problem Statement I",
-      "score": 72,
+      "id": "emerging-feature-request-video",
+      "title": "Feature request: Batch video cropping with multi-video preview and per-video framing",
+      "summary": "Follow-up issue split from PR #950 per `CONTRIBUTING.md`. ## English ### Problem When selecting multiple video files (`mp4`, `mov`, `mkv`), **Crop Video** is not offered in the wheel (`FeatureCatalog.multipleTools`), forcing users to crop clips one by one. ### Proposal Enable seq",
+      "score": 66,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
-        "engagement": 0
+        "volume": 22,
+        "engagement": 16
       },
-      "requests": 4,
-      "latestSignal": "2026-12-22T15:49:56Z",
+      "requests": 2,
+      "latestSignal": "2026-12-23T15:25:21Z",
       "keywords": [
         "feature",
-        "searched",
-        "existing",
-        "hasn",
-        "been"
+        "request",
+        "video",
+        "per",
+        "follow"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEATURE] Desktop: \"Copy on select\" for the conversation, not only the terminal",
-          "url": "https://github.com/anthropics/claude-code/issues/119624",
-          "createdAt": "2026-12-22T15:49:56Z"
+          "label": "Feature request: Batch video cropping with multi-video preview and per-video framing",
+          "url": "https://github.com/orkunisitmak/nashi-app/issues/956",
+          "createdAt": "2026-12-23T15:25:21Z"
         },
         {
           "source": "GitHub",
-          "label": "**Feature Request: Full WPF and XAML Support with IntelliSense and Visual Designer**",
-          "url": "https://github.com/l0ng-ai/openidea/issues/12293",
-          "createdAt": "2026-12-22T15:48:18Z"
+          "label": "Feature request: Auto-tracking / reframing (head & person) for Crop Video",
+          "url": "https://github.com/orkunisitmak/nashi-app/issues/955",
+          "createdAt": "2026-12-23T15:25:19Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-also",
+      "title": "Feature request: a touchpad scroll speed setting, separate from the pointer speed",
+      "summary": "On a touchpad the pointer speed setting also changes how far two finger scrolling goes, in Android and Linux apps. I like a fast pointer (5 on the -7 to 7 scale), but then scrolling is 60% stronger than at the default of 0, which is too sensitive for me. At 0 scrolling feels righ",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-23T15:22:35Z",
+      "keywords": [
+        "feature",
+        "request",
+        "also",
+        "apps",
+        "like"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature request: a touchpad scroll speed setting, separate from the pointer speed",
+          "url": "https://github.com/mateusseiboth/android_device_pc_x86_64/issues/534",
+          "createdAt": "2026-12-23T15:22:35Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE] Scrapbook pane: keep text snippets across sessions, readable by me and by Claude",
-          "url": "https://github.com/anthropics/claude-code/issues/119606",
-          "createdAt": "2026-12-22T15:39:38Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] Tell Claude which device each message was sent from (Remote Control / mobile)",
-          "url": "https://github.com/anthropics/claude-code/issues/119601",
-          "createdAt": "2026-12-22T15:34:30Z"
+          "label": "[Feature Request] Always on top excluding full screen apps",
+          "url": "https://github.com/BUG-INVADE/Bug-Clicker-download/issues/48",
+          "createdAt": "2026-12-23T15:19:10Z"
         }
       ]
     }
