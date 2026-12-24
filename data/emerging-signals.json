@@ -1,105 +1,105 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T15:47:32.271Z",
+  "generatedAt": "2026-12-24T15:42:14.433Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "API proposal: ISystemFontProvider, system fonts without the render backend",
-      "summary": "### Is your feature request related to a problem? Please describe. System fonts come from the render backend today. Font collections already match, simulate, cache and choose fallback fonts, so little is left of the font manager abstraction. `IFontManagerImpl` finds a font and re",
-      "score": 88,
+      "id": "emerging-feature-request-searched",
+      "title": "[Feature Request] A dedicated Radio page instead of a pop-up / 팝업 대신 전용 라디오 페이지 제공",
+      "summary": "### 작성 전 확인 / Before you file - [x] 열린 이슈와 닫힌 이슈를 검색했고, 아직 제안되지 않았습니다. / I searched the open and closed issues and this isn't requested yet. ### 어떤 화면에 대한 제안인가요? / Which look is this for? 재설계 / Redesign ### 원하는 기능과 이유 / What you'd like, and why I'd love to see the Radio section f",
+      "score": 83,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
-        "engagement": 16
+        "engagement": 11
       },
-      "requests": 6,
-      "latestSignal": "2026-12-23T15:42:27Z",
+      "requests": 4,
+      "latestSignal": "2026-12-24T15:31:42Z",
       "keywords": [
         "feature",
         "request",
-        "related",
-        "problem",
-        "please"
+        "searched",
+        "requested",
+        "yet"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "API proposal: ISystemFontProvider, system fonts without the render backend",
-          "url": "https://github.com/AvaloniaUI/Avalonia/issues/23329",
-          "createdAt": "2026-12-23T15:42:27Z"
+          "label": "[Feature Request] A dedicated Radio page instead of a pop-up / 팝업 대신 전용 라디오 페이지 제공",
+          "url": "https://github.com/oneulddu/Retrine/issues/343",
+          "createdAt": "2026-12-24T15:31:42Z"
         },
         {
           "source": "GitHub",
-          "label": "Release workflow: publish the GitHub release independently of the Google Play upload",
-          "url": "https://github.com/austinried/subtracks/issues/225",
-          "createdAt": "2026-12-23T15:41:51Z"
+          "label": "[FEATURE] Desktop app, Code tab: setting to turn off informational pop-up cards",
+          "url": "https://github.com/anthropics/claude-code/issues/120274",
+          "createdAt": "2026-12-24T15:23:04Z"
         },
         {
           "source": "GitHub",
-          "label": "Temporary scrobble",
-          "url": "https://github.com/kawaiiDango/pano-scrobbler/issues/1086",
-          "createdAt": "2026-12-23T15:37:40Z"
+          "label": "[FEATURE] Desktop app: continue the same local session on another computer (same account, same synced folder)",
+          "url": "https://github.com/anthropics/claude-code/issues/120273",
+          "createdAt": "2026-12-24T15:15:55Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature]: Run the real app in a window on a GitHub runner",
-          "url": "https://github.com/Kiriketsuki/raktar-code/issues/373",
-          "createdAt": "2026-12-23T15:18:03Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "feat(tool/setup): discover newly matching instrumentations when otel.instrumentation.go already exists",
-          "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/2096",
-          "createdAt": "2026-12-23T14:55:20Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "AutoLISP: Support transient graphics and real-time viewport events (GRDRAW, GRVECS, GRREAD)",
-          "url": "https://github.com/storytold/cadcraft/issues/4702",
-          "createdAt": "2026-12-23T13:33:10Z"
+          "label": "[FEATURE] One account-level memory for all computers, Claude chat and Claude Code",
+          "url": "https://github.com/anthropics/claude-code/issues/120272",
+          "createdAt": "2026-12-24T15:13:46Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-video",
-      "title": "Feature request: Batch video cropping with multi-video preview and per-video framing",
-      "summary": "Follow-up issue split from PR #950 per `CONTRIBUTING.md`. ## English ### Problem When selecting multiple video files (`mp4`, `mov`, `mkv`), **Crop Video** is not offered in the wheel (`FeatureCatalog.multipleTools`), forcing users to crop clips one by one. ### Proposal Enable seq",
-      "score": 66,
+      "id": "emerging-feature-request-app",
+      "title": "Feature request Display Absolute Timestamps",
+      "summary": "Hi, it will be helpful that if this app can display absolute timestamp. So, it will display fixed time date instead yesterday or a day ago What do you think?",
+      "score": 79,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
-        "engagement": 16
+        "volume": 44,
+        "engagement": 7
       },
-      "requests": 2,
-      "latestSignal": "2026-12-23T15:25:21Z",
+      "requests": 4,
+      "latestSignal": "2026-12-24T15:41:41Z",
       "keywords": [
         "feature",
         "request",
-        "video",
-        "per",
-        "follow"
+        "app",
+        "apps",
+        "many"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: Batch video cropping with multi-video preview and per-video framing",
-          "url": "https://github.com/orkunisitmak/nashi-app/issues/956",
-          "createdAt": "2026-12-23T15:25:21Z"
+          "label": "Feature request Display Absolute Timestamps",
+          "url": "https://github.com/Dimillian/IceCubesApp/issues/2567",
+          "createdAt": "2026-12-24T15:41:41Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Auto-tracking / reframing (head & person) for Crop Video",
-          "url": "https://github.com/orkunisitmak/nashi-app/issues/955",
-          "createdAt": "2026-12-23T15:25:19Z"
+          "label": "Feature request: 一键为照片添加尼康风格边框",
+          "url": "https://github.com/AchooLuv/NikonLink/issues/7",
+          "createdAt": "2026-12-24T15:40:13Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: Combine Rules and workspace launch",
+          "url": "https://github.com/anomalyco/spaceman/issues/1028",
+          "createdAt": "2026-12-24T15:39:59Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Use ASWebAuthenticationSession for sign in so passkeys work",
+          "url": "https://github.com/yelanxin/OxiTide/issues/32",
+          "createdAt": "2026-12-24T15:34:10Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-also",
-      "title": "Feature request: a touchpad scroll speed setting, separate from the pointer speed",
-      "summary": "On a touchpad the pointer speed setting also changes how far two finger scrolling goes, in Android and Linux apps. I like a fast pointer (5 on the -7 to 7 scale), but then scrolling is 60% stronger than at the default of 0, which is too sensitive for me. At 0 scrolling feels righ",
+      "id": "emerging-feature-request-automatically",
+      "title": "Feature request: choose a save folder, or export saves automatically (for FolderSync/Nextcloud etc.)",
+      "summary": "There is no feature request template, so this is a plain issue. Sorry if there is a better place for it. **Request:** a way to keep in-game saves in a folder the user picks, or to export them there automatically. **Why:** I sync saves between devices with FolderSync and Nextcloud",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -107,27 +107,62 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-23T15:22:35Z",
+      "latestSignal": "2026-12-24T15:41:10Z",
       "keywords": [
         "feature",
         "request",
-        "also",
-        "apps",
-        "like"
+        "automatically",
+        "there",
+        "way"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: a touchpad scroll speed setting, separate from the pointer speed",
-          "url": "https://github.com/mateusseiboth/android_device_pc_x86_64/issues/534",
-          "createdAt": "2026-12-23T15:22:35Z"
+          "label": "Feature request: choose a save folder, or export saves automatically (for FolderSync/Nextcloud etc.)",
+          "url": "https://github.com/Sekyleky/Zakuroishi/issues/1",
+          "createdAt": "2026-12-24T15:41:10Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] Always on top excluding full screen apps",
-          "url": "https://github.com/BUG-INVADE/Bug-Clicker-download/issues/48",
-          "createdAt": "2026-12-23T15:19:10Z"
+          "label": "Feature Request: External Progress Syncing Support",
+          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
+          "createdAt": "2026-08-16T02:34:17Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-fastapi-generated-service",
+      "title": "Inject resolved FastAPI dependencies into generated service method arguments",
+      "summary": "**Is your feature request related to a problem? Please describe.** `operation_dependencies` lets a generated route run dependencies before calling the service method. That works for checks that only need to run, such as validating a request header. A dependency can also produce s",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-24T15:22:56Z",
+      "keywords": [
+        "fastapi",
+        "generated",
+        "service",
+        "method",
+        "feature"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Inject resolved FastAPI dependencies into generated service method arguments",
+          "url": "https://github.com/datamodel-code-generator/datamodel-code-generator/issues/8476",
+          "createdAt": "2026-12-24T15:22:56Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Add an operation-aware hook for errors raised before a generated FastAPI handler runs",
+          "url": "https://github.com/datamodel-code-generator/datamodel-code-generator/issues/8475",
+          "createdAt": "2026-12-24T15:19:46Z"
         }
       ]
     }
