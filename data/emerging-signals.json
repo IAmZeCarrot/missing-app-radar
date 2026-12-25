@@ -1,58 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T15:42:14.433Z",
+  "generatedAt": "2026-12-25T15:43:24.335Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-searched",
-      "title": "[Feature Request] A dedicated Radio page instead of a pop-up / 팝업 대신 전용 라디오 페이지 제공",
-      "summary": "### 작성 전 확인 / Before you file - [x] 열린 이슈와 닫힌 이슈를 검색했고, 아직 제안되지 않았습니다. / I searched the open and closed issues and this isn't requested yet. ### 어떤 화면에 대한 제안인가요? / Which look is this for? 재설계 / Redesign ### 원하는 기능과 이유 / What you'd like, and why I'd love to see the Radio section f",
-      "score": 83,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 44,
-        "engagement": 11
-      },
-      "requests": 4,
-      "latestSignal": "2026-12-24T15:31:42Z",
-      "keywords": [
-        "feature",
-        "request",
-        "searched",
-        "requested",
-        "yet"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] A dedicated Radio page instead of a pop-up / 팝업 대신 전용 라디오 페이지 제공",
-          "url": "https://github.com/oneulddu/Retrine/issues/343",
-          "createdAt": "2026-12-24T15:31:42Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] Desktop app, Code tab: setting to turn off informational pop-up cards",
-          "url": "https://github.com/anthropics/claude-code/issues/120274",
-          "createdAt": "2026-12-24T15:23:04Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] Desktop app: continue the same local session on another computer (same account, same synced folder)",
-          "url": "https://github.com/anthropics/claude-code/issues/120273",
-          "createdAt": "2026-12-24T15:15:55Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] One account-level memory for all computers, Claude chat and Claude Code",
-          "url": "https://github.com/anthropics/claude-code/issues/120272",
-          "createdAt": "2026-12-24T15:13:46Z"
-        }
-      ]
-    },
-    {
       "id": "emerging-feature-request-app",
-      "title": "Feature request Display Absolute Timestamps",
-      "summary": "Hi, it will be helpful that if this app can display absolute timestamp. So, it will display fixed time date instead yesterday or a day ago What do you think?",
+      "title": "Feature request: return device serial number (Device ID)",
+      "summary": "### Request Please return the device's serial number (the Device ID shown in the Aqara Home app) in the Aqara MCP server, for example as an extra column in `device_base_inquiry`. ### Current behaviour I use the remote server (`https://agent.aqara.com/open/mcp`). `device_base_inqu",
       "score": 79,
       "scoreComponents": {
         "base": 28,
@@ -60,68 +13,33 @@
         "engagement": 7
       },
       "requests": 4,
-      "latestSignal": "2026-12-24T15:41:41Z",
+      "latestSignal": "2026-12-25T15:37:28Z",
       "keywords": [
         "feature",
         "request",
         "app",
-        "apps",
-        "many"
+        "support",
+        "device"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request Display Absolute Timestamps",
-          "url": "https://github.com/Dimillian/IceCubesApp/issues/2567",
-          "createdAt": "2026-12-24T15:41:41Z"
+          "label": "Feature request: return device serial number (Device ID)",
+          "url": "https://github.com/aqara/aqara-mcp-server/issues/9",
+          "createdAt": "2026-12-25T15:37:28Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: 一键为照片添加尼康风格边框",
-          "url": "https://github.com/AchooLuv/NikonLink/issues/7",
-          "createdAt": "2026-12-24T15:40:13Z"
+          "label": "Support for HTTPS client certificates",
+          "url": "https://github.com/bitfireAT/davx5-ose/issues/3201",
+          "createdAt": "2026-12-25T15:16:59Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Combine Rules and workspace launch",
-          "url": "https://github.com/anomalyco/spaceman/issues/1028",
-          "createdAt": "2026-12-24T15:39:59Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Use ASWebAuthenticationSession for sign in so passkeys work",
-          "url": "https://github.com/yelanxin/OxiTide/issues/32",
-          "createdAt": "2026-12-24T15:34:10Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-automatically",
-      "title": "Feature request: choose a save folder, or export saves automatically (for FolderSync/Nextcloud etc.)",
-      "summary": "There is no feature request template, so this is a plain issue. Sorry if there is a better place for it. **Request:** a way to keep in-game saves in a folder the user picks, or to export them there automatically. **Why:** I sync saves between devices with FolderSync and Nextcloud",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-24T15:41:10Z",
-      "keywords": [
-        "feature",
-        "request",
-        "automatically",
-        "there",
-        "way"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: choose a save folder, or export saves automatically (for FolderSync/Nextcloud etc.)",
-          "url": "https://github.com/Sekyleky/Zakuroishi/issues/1",
-          "createdAt": "2026-12-24T15:41:10Z"
+          "label": "Blacksky Support",
+          "url": "https://github.com/Turtlepaw/BlueskyRedirect/issues/3",
+          "createdAt": "2026-12-25T15:14:55Z"
         },
         {
           "source": "GitHub",
@@ -132,37 +50,183 @@
       ]
     },
     {
-      "id": "emerging-fastapi-generated-service",
-      "title": "Inject resolved FastAPI dependencies into generated service method arguments",
-      "summary": "**Is your feature request related to a problem? Please describe.** `operation_dependencies` lets a generated route run dependencies before calling the service method. That works for checks that only need to run, such as validating a request header. A dependency can also produce s",
-      "score": 50,
+      "id": "emerging-show-been-some",
+      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance",
+      "score": 72,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 0
+        "engagement": 22
       },
       "requests": 2,
-      "latestSignal": "2026-12-24T15:22:56Z",
+      "latestSignal": "2026-12-25T12:50:20Z",
       "keywords": [
-        "fastapi",
-        "generated",
-        "service",
-        "method",
-        "feature"
+        "show",
+        "been",
+        "some",
+        "now",
+        "feel"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+          "url": "https://news.ycombinator.com/item?id=51048980",
+          "createdAt": "2026-12-25T12:50:20Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "can't get this whole thing to work on windows via virtualbox..",
+          "url": "https://github.com/hannahbee91/nuxbt/issues/76",
+          "createdAt": "2026-09-05T05:04:54Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-deployment",
+      "title": "Feature Request: Optional SMB Share Management for Deployment Resources",
+      "summary": "**Who has the problem, and how often?** Administrators who use FOG as part of a larger deployment infrastructure, particularly across multiple locations. In our environment, we use additional deployment resources such as software repositories and MDT/LiteTouch deployment shares.",
+      "score": 70,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 20
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-25T13:32:52Z",
+      "keywords": [
+        "feature",
+        "request",
+        "deployment",
+        "problem",
+        "administrators"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Inject resolved FastAPI dependencies into generated service method arguments",
-          "url": "https://github.com/datamodel-code-generator/datamodel-code-generator/issues/8476",
-          "createdAt": "2026-12-24T15:22:56Z"
+          "label": "Feature Request: Optional SMB Share Management for Deployment Resources",
+          "url": "https://github.com/FOGProject/fogproject/issues/3808",
+          "createdAt": "2026-12-25T13:32:52Z"
         },
         {
           "source": "GitHub",
-          "label": "Add an operation-aware hook for errors raised before a generated FastAPI handler runs",
-          "url": "https://github.com/datamodel-code-generator/datamodel-code-generator/issues/8475",
-          "createdAt": "2026-12-24T15:19:46Z"
+          "label": "Improve scanner UI with speed controls and progress estimation",
+          "url": "https://github.com/rustfs/rustfs/issues/10951",
+          "createdAt": "2026-12-25T11:30:19Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-use-without-app",
+      "title": "cg_profile 1.0.0: feature request: a CLI-only mode (sign-in, checks and running programs for each profile without the ChatGPT desktop app), and clear words when a sign-in was revoked",
+      "summary": "## Summary cg_profile keeps accounts apart well when the desktop app signs in. People who use only the CLI (Codex, gateways of dot_bridge, leasekit) have no sign-in of their own in it: they call `codex login` with the right `CODEX_HOME` in the normal browser, and nothing checks t",
+      "score": 66,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 16
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-25T15:25:27Z",
+      "keywords": [
+        "use",
+        "without",
+        "app",
+        "running",
+        "codex"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+          "url": "https://news.ycombinator.com/item?id=51048820",
+          "createdAt": "2026-12-25T12:30:32Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "cg_profile 1.0.0: feature request: a CLI-only mode (sign-in, checks and running programs for each profile without the ChatGPT desktop app), and clear words when a sign-in was revoked",
+          "url": "https://github.com/Azathothas/ToolKit/issues/188",
+          "createdAt": "2026-12-25T15:25:27Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-app",
+      "title": "App Whitelsit, choosing which Apps get microG Services",
+      "summary": "**Is your feature request related to a problem? Please describe.** A clear and concise description of what the problem is. Ex. I'm always frustrated when [...] Some Apps work worse when microG Services is enabled. A common Case is when intrusive Ads is the only Feature that micro",
+      "score": 61,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 0
+      },
+      "requests": 3,
+      "latestSignal": "2026-12-25T15:33:35Z",
+      "keywords": [
+        "feature",
+        "request",
+        "app",
+        "related",
+        "problem"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "App Whitelsit, choosing which Apps get microG Services",
+          "url": "https://github.com/microg/GmsCore/issues/4140",
+          "createdAt": "2026-12-25T15:33:35Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature]: Having the track number shown on the artist page",
+          "url": "https://github.com/PixelPlayerHQ/PixelPlayer/issues/3082",
+          "createdAt": "2026-12-25T15:27:28Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Title: Feature Request: Add option to clear Device Owner (clearDeviceOwnerApp) to allow uninstalling",
+          "url": "https://github.com/aianime0012-coder/TempDeGoogle/issues/10",
+          "createdAt": "2026-12-25T15:17:38Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-add",
+      "title": "[Feature Request] Add support for CloudStream repositories",
+      "summary": "Please add support for importing CloudStream repositories (via repository URL or shortcode) so users can browse, install, and update CloudStream extensions directly in the app. Why it helps: It gives users easy access to a large library of maintained movie, series, and anime prov",
+      "score": 57,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 7
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-25T15:37:53Z",
+      "keywords": [
+        "feature",
+        "request",
+        "add",
+        "users",
+        "extensions"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Add support for CloudStream repositories",
+          "url": "https://github.com/TheARCreactorGUY/Euthopiar/issues/63",
+          "createdAt": "2026-12-25T15:37:53Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: find Claude Desktop extensions that run a local command, and a link that opens Add MCP Server… prefilled",
+          "url": "https://github.com/viticci/MacRemote/issues/37",
+          "createdAt": "2026-12-25T15:25:13Z"
         }
       ]
     }

@@ -2,39 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-22",
-      "clusters": 6,
-      "requests": 15,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-app-add",
-          "score": 72,
-          "requests": 4
-        },
-        {
-          "id": "emerging-requests-feature-request",
-          "score": 66,
-          "requests": 2
-        },
-        {
-          "id": "emerging-feat-distribu-feature",
-          "score": 61,
-          "requests": 3
-        },
-        {
-          "id": "emerging-feature-request-related",
-          "score": 50,
-          "requests": 2
-        },
-        {
-          "id": "emerging-feature-request-add",
-          "score": 50,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-23",
       "clusters": 2,
       "requests": 7,
@@ -2233,6 +2200,39 @@
           "id": "emerging-fastapi-generated-service",
           "score": 50,
           "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "clusters": 6,
+      "requests": 15,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-app",
+          "score": 79,
+          "requests": 4
+        },
+        {
+          "id": "emerging-show-been-some",
+          "score": 72,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-deployment",
+          "score": 70,
+          "requests": 2
+        },
+        {
+          "id": "emerging-use-without-app",
+          "score": 66,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-app",
+          "score": 61,
+          "requests": 3
         }
       ]
     }
