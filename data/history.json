@@ -2,24 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-23",
-      "clusters": 2,
-      "requests": 7,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-related",
-          "score": 72,
-          "requests": 5
-        },
-        {
-          "id": "emerging-feature-existing-request",
-          "score": 50,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-24",
       "clusters": 4,
       "requests": 10,
@@ -2231,6 +2213,39 @@
         },
         {
           "id": "emerging-feature-request-app",
+          "score": 61,
+          "requests": 3
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "clusters": 6,
+      "requests": 18,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-ask-books-x27",
+          "score": 78,
+          "requests": 2
+        },
+        {
+          "id": "emerging-show-been-some",
+          "score": 76,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-related",
+          "score": 72,
+          "requests": 6
+        },
+        {
+          "id": "emerging-feature-request-support",
+          "score": 61,
+          "requests": 3
+        },
+        {
+          "id": "emerging-feature-request-related",
           "score": 61,
           "requests": 3
         }

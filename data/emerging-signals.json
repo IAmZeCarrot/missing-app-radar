@@ -1,51 +1,39 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:43:24.335Z",
+  "generatedAt": "2026-12-26T14:54:22.076Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-app",
-      "title": "Feature request: return device serial number (Device ID)",
-      "summary": "### Request Please return the device's serial number (the Device ID shown in the Aqara Home app) in the Aqara MCP server, for example as an extra column in `device_base_inquiry`. ### Current behaviour I use the remote server (`https://agent.aqara.com/open/mcp`). `device_base_inqu",
-      "score": 79,
+      "id": "emerging-ask-books-x27",
+      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+      "summary": "I&#x27;m planning on trying 75 hard again Jan 1, I did it last year and loved it, but was re-reading some books from the past, looking for other suggestions. A few I read, Can&#x27;t Hurt Me, and Extreme ownership, are two of the ones I recalled the names to. I also read about ul",
+      "score": 78,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
-        "engagement": 7
+        "volume": 22,
+        "engagement": 28
       },
-      "requests": 4,
-      "latestSignal": "2026-12-25T15:37:28Z",
+      "requests": 2,
+      "latestSignal": "2026-12-26T00:02:26Z",
       "keywords": [
-        "feature",
-        "request",
-        "app",
-        "support",
-        "device"
+        "ask",
+        "books",
+        "x27",
+        "looking",
+        "read"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
-          "source": "GitHub",
-          "label": "Feature request: return device serial number (Device ID)",
-          "url": "https://github.com/aqara/aqara-mcp-server/issues/9",
-          "createdAt": "2026-12-25T15:37:28Z"
+          "source": "Hacker News",
+          "label": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+          "url": "https://news.ycombinator.com/item?id=51055389",
+          "createdAt": "2026-12-26T00:02:26Z"
         },
         {
-          "source": "GitHub",
-          "label": "Support for HTTPS client certificates",
-          "url": "https://github.com/bitfireAT/davx5-ose/issues/3201",
-          "createdAt": "2026-12-25T15:16:59Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Blacksky Support",
-          "url": "https://github.com/Turtlepaw/BlueskyRedirect/issues/3",
-          "createdAt": "2026-12-25T15:14:55Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: External Progress Syncing Support",
-          "url": "https://github.com/abdeen-labs/rapid-serial-visual-presentation/issues/12",
-          "createdAt": "2026-08-16T02:34:17Z"
+          "source": "Hacker News",
+          "label": "Ask HN: Books where one page holds what took you years to learn?",
+          "url": "https://news.ycombinator.com/item?id=51028704",
+          "createdAt": "2026-12-23T20:49:18Z"
         }
       ]
     },
@@ -53,11 +41,11 @@
       "id": "emerging-show-been-some",
       "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
       "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance",
-      "score": 72,
+      "score": 76,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 22
+        "engagement": 26
       },
       "requests": 2,
       "latestSignal": "2026-12-25T12:50:20Z",
@@ -85,79 +73,68 @@
       ]
     },
     {
-      "id": "emerging-feature-request-deployment",
-      "title": "Feature Request: Optional SMB Share Management for Deployment Resources",
-      "summary": "**Who has the problem, and how often?** Administrators who use FOG as part of a larger deployment infrastructure, particularly across multiple locations. In our environment, we use additional deployment resources such as software repositories and MDT/LiteTouch deployment shares.",
-      "score": 70,
+      "id": "emerging-feature-request-related",
+      "title": "[FEAT] Autoplay for TTS audio in the phone app",
+      "summary": "### Is your feature request related to a problem? Please describe. Thank you for the app! It's great! I'd love for the Text-To-Speech audio files sent from the host to the phone app to be played automatically. Right now, an audio file is received and needs to be started manually",
+      "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
-        "engagement": 20
+        "volume": 44,
+        "engagement": 0
       },
-      "requests": 2,
-      "latestSignal": "2026-12-25T13:32:52Z",
+      "requests": 6,
+      "latestSignal": "2026-12-26T14:51:50Z",
       "keywords": [
         "feature",
         "request",
-        "deployment",
-        "problem",
-        "administrators"
+        "related",
+        "please",
+        "app"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature Request: Optional SMB Share Management for Deployment Resources",
-          "url": "https://github.com/FOGProject/fogproject/issues/3808",
-          "createdAt": "2026-12-25T13:32:52Z"
+          "label": "[FEAT] Autoplay for TTS audio in the phone app",
+          "url": "https://github.com/cyzus/suzent/issues/1259",
+          "createdAt": "2026-12-26T14:51:50Z"
         },
         {
           "source": "GitHub",
-          "label": "Improve scanner UI with speed controls and progress estimation",
-          "url": "https://github.com/rustfs/rustfs/issues/10951",
-          "createdAt": "2026-12-25T11:30:19Z"
+          "label": "Folder-scoped middleware with _Middleware.cs",
+          "url": "https://github.com/ztrata/dotnet/issues/99",
+          "createdAt": "2026-12-26T14:39:10Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Optional HTTPS for the Local Server (opt-in, off by default)",
+          "url": "https://github.com/capcom6/android-sms-gateway/issues/521",
+          "createdAt": "2026-12-26T14:29:05Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: Member folder sharing, app access to personal folders, and per-user app credentials",
+          "url": "https://github.com/getumbrel/umbrel/issues/2376",
+          "createdAt": "2026-12-26T14:28:04Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Declare the token and the authorization endpoints in the API specs",
+          "url": "https://github.com/aslopek/traquity/issues/313",
+          "createdAt": "2026-12-26T14:26:30Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: LiveContainer + SideInstaller combined IPA (like LiveContainer + SideStore)",
+          "url": "https://github.com/FrizzleM/SideInstaller/issues/270",
+          "createdAt": "2026-12-26T14:17:23Z"
         }
       ]
     },
     {
-      "id": "emerging-use-without-app",
-      "title": "cg_profile 1.0.0: feature request: a CLI-only mode (sign-in, checks and running programs for each profile without the ChatGPT desktop app), and clear words when a sign-in was revoked",
-      "summary": "## Summary cg_profile keeps accounts apart well when the desktop app signs in. People who use only the CLI (Codex, gateways of dot_bridge, leasekit) have no sign-in of their own in it: they call `codex login` with the right `CODEX_HOME` in the normal browser, and nothing checks t",
-      "score": 66,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 16
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-25T15:25:27Z",
-      "keywords": [
-        "use",
-        "without",
-        "app",
-        "running",
-        "codex"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
-          "url": "https://news.ycombinator.com/item?id=51048820",
-          "createdAt": "2026-12-25T12:30:32Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "cg_profile 1.0.0: feature request: a CLI-only mode (sign-in, checks and running programs for each profile without the ChatGPT desktop app), and clear words when a sign-in was revoked",
-          "url": "https://github.com/Azathothas/ToolKit/issues/188",
-          "createdAt": "2026-12-25T15:25:27Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-app",
-      "title": "App Whitelsit, choosing which Apps get microG Services",
-      "summary": "**Is your feature request related to a problem? Please describe.** A clear and concise description of what the problem is. Ex. I'm always frustrated when [...] Some Apps work worse when microG Services is enabled. A common Case is when intrusive Ads is the only Feature that micro",
+      "id": "emerging-feature-request-support",
+      "title": "[Feature Request][Other] Request Android Support",
+      "summary": "Will we have android Support to control magnitude and chat with local AI? Something like Buddy app would be bonus. Local network would be enough we can use lan Bridge.",
       "score": 61,
       "scoreComponents": {
         "base": 28,
@@ -165,68 +142,109 @@
         "engagement": 0
       },
       "requests": 3,
-      "latestSignal": "2026-12-25T15:33:35Z",
+      "latestSignal": "2026-12-26T14:29:14Z",
       "keywords": [
         "feature",
         "request",
-        "app",
-        "related",
-        "problem"
+        "support",
+        "local",
+        "like"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "App Whitelsit, choosing which Apps get microG Services",
-          "url": "https://github.com/microg/GmsCore/issues/4140",
-          "createdAt": "2026-12-25T15:33:35Z"
+          "label": "[Feature Request][Other] Request Android Support",
+          "url": "https://github.com/magnitudedev/magnitude/issues/908",
+          "createdAt": "2026-12-26T14:29:14Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature]: Having the track number shown on the artist page",
-          "url": "https://github.com/PixelPlayerHQ/PixelPlayer/issues/3082",
-          "createdAt": "2026-12-25T15:27:28Z"
+          "label": "[Feature Request] Support Ctrl/Cmd+click on local file links in Agent replies to open with default app",
+          "url": "https://github.com/LodyAI/Lody/issues/5320",
+          "createdAt": "2026-12-26T14:23:49Z"
         },
         {
           "source": "GitHub",
-          "label": "Title: Feature Request: Add option to clear Device Owner (clearDeviceOwnerApp) to allow uninstalling",
-          "url": "https://github.com/aianime0012-coder/TempDeGoogle/issues/10",
-          "createdAt": "2026-12-25T15:17:38Z"
+          "label": "Feature request: let web apps receive shots locally",
+          "url": "https://github.com/eKsiSLe/rela-OtherLM/issues/2",
+          "createdAt": "2026-12-26T14:21:05Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-related",
+      "title": "[Feature Request]",
+      "summary": "### Confirm / 确认 - [x] I have checked the wiki and can't find the feature I'm looking for / 我已经查看过Wiki，没有找到我想要的功能 - [x] I have searched the Issue and found no related feature requests / 我已经搜索过Issue，没有找到相关的功能请求 ### Feature Description / 功能描述 大佬，能把/etc/init.d/nikki-rs文件设置顺序变成「用户 YA",
+      "score": 61,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 0
+      },
+      "requests": 3,
+      "latestSignal": "2026-12-26T14:29:07Z",
+      "keywords": [
+        "feature",
+        "request",
+        "related",
+        "searched",
+        "issue"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature Request]",
+          "url": "https://github.com/CHKayanami/OpenWrt-nikki-rs/issues/1",
+          "createdAt": "2026-12-26T14:29:07Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Add optional local MCP (Model Context Protocol) support to Snapmaker Orca",
+          "url": "https://github.com/Snapmaker/OrcaSlicer/issues/1382",
+          "createdAt": "2026-12-26T12:11:30Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "MCP access to my own jobs",
+          "url": "https://github.com/DaKheera47/job-ops/issues/844",
+          "createdAt": "2026-12-26T09:56:54Z"
         }
       ]
     },
     {
       "id": "emerging-feature-request-add",
-      "title": "[Feature Request] Add support for CloudStream repositories",
-      "summary": "Please add support for importing CloudStream repositories (via repository URL or shortcode) so users can browse, install, and update CloudStream extensions directly in the app. Why it helps: It gives users easy access to a large library of maintained movie, series, and anime prov",
-      "score": 57,
+      "title": "Feature request: Add Turkish (tr) language support",
+      "summary": "Hi! Thanks for building Smooth—the UI looks great and runs really smoothly. Since the app currently supports English and Polish, could you consider adding Turkish (tr) language support in a future release? A quick note for rendering: Turkish uses specific characters (`ç, Ç, ğ, Ğ,",
+      "score": 50,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 7
+        "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-25T15:37:53Z",
+      "latestSignal": "2026-12-26T14:40:53Z",
       "keywords": [
         "feature",
         "request",
         "add",
-        "users",
-        "extensions"
+        "language",
+        "support"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request] Add support for CloudStream repositories",
-          "url": "https://github.com/TheARCreactorGUY/Euthopiar/issues/63",
-          "createdAt": "2026-12-25T15:37:53Z"
+          "label": "Feature request: Add Turkish (tr) language support",
+          "url": "https://github.com/fursonek/smooth/issues/544",
+          "createdAt": "2026-12-26T14:40:53Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: find Claude Desktop extensions that run a local command, and a link that opens Add MCP Server… prefilled",
-          "url": "https://github.com/viticci/MacRemote/issues/37",
-          "createdAt": "2026-12-25T15:25:13Z"
+          "label": "Feature request: Arabic language support (العربية)",
+          "url": "https://github.com/blaineam/Afterglow/issues/7",
+          "createdAt": "2026-12-26T14:10:57Z"
         }
       ]
     }
