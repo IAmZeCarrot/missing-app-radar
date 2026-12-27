@@ -1,42 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T14:54:22.076Z",
+  "generatedAt": "2026-12-27T15:20:46.427Z",
   "clusters": [
-    {
-      "id": "emerging-ask-books-x27",
-      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
-      "summary": "I&#x27;m planning on trying 75 hard again Jan 1, I did it last year and loved it, but was re-reading some books from the past, looking for other suggestions. A few I read, Can&#x27;t Hurt Me, and Extreme ownership, are two of the ones I recalled the names to. I also read about ul",
-      "score": 78,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 28
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-26T00:02:26Z",
-      "keywords": [
-        "ask",
-        "books",
-        "x27",
-        "looking",
-        "read"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: What 75 hard approved books do you recommend for 2027?",
-          "url": "https://news.ycombinator.com/item?id=51055389",
-          "createdAt": "2026-12-26T00:02:26Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: Books where one page holds what took you years to learn?",
-          "url": "https://news.ycombinator.com/item?id=51028704",
-          "createdAt": "2026-12-23T20:49:18Z"
-        }
-      ]
-    },
     {
       "id": "emerging-show-been-some",
       "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
@@ -74,149 +39,154 @@
     },
     {
       "id": "emerging-feature-request-related",
-      "title": "[FEAT] Autoplay for TTS audio in the phone app",
-      "summary": "### Is your feature request related to a problem? Please describe. Thank you for the app! It's great! I'd love for the Text-To-Speech audio files sent from the host to the phone app to be played automatically. Right now, an audio file is received and needs to be started manually",
-      "score": 72,
+      "title": "[Feature]: Support CUE sheets (single-file album images + .cue)",
+      "summary": "## Is your feature request related to a problem? Please describe. A lot of lossless rips (EAC, XLD, foobar2000, Exact Audio Copy, `shntool`) ship as **one audio image + one `.cue` sheet**: e.g. `Album.flac` + `Album.cue`. Right now PixelPlayer scans that folder and shows the whol",
+      "score": 68,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
-        "engagement": 0
+        "volume": 33,
+        "engagement": 7
       },
-      "requests": 6,
-      "latestSignal": "2026-12-26T14:51:50Z",
+      "requests": 3,
+      "latestSignal": "2026-12-27T15:19:37Z",
       "keywords": [
         "feature",
         "request",
         "related",
-        "please",
+        "problem",
+        "please"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature]: Support CUE sheets (single-file album images + .cue)",
+          "url": "https://github.com/PixelPlayerHQ/PixelPlayer/issues/3094",
+          "createdAt": "2026-12-27T15:19:37Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature request]: Force vibration on device motors even if attached gamepad has rumble support",
+          "url": "https://github.com/RamazanKara/nightjar/issues/480",
+          "createdAt": "2026-12-27T14:31:40Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Android app that controls SDRoxide Brown over TCI",
+          "url": "https://github.com/madmedicnl/sdroxide-brown/issues/795",
+          "createdAt": "2026-12-27T14:31:06Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-been-years-projects",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "summary": "I was an AI skeptic for much of 2026, because I have been a programmer for 25 years. I finally started two projects with Claude Code to see what working with an AI is like - one is a personal tool for sorting images, the other is software I have been mulling for a few years and j",
+      "score": 64,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 14
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-27T06:45:49Z",
+      "keywords": [
+        "been",
+        "years",
+        "projects",
+        "like",
+        "personal"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Ask HN: What skills do you want to develop or improve in 2027?",
+          "url": "https://news.ycombinator.com/item?id=51067587",
+          "createdAt": "2026-12-27T06:45:49Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
+          "url": "https://news.ycombinator.com/item?id=51070240",
+          "createdAt": "2026-12-27T04:12:56Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-show",
+      "title": "Feature Request - Show the reasons behind a result in the desktop app",
+      "summary": "**The idea** Let people see why a result was reported, directly in the desktop app. This would help most with the `(Heur)` lines, where it's hard to judge how much weight to give a result without knowing what triggered it. **What happens now** The console version already prints t",
+      "score": 61,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 11
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-27T15:03:43Z",
+      "keywords": [
+        "feature",
+        "request",
+        "show",
+        "behind",
         "app"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[FEAT] Autoplay for TTS audio in the phone app",
-          "url": "https://github.com/cyzus/suzent/issues/1259",
-          "createdAt": "2026-12-26T14:51:50Z"
+          "label": "Feature Request - Show the reasons behind a result in the desktop app",
+          "url": "https://github.com/horsicq/Detect-It-Easy/issues/476",
+          "createdAt": "2026-12-27T15:03:43Z"
         },
         {
           "source": "GitHub",
-          "label": "Folder-scoped middleware with _Middleware.cs",
-          "url": "https://github.com/ztrata/dotnet/issues/99",
-          "createdAt": "2026-12-26T14:39:10Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Optional HTTPS for the Local Server (opt-in, off by default)",
-          "url": "https://github.com/capcom6/android-sms-gateway/issues/521",
-          "createdAt": "2026-12-26T14:29:05Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Member folder sharing, app access to personal folders, and per-user app credentials",
-          "url": "https://github.com/getumbrel/umbrel/issues/2376",
-          "createdAt": "2026-12-26T14:28:04Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Declare the token and the authorization endpoints in the API specs",
-          "url": "https://github.com/aslopek/traquity/issues/313",
-          "createdAt": "2026-12-26T14:26:30Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: LiveContainer + SideInstaller combined IPA (like LiveContainer + SideStore)",
-          "url": "https://github.com/FrizzleM/SideInstaller/issues/270",
-          "createdAt": "2026-12-26T14:17:23Z"
+          "label": "[Feature Request] Make update cards more compact while retaining all details",
+          "url": "https://github.com/DurchEins/apkup/issues/239",
+          "createdAt": "2026-12-27T14:53:03Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-support",
-      "title": "[Feature Request][Other] Request Android Support",
-      "summary": "Will we have android Support to control magnitude and chat with local AI? Something like Buddy app would be bonus. Local network would be enough we can use lan Bridge.",
-      "score": 61,
+      "id": "emerging-feature-request-problem",
+      "title": "[feature request] simulate physical HID gamepads",
+      "summary": "### Problem to solve currently, gamepads connected to the controlling device send keyboard inputs to the other device rather than actual gamepad inputs. ### Proposed behavior and alternatives add a AOA and UHID (and disable) options to simulate physical gamepad inputs like descri",
+      "score": 57,
       "scoreComponents": {
         "base": 28,
-        "volume": 33,
-        "engagement": 0
+        "volume": 22,
+        "engagement": 7
       },
-      "requests": 3,
-      "latestSignal": "2026-12-26T14:29:14Z",
+      "requests": 2,
+      "latestSignal": "2026-12-27T14:45:32Z",
       "keywords": [
         "feature",
         "request",
-        "support",
-        "local",
-        "like"
+        "problem",
+        "proposed",
+        "alternatives"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request][Other] Request Android Support",
-          "url": "https://github.com/magnitudedev/magnitude/issues/908",
-          "createdAt": "2026-12-26T14:29:14Z"
+          "label": "[feature request] simulate physical HID gamepads",
+          "url": "https://github.com/dhun2666/scrcpy-client-for-android/issues/7",
+          "createdAt": "2026-12-27T14:45:32Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] Support Ctrl/Cmd+click on local file links in Agent replies to open with default app",
-          "url": "https://github.com/LodyAI/Lody/issues/5320",
-          "createdAt": "2026-12-26T14:23:49Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: let web apps receive shots locally",
-          "url": "https://github.com/eKsiSLe/rela-OtherLM/issues/2",
-          "createdAt": "2026-12-26T14:21:05Z"
+          "label": "[Feature] Option to completely hide the merchant/recipient icon column",
+          "url": "https://github.com/GiroCrab/GiroCrab/issues/4040",
+          "createdAt": "2026-12-27T10:11:12Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-related",
-      "title": "[Feature Request]",
-      "summary": "### Confirm / 确认 - [x] I have checked the wiki and can't find the feature I'm looking for / 我已经查看过Wiki，没有找到我想要的功能 - [x] I have searched the Issue and found no related feature requests / 我已经搜索过Issue，没有找到相关的功能请求 ### Feature Description / 功能描述 大佬，能把/etc/init.d/nikki-rs文件设置顺序变成「用户 YA",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 0
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-26T14:29:07Z",
-      "keywords": [
-        "feature",
-        "request",
-        "related",
-        "searched",
-        "issue"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature Request]",
-          "url": "https://github.com/CHKayanami/OpenWrt-nikki-rs/issues/1",
-          "createdAt": "2026-12-26T14:29:07Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Add optional local MCP (Model Context Protocol) support to Snapmaker Orca",
-          "url": "https://github.com/Snapmaker/OrcaSlicer/issues/1382",
-          "createdAt": "2026-12-26T12:11:30Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "MCP access to my own jobs",
-          "url": "https://github.com/DaKheera47/job-ops/issues/844",
-          "createdAt": "2026-12-26T09:56:54Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-add",
-      "title": "Feature request: Add Turkish (tr) language support",
-      "summary": "Hi! Thanks for building Smooth—the UI looks great and runs really smoothly. Since the app currently supports English and Polish, could you consider adding Turkish (tr) language support in a future release? A quick note for rendering: Turkish uses specific characters (`ç, Ç, ğ, Ğ,",
+      "id": "emerging-issue-searched-issues",
+      "title": "[Bug]: An edited message is lost on reload, and a referenced chat sends every version to the model",
+      "summary": "### Do you need to file an issue? - [x] I have searched the existing issues and this bug is not already filed. - [x] I believe this is a legitimate bug, not just a question or feature request. ### Describe the bug The web app remembers which version of an edited message is on scr",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -224,27 +194,62 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-26T14:40:53Z",
+      "latestSignal": "2026-12-27T15:03:10Z",
       "keywords": [
-        "feature",
-        "request",
-        "add",
-        "language",
-        "support"
+        "issue",
+        "searched",
+        "issues",
+        "not",
+        "already"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature request: Add Turkish (tr) language support",
-          "url": "https://github.com/fursonek/smooth/issues/544",
-          "createdAt": "2026-12-26T14:40:53Z"
+          "label": "[Bug]: An edited message is lost on reload, and a referenced chat sends every version to the model",
+          "url": "https://github.com/HKUDS/DeepTutor/issues/4038",
+          "createdAt": "2026-12-27T15:03:10Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Arabic language support (العربية)",
-          "url": "https://github.com/blaineam/Afterglow/issues/7",
-          "createdAt": "2026-12-26T14:10:57Z"
+          "label": "Feature Request: Recent Playlists in the Add-to-Playlist Menu",
+          "url": "https://github.com/MetrolistGroup/Metrolist/issues/6960",
+          "createdAt": "2026-12-27T14:27:05Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-advertise",
+      "title": "Feature request: Advertise IP prefixes from rule-sets over BGP",
+      "summary": "<!-- upstream-issue: SagerNet/sing-box#4853 --> <!-- upstream-updated: 2026-12-27T11:49:23Z --> > [!NOTE] > Automated mirror of [SagerNet/sing-box#4853](https://github.com/SagerNet/sing-box/issues/4853). > Original author: [vlsi](https://github.com/vlsi) > Upstream state: `open`",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-27T14:36:39Z",
+      "keywords": [
+        "feature",
+        "request",
+        "advertise",
+        "prefixes",
+        "rule"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature request: Advertise IP prefixes from rule-sets over BGP",
+          "url": "https://github.com/6buO5piO/sing-box-magicnet/issues/3687",
+          "createdAt": "2026-12-27T14:36:39Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature request: Advertise IP prefixes from rule-sets over BGP",
+          "url": "https://github.com/SagerNet/sing-box/issues/4853",
+          "createdAt": "2026-12-27T11:49:23Z"
         }
       ]
     }
