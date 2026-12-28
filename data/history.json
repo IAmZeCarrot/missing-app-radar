@@ -2,34 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-25",
-      "clusters": 4,
-      "requests": 19,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-related",
-          "score": 88,
-          "requests": 11
-        },
-        {
-          "id": "emerging-feature-request-after",
-          "score": 61,
-          "requests": 3
-        },
-        {
-          "id": "emerging-github-issue-title",
-          "score": 61,
-          "requests": 3
-        },
-        {
-          "id": "emerging-feature-request-mcp",
-          "score": 50,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-26",
       "clusters": 4,
       "requests": 13,
@@ -2253,6 +2225,39 @@
           "id": "emerging-feature-request-problem",
           "score": 57,
           "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "clusters": 8,
+      "requests": 21,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-ask-books-x27",
+          "score": 78,
+          "requests": 2
+        },
+        {
+          "id": "emerging-show-good-app",
+          "score": 73,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-not",
+          "score": 72,
+          "requests": 5
+        },
+        {
+          "id": "emerging-feature-request-but",
+          "score": 61,
+          "requests": 3
+        },
+        {
+          "id": "emerging-feature-time-problem",
+          "score": 61,
+          "requests": 3
         }
       ]
     }
