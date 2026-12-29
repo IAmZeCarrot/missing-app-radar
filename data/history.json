@@ -2,34 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-26",
-      "clusters": 4,
-      "requests": 13,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-related",
-          "score": 88,
-          "requests": 5
-        },
-        {
-          "id": "emerging-feat-support-feature",
-          "score": 61,
-          "requests": 3
-        },
-        {
-          "id": "emerging-feature-app-request",
-          "score": 61,
-          "requests": 3
-        },
-        {
-          "id": "emerging-feature-request-add",
-          "score": 57,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-27",
       "clusters": 2,
       "requests": 13,
@@ -2258,6 +2230,24 @@
           "id": "emerging-feature-time-problem",
           "score": 61,
           "requests": 3
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "clusters": 2,
+      "requests": 8,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-first",
+          "score": 79,
+          "requests": 6
+        },
+        {
+          "id": "emerging-recent-post-https",
+          "score": 66,
+          "requests": 2
         }
       ]
     }

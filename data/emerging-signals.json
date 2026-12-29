@@ -1,314 +1,98 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T19:00:29.515Z",
+  "generatedAt": "2026-12-29T16:31:45.734Z",
   "clusters": [
     {
-      "id": "emerging-ask-books-x27",
-      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
-      "summary": "I&#x27;m planning on trying 75 hard again Jan 1, I did it last year and loved it, but was re-reading some books from the past, looking for other suggestions. A few I read, Can&#x27;t Hurt Me, and Extreme ownership, are two of the ones I recalled the names to. I also read about ul",
-      "score": 78,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 28
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-26T00:02:26Z",
-      "keywords": [
-        "ask",
-        "books",
-        "x27",
-        "looking",
-        "read"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: What 75 hard approved books do you recommend for 2027?",
-          "url": "https://news.ycombinator.com/item?id=51055389",
-          "createdAt": "2026-12-26T00:02:26Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: Books where one page holds what took you years to learn?",
-          "url": "https://news.ycombinator.com/item?id=51028704",
-          "createdAt": "2026-12-23T20:49:18Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-show-good-app",
-      "title": "Show HN: Doom Scroller for Hacker News",
-      "summary": "Tired of doom scrolling Twitter? Looking for an actually good HN mobile app? Same here, so my friend astra made me a TikTok-style interface for HN and a few iterations later it feels smooth enough to share. A few other notes about it: 1. Open source (repo: https:&#x2F;&#x2F;githu",
-      "score": 73,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 23
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-28T15:43:59Z",
-      "keywords": [
-        "show",
-        "good",
-        "app",
-        "here",
-        "about"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Doom Scroller for Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51089309",
-          "createdAt": "2026-12-28T15:43:59Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
-          "url": "https://news.ycombinator.com/item?id=51048820",
-          "createdAt": "2026-12-25T12:30:32Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-not",
-      "title": "Add bird dog and diaphragmatic breathing workout types",
-      "summary": "## Feature Request Add two new workout types to the app: - Bird dog - Diaphragmatic breathing --- Opened via Discord `/feature`",
-      "score": 72,
+      "id": "emerging-feature-request-first",
+      "title": "[Feature Request] Add ability to bring back a task into Notes",
+      "summary": "### Before sending - [x] I searched the existing issues and this idea is not already there. ### Context Hello! I believe this is my first time here so nice to make your acquaintance! First of all, I would very much like to say thank you for making this app. I have been looking fo",
+      "score": 79,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
-        "engagement": 0
+        "engagement": 7
       },
-      "requests": 5,
-      "latestSignal": "2026-12-28T18:58:16Z",
+      "requests": 6,
+      "latestSignal": "2026-12-29T16:22:29Z",
       "keywords": [
         "feature",
         "request",
-        "not",
-        "new",
-        "add"
+        "first",
+        "all",
+        "like"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Add bird dog and diaphragmatic breathing workout types",
-          "url": "https://github.com/apoorvdarshan/fud-ai/issues/865",
-          "createdAt": "2026-12-28T18:58:16Z"
+          "label": "[Feature Request] Add ability to bring back a task into Notes",
+          "url": "https://github.com/SKOHscripts/Kairos/issues/407",
+          "createdAt": "2026-12-29T16:22:29Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE] Desktop app: setting for the default environment of new sessions (this machine or an SSH connection)",
-          "url": "https://github.com/anthropics/claude-code/issues/121151",
-          "createdAt": "2026-12-28T18:35:22Z"
+          "label": "[Feature request] 2027 Wishlist",
+          "url": "https://github.com/googlesamples/mlkit/issues/1095",
+          "createdAt": "2026-12-29T16:18:40Z"
         },
         {
           "source": "GitHub",
-          "label": "Optional Connect button that keeps the Bluetooth session open briefly",
-          "url": "https://github.com/inventor7777/ultraloq-ble-ha/issues/31",
-          "createdAt": "2026-12-28T18:31:42Z"
+          "label": "Feature Request: Equal-Spacing Timer for Track & Reduce Mode",
+          "url": "https://github.com/bodyaant/SmokingYou/issues/9",
+          "createdAt": "2026-12-29T16:13:04Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE REQUEST] Add web-assisted security identification and market-data provider configuration to the built-in AI assistant",
-          "url": "https://github.com/wealthfolio/wealthfolio/issues/3201",
-          "createdAt": "2026-12-28T16:44:11Z"
+          "label": "[Native Android app] Filter Tasks by status, defaulting to Open",
+          "url": "https://github.com/irfnmzk/miko/issues/165",
+          "createdAt": "2026-12-29T15:57:35Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: Hit Particles",
-          "url": "https://github.com/QYCottage/BedrockTools/issues/27",
-          "createdAt": "2026-12-28T14:45:29Z"
+          "label": "[Feature requwst] Add support for toggling between two commands using a single keyboard shortcut",
+          "url": "https://github.com/tracedraw/tracedraw/issues/7252",
+          "createdAt": "2026-12-29T13:08:26Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Thank you for GTOpen! Feature request: Customizable preflop tree and cold calling options",
+          "url": "https://github.com/MatthewPDingle/GTOpen/issues/558",
+          "createdAt": "2026-12-29T11:53:48Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-but",
-      "title": "Feature request: make threemf-cli installable via Homebrew",
-      "summary": "Thanks for threemf. Finder thumbnails work well here with Bambu Studio files. `threemf-cli` is also really useful for scripting, but the only way to get it at the moment seems to be building from source. As of v1.10.2: - `threemf.app`, which the Homebrew cask installs, doesn't co",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 0
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-28T18:49:29Z",
-      "keywords": [
-        "feature",
-        "request",
-        "but",
-        "app",
-        "installable"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: make threemf-cli installable via Homebrew",
-          "url": "https://github.com/guanchzhou/threemf/issues/45",
-          "createdAt": "2026-12-28T18:49:29Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: Installable PWA on mobile",
-          "url": "https://github.com/REFFIXX/MilkFlint4/issues/167",
-          "createdAt": "2026-12-28T18:34:11Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature request: `animation-range` in apps, so a title can fade over the first 64 px",
-          "url": "https://github.com/onejs/one/issues/1774",
-          "createdAt": "2026-12-28T18:24:49Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-time-problem",
-      "title": "[FEATURE] Server-side limits on agent run time and tool calls",
-      "summary": "### Is your feature request related to a problem? `POST /invoke` reads `timeout` from the request body and passes it unchanged to `AgentOrchestrator.invoke` ([ag_ui_app.py L708](https://github.com/opensearch-project/opensearch-agent-server/blob/9340178bbe36c1653221a8e8e78525f5b24",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 0
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-28T18:35:21Z",
-      "keywords": [
-        "feature",
-        "time",
-        "problem",
-        "app",
-        "request"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[FEATURE] Server-side limits on agent run time and tool calls",
-          "url": "https://github.com/opensearch-project/opensearch-agent-server/issues/181",
-          "createdAt": "2026-12-28T18:35:21Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "New \"Last Viewed\" Sort option on the main filters page/defaults",
-          "url": "https://github.com/norish-recipes/norish/issues/868",
-          "createdAt": "2026-12-28T18:28:06Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature]: Add a Time-Delay Protection for Device Owner Removal",
-          "url": "https://github.com/warleysr/dechainer/issues/167",
-          "createdAt": "2026-12-28T18:06:54Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-default-feature-request",
-      "title": "Allow reordering the default category feature request",
-      "summary": "### Describe your suggested feature Include the default category in the Categories edit list, but gray out edit and delete. Maybe the hide/show or lock will be useful to someone as well? ### Other details _No response_ ### Acknowledgements - [x] I have searched the existing issue",
-      "score": 50,
+      "id": "emerging-recent-post-https",
+      "title": "Show HN: Spillover, an app for music source separation based on Stem Fission",
+      "summary": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and eas",
+      "score": 66,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 0
+        "engagement": 16
       },
       "requests": 2,
-      "latestSignal": "2026-12-28T18:46:49Z",
+      "latestSignal": "2026-12-29T15:43:17Z",
       "keywords": [
-        "default",
-        "feature",
-        "request",
-        "describe",
-        "suggested"
+        "recent",
+        "post",
+        "https",
+        "x2f",
+        "news"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
-          "source": "GitHub",
-          "label": "Allow reordering the default category feature request",
-          "url": "https://github.com/Animetailapp/Animetail/issues/799",
-          "createdAt": "2026-12-28T18:46:49Z"
+          "source": "Hacker News",
+          "label": "Show HN: Spillover, an app for music source separation based on Stem Fission",
+          "url": "https://news.ycombinator.com/item?id=51105296",
+          "createdAt": "2026-12-29T15:43:17Z"
         },
         {
-          "source": "GitHub",
-          "label": "Saved filters feature request",
-          "url": "https://github.com/Animetailapp/Animetail/issues/798",
-          "createdAt": "2026-12-28T18:31:25Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-add-feature-request",
-      "title": "Add end point for MenuEnvelope",
-      "summary": "### Is your feature request related to a problem? Please describe. Nextcloud Mail has no extension point for its envelope menu. MenuEnvelope.vue hard-codes its actions (Important, Forward, Copy link, Spam, Tags, Move, …); its one <slot /> appeaers to be internal to Mail's own com",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-28T18:35:49Z",
-      "keywords": [
-        "add",
-        "feature",
-        "request",
-        "related",
-        "problem"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Add end point for MenuEnvelope",
-          "url": "https://github.com/nextcloud/mail/issues/14838",
-          "createdAt": "2026-12-28T18:35:49Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Proposal: trial CodeRabbit and add a short policy for automated PRs",
-          "url": "https://github.com/ngx-formly/ngx-formly/issues/4314",
-          "createdAt": "2026-12-28T17:44:33Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-component",
-      "title": "[Feature Request]: better context and usage tracking",
-      "summary": "### Component VS Code extension ### Problem statement In the VS code extension I have no way to see what is in the context. I also have no way to track usage limits (weekly or monthly). ### Proposed solution In the VS Code extension, add /context and a context window that shows a",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-28T18:34:18Z",
-      "keywords": [
-        "feature",
-        "request",
-        "component",
-        "code",
-        "problem"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "[Feature Request]: better context and usage tracking",
-          "url": "https://github.com/mistralai/mistral-vibe/issues/2078",
-          "createdAt": "2026-12-28T18:34:18Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request]: iOS app code sessions: send notification when complete",
-          "url": "https://github.com/mistralai/mistral-vibe/issues/2077",
-          "createdAt": "2026-12-28T18:29:35Z"
+          "source": "Hacker News",
+          "label": "Ask HN: How do I get a project noticed in the AI slop era?",
+          "url": "https://news.ycombinator.com/item?id=51078968",
+          "createdAt": "2026-12-28T00:57:49Z"
         }
       ]
     }
