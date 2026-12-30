@@ -1,63 +1,75 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T16:31:45.734Z",
+  "generatedAt": "2026-12-30T16:27:15.756Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-first",
-      "title": "[Feature Request] Add ability to bring back a task into Notes",
-      "summary": "### Before sending - [x] I searched the existing issues and this idea is not already there. ### Context Hello! I believe this is my first time here so nice to make your acquaintance! First of all, I would very much like to say thank you for making this app. I have been looking fo",
+      "id": "emerging-feature-request-related",
+      "title": "Feature Request: Switch between multiple active media sessions",
+      "summary": "**Is your feature request related to a problem?** When two media sources are playing at the same time (for example, the Spotify desktop app and YouTube Music in the browser), Notchi currently picks one based on the *Preferred player* setting or the one carrying a song. There is n",
       "score": 79,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
         "engagement": 7
       },
-      "requests": 6,
-      "latestSignal": "2026-12-29T16:22:29Z",
+      "requests": 9,
+      "latestSignal": "2026-12-30T16:26:19Z",
       "keywords": [
         "feature",
         "request",
-        "first",
-        "all",
-        "like"
+        "related",
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request] Add ability to bring back a task into Notes",
-          "url": "https://github.com/SKOHscripts/Kairos/issues/407",
-          "createdAt": "2026-12-29T16:22:29Z"
+          "label": "Feature Request: Switch between multiple active media sessions",
+          "url": "https://github.com/NiAlCa/notchi/issues/57",
+          "createdAt": "2026-12-30T16:26:19Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature request] 2027 Wishlist",
-          "url": "https://github.com/googlesamples/mlkit/issues/1095",
-          "createdAt": "2026-12-29T16:18:40Z"
+          "label": "gateway: report where the time goes in a Server-Timing header",
+          "url": "https://github.com/web-fragments/web-fragments/issues/534",
+          "createdAt": "2026-12-30T16:25:52Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: Equal-Spacing Timer for Track & Reduce Mode",
-          "url": "https://github.com/bodyaant/SmokingYou/issues/9",
-          "createdAt": "2026-12-29T16:13:04Z"
+          "label": "[FEATURE] Desktop: open a clicked file in an MCP App that handles its type",
+          "url": "https://github.com/anthropics/claude-code/issues/121559",
+          "createdAt": "2026-12-30T16:16:27Z"
         },
         {
           "source": "GitHub",
-          "label": "[Native Android app] Filter Tasks by status, defaulting to Open",
-          "url": "https://github.com/irfnmzk/miko/issues/165",
-          "createdAt": "2026-12-29T15:57:35Z"
+          "label": "[Feature Request] Option to never combine app instances & allow independent reordering in the Dock",
+          "url": "https://github.com/gelenmedya/rustyfiles/issues/8217",
+          "createdAt": "2026-12-30T16:13:41Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature requwst] Add support for toggling between two commands using a single keyboard shortcut",
-          "url": "https://github.com/tracedraw/tracedraw/issues/7252",
-          "createdAt": "2026-12-29T13:08:26Z"
+          "label": "feat: Developer Defined Layers for the On-Screen Keyboard",
+          "url": "https://github.com/keymanapp/keyman/issues/17148",
+          "createdAt": "2026-12-30T16:13:31Z"
         },
         {
           "source": "GitHub",
-          "label": "Thank you for GTOpen! Feature request: Customizable preflop tree and cold calling options",
-          "url": "https://github.com/MatthewPDingle/GTOpen/issues/558",
-          "createdAt": "2026-12-29T11:53:48Z"
+          "label": "[FEATURE]: Encrypt stored API keys",
+          "url": "https://github.com/shinyflvre/VRCNext/issues/239",
+          "createdAt": "2026-12-30T16:12:04Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature request]: Amazon Luna Controller Bluetooth rumble support on Android",
+          "url": "https://github.com/RamazanKara/nightjar/issues/523",
+          "createdAt": "2026-12-30T16:11:17Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[studio] Support centrally installed and upgraded plugins across projects",
+          "url": "https://github.com/craftersoftware/craftercms/issues/9899",
+          "createdAt": "2026-12-30T16:06:42Z"
         }
       ]
     },
@@ -65,11 +77,11 @@
       "id": "emerging-recent-post-https",
       "title": "Show HN: Spillover, an app for music source separation based on Stem Fission",
       "summary": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and eas",
-      "score": 66,
+      "score": 72,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 16
+        "engagement": 22
       },
       "requests": 2,
       "latestSignal": "2026-12-29T15:43:17Z",
@@ -93,6 +105,181 @@
           "label": "Ask HN: How do I get a project noticed in the AI slop era?",
           "url": "https://news.ycombinator.com/item?id=51078968",
           "createdAt": "2026-12-28T00:57:49Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-ask-show-post",
+      "title": "Ask HN: Why was my Show HN post automaticaly removed?",
+      "summary": "i built an Ai tool for coding writing and students and posted on hacker news. but when i opened ny post url in new private windows it showed &quot;Dead&quot;. why does this happen? it is because of my account or did i do something wrong",
+      "score": 72,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 22
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-29T04:40:24Z",
+      "keywords": [
+        "ask",
+        "show",
+        "post",
+        "but",
+        "showed"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Ask HN: Why was my Show HN post automaticaly removed?",
+          "url": "https://news.ycombinator.com/item?id=51098933",
+          "createdAt": "2026-12-29T04:40:24Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Ask HN: How can I post my app in Show HN?",
+          "url": "https://news.ycombinator.com/item?id=51077657",
+          "createdAt": "2026-12-27T20:08:52Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-area-request",
+      "title": "[Mac App Feature]",
+      "summary": "### Area Clean ### What problem would this solve? Not a problem a feature request. ### What would you like Mole to do? Would be great to have this click-to-show info as a separate window. <img width=\"399\" height=\"885\" alt=\"Screenshot 2026-12-30 at 17 22 39\" src=\"https://github.co",
+      "score": 61,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 11
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-30T16:25:23Z",
+      "keywords": [
+        "feature",
+        "area",
+        "request",
+        "like",
+        "click"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Mac App Feature]",
+          "url": "https://github.com/tw93/Mole/issues/2830",
+          "createdAt": "2026-12-30T16:25:23Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request] Built-in region screenshot tool: copy to clipboard without saving + Chromebook-style scan / image search",
+          "url": "https://github.com/mateusseiboth/android_device_pc_x86_64/issues/732",
+          "createdAt": "2026-12-30T12:33:23Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-been-working-x27",
+      "title": "I have been working on P vs. NP for 35 years",
+      "summary": "&gt; I managed to prove exactly where the proof of P vs NP must lie (it&#x27;s not where anybody else is looking for it) Boasting that you&#x27;re holding a secret key to P=NP research while making an appeal that knowledge must be free and open is an interesting choice.",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-29T22:29:53Z",
+      "keywords": [
+        "been",
+        "working",
+        "x27",
+        "not",
+        "looking"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "I have been working on P vs. NP for 35 years",
+          "url": "https://news.ycombinator.com/item?id=51101111",
+          "createdAt": "2026-12-29T22:29:53Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Ask HN: What are you building in your Christmas holidays?",
+          "url": "https://news.ycombinator.com/item?id=51080177",
+          "createdAt": "2026-12-29T00:56:24Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-docker",
+      "title": "[Feature Request]: 电视剧整理入库时支持按媒体 ID 复用同分类已有剧集目录，避免 TMDB 译名变化导致拆目录",
+      "summary": "### 当前程序版本 v3.4.1 ### 运行环境 Docker ### 功能改进类型 主程序 ### 功能改进 #### 问题背景 非常感谢 #8129 与 PR #8130 修复了 TMDB 中文名回退误用别名导致同一剧集被重复整理到不同目录的问题。 不过还有另一类非别名回退引起的拆目录场景：在**连载中剧集尚未完结**期间，TMDB 官方正式译名本身发生修改（例如首播期间官方中文名被编辑更新，或简繁/副标题规范调整），而本地媒体库中该剧集的前序剧集已经入库在旧译名目录下。 在 `v3.4.1` 的 `app/modules/filemanager",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-30T16:07:01Z",
+      "keywords": [
+        "feature",
+        "request",
+        "docker",
+        "app",
+        "tmdb"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "[Feature Request]: 电视剧整理入库时支持按媒体 ID 复用同分类已有剧集目录，避免 TMDB 译名变化导致拆目录",
+          "url": "https://github.com/jxxghp/MoviePilot/issues/8182",
+          "createdAt": "2026-12-30T16:07:01Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature Request]: 为电影订阅/下载匹配提供可选的精确年份匹配开关",
+          "url": "https://github.com/jxxghp/MoviePilot/issues/8181",
+          "createdAt": "2026-12-30T16:06:59Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-summary",
+      "title": "Feature request: Single-send mode for Sign in with ChatGPT (AppAuth / SIWC)",
+      "summary": "## Summary Could DSH Go provide an optional, supported single-submission interface for the official Sign in with ChatGPT subscription provider? The intended use case is controlled, human-approved AI orchestration, where one authorization must correspond to at most one inference s",
+      "score": 50,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 0
+      },
+      "requests": 2,
+      "latestSignal": "2026-12-30T15:58:42Z",
+      "keywords": [
+        "feature",
+        "request",
+        "summary",
+        "official",
+        "use"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "label": "Feature request: Single-send mode for Sign in with ChatGPT (AppAuth / SIWC)",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/4660",
+          "createdAt": "2026-12-30T15:58:42Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "Feature Request: Official Linux Build",
+          "url": "https://github.com/AnthonySf/TheStringTheory/issues/24",
+          "createdAt": "2026-12-30T15:42:32Z"
         }
       ]
     }

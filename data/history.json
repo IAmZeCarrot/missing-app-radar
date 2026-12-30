@@ -2,24 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-27",
-      "clusters": 2,
-      "requests": 13,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-please-feature-request",
-          "score": 79,
-          "requests": 11
-        },
-        {
-          "id": "emerging-feature-request-time",
-          "score": 57,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-28",
       "clusters": 3,
       "requests": 8,
@@ -2247,6 +2229,39 @@
         {
           "id": "emerging-recent-post-https",
           "score": 66,
+          "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "clusters": 7,
+      "requests": 21,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-related",
+          "score": 79,
+          "requests": 9
+        },
+        {
+          "id": "emerging-recent-post-https",
+          "score": 72,
+          "requests": 2
+        },
+        {
+          "id": "emerging-ask-show-post",
+          "score": 72,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-area-request",
+          "score": 61,
+          "requests": 2
+        },
+        {
+          "id": "emerging-been-working-x27",
+          "score": 50,
           "requests": 2
         }
       ]
