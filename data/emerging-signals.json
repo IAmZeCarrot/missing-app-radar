@@ -1,75 +1,110 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T16:27:15.756Z",
+  "generatedAt": "2026-12-31T16:25:02.544Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-related",
-      "title": "Feature Request: Switch between multiple active media sessions",
-      "summary": "**Is your feature request related to a problem?** When two media sources are playing at the same time (for example, the Spotify desktop app and YouTube Music in the browser), Notchi currently picks one based on the *Preferred player* setting or the one carrying a song. There is n",
+      "id": "emerging-feature-request-like",
+      "title": "[Feature]: Artwork feature for Android TV",
+      "summary": "### Area (tag) UI / Layout ### Problem statement New Feature request into player ### Proposed solution First of all, I would like to say that you guys are doing an amazing job! Your app is one of the best, your updates come very quickly, and I really appreciate how you always lis",
       "score": 79,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
         "engagement": 7
       },
-      "requests": 9,
-      "latestSignal": "2026-12-30T16:26:19Z",
+      "requests": 7,
+      "latestSignal": "2026-12-31T16:20:58Z",
       "keywords": [
         "feature",
         "request",
-        "related",
-        "problem",
-        "please"
+        "like",
+        "app",
+        "not"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "Feature Request: Switch between multiple active media sessions",
-          "url": "https://github.com/NiAlCa/notchi/issues/57",
-          "createdAt": "2026-12-30T16:26:19Z"
+          "label": "[Feature]: Artwork feature for Android TV",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5563",
+          "createdAt": "2026-12-31T16:20:58Z"
         },
         {
           "source": "GitHub",
-          "label": "gateway: report where the time goes in a Server-Timing header",
-          "url": "https://github.com/web-fragments/web-fragments/issues/534",
-          "createdAt": "2026-12-30T16:25:52Z"
+          "label": "[Feature Request] \"App Info\" in the new 'recent apps' UI",
+          "url": "https://github.com/azijnwater/Voimathor/issues/31",
+          "createdAt": "2026-12-31T16:10:50Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE] Desktop: open a clicked file in an MCP App that handles its type",
-          "url": "https://github.com/anthropics/claude-code/issues/121559",
-          "createdAt": "2026-12-30T16:16:27Z"
+          "label": "Feature request: Windowed mode",
+          "url": "https://github.com/golfworx/golfworx/issues/1",
+          "createdAt": "2026-12-31T16:05:47Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] Option to never combine app instances & allow independent reordering in the Dock",
-          "url": "https://github.com/gelenmedya/rustyfiles/issues/8217",
-          "createdAt": "2026-12-30T16:13:41Z"
+          "label": "Feature Request : menubar placement",
+          "url": "https://github.com/crafter-station/Muelle/issues/493",
+          "createdAt": "2026-12-31T16:03:10Z"
         },
         {
           "source": "GitHub",
-          "label": "feat: Developer Defined Layers for the On-Screen Keyboard",
-          "url": "https://github.com/keymanapp/keyman/issues/17148",
-          "createdAt": "2026-12-30T16:13:31Z"
+          "label": "Feature Request - Add search bar to \"Open app\" picker",
+          "url": "https://github.com/krishnanunnir/vulcan-launcher/issues/366",
+          "createdAt": "2026-12-31T15:59:06Z"
         },
         {
           "source": "GitHub",
-          "label": "[FEATURE]: Encrypt stored API keys",
-          "url": "https://github.com/shinyflvre/VRCNext/issues/239",
-          "createdAt": "2026-12-30T16:12:04Z"
+          "label": "Global Backing Track with Tempo Detection and Riff Synchronization",
+          "url": "https://github.com/WebDevHero2010/RiffForge/issues/133",
+          "createdAt": "2026-12-31T10:48:38Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature request]: Amazon Luna Controller Bluetooth rumble support on Android",
-          "url": "https://github.com/RamazanKara/nightjar/issues/523",
-          "createdAt": "2026-12-30T16:11:17Z"
+          "label": "[Feature Request] Show Weapon DPS Roll Range (Min / Avg / Max) for Current Tiers",
+          "url": "https://github.com/davidcristian/Kalandra/issues/112",
+          "createdAt": "2026-12-31T09:06:44Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-show-all-now",
+      "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+      "summary": "Hi all, I&#x27;m introducing Artisan Editor, a project I&#x27;ve been working on for half a year on now. It&#x27;s a desktop application for Linux, Mac and Windows written in Aqua, a GUI framework I&#x27;ve also made. It&#x27;s best described as similar to T3 Code with a way more",
+      "score": 77,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 33,
+        "engagement": 16
+      },
+      "requests": 3,
+      "latestSignal": "2026-12-31T12:05:25Z",
+      "keywords": [
+        "show",
+        "all",
+        "now",
+        "app",
+        "x27"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+          "url": "https://news.ycombinator.com/item?id=51131703",
+          "createdAt": "2026-12-31T12:05:25Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Show HN: Dumbbell Days – Short guided workouts, track and share with friends",
+          "url": "https://news.ycombinator.com/item?id=51124305",
+          "createdAt": "2026-12-30T20:59:10Z"
         },
         {
           "source": "GitHub",
-          "label": "[studio] Support centrally installed and upgraded plugins across projects",
-          "url": "https://github.com/craftersoftware/craftercms/issues/9899",
-          "createdAt": "2026-12-30T16:06:42Z"
+          "label": "can't get this whole thing to work on windows via virtualbox..",
+          "url": "https://github.com/hannahbee91/nuxbt/issues/76",
+          "createdAt": "2026-09-05T05:04:54Z"
         }
       ]
     },
@@ -77,11 +112,11 @@
       "id": "emerging-recent-post-https",
       "title": "Show HN: Spillover, an app for music source separation based on Stem Fission",
       "summary": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and eas",
-      "score": 72,
+      "score": 76,
       "scoreComponents": {
         "base": 28,
         "volume": 22,
-        "engagement": 22
+        "engagement": 26
       },
       "requests": 2,
       "latestSignal": "2026-12-29T15:43:17Z",
@@ -109,79 +144,56 @@
       ]
     },
     {
-      "id": "emerging-ask-show-post",
-      "title": "Ask HN: Why was my Show HN post automaticaly removed?",
-      "summary": "i built an Ai tool for coding writing and students and posted on hacker news. but when i opened ny post url in new private windows it showed &quot;Dead&quot;. why does this happen? it is because of my account or did i do something wrong",
+      "id": "emerging-feature-request-checklist",
+      "title": "feature request: Browse movie themes from Search and filter by watch status",
+      "summary": "### Checklist - [x] I searched open issues, and this hasn't been requested before. - [x] It isn't among the requests [closed as not planned](https://github.com/Viren070/AIOStreams/issues?q=is%3Aissue%20reason%3A%22not%20planned%22). - [ ] It would help most people who use this pa",
       "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 22,
-        "engagement": 22
+        "volume": 44,
+        "engagement": 0
       },
-      "requests": 2,
-      "latestSignal": "2026-12-29T04:40:24Z",
-      "keywords": [
-        "ask",
-        "show",
-        "post",
-        "but",
-        "showed"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: Why was my Show HN post automaticaly removed?",
-          "url": "https://news.ycombinator.com/item?id=51098933",
-          "createdAt": "2026-12-29T04:40:24Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: How can I post my app in Show HN?",
-          "url": "https://news.ycombinator.com/item?id=51077657",
-          "createdAt": "2026-12-27T20:08:52Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-area-request",
-      "title": "[Mac App Feature]",
-      "summary": "### Area Clean ### What problem would this solve? Not a problem a feature request. ### What would you like Mole to do? Would be great to have this click-to-show info as a separate window. <img width=\"399\" height=\"885\" alt=\"Screenshot 2026-12-30 at 17 22 39\" src=\"https://github.co",
-      "score": 61,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 11
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-30T16:25:23Z",
+      "requests": 4,
+      "latestSignal": "2026-12-31T16:24:01Z",
       "keywords": [
         "feature",
-        "area",
         "request",
-        "like",
-        "click"
+        "checklist",
+        "issues",
+        "open"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Mac App Feature]",
-          "url": "https://github.com/tw93/Mole/issues/2830",
-          "createdAt": "2026-12-30T16:25:23Z"
+          "label": "feature request: Browse movie themes from Search and filter by watch status",
+          "url": "https://github.com/Viren070/AIOStreams/issues/2368",
+          "createdAt": "2026-12-31T16:24:01Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] Built-in region screenshot tool: copy to clipboard without saving + Chromebook-style scan / image search",
-          "url": "https://github.com/mateusseiboth/android_device_pc_x86_64/issues/732",
-          "createdAt": "2026-12-30T12:33:23Z"
+          "label": "Feature Request: New Releases from Followed Artists",
+          "url": "https://github.com/rgsekai/sekai-tune/issues/20",
+          "createdAt": "2026-12-31T16:01:55Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature request] Start sentences with capital/uppercase letters",
+          "url": "https://github.com/FossifyOrg/Documents/issues/173",
+          "createdAt": "2026-12-31T15:59:22Z"
+        },
+        {
+          "source": "GitHub",
+          "label": "[Feature request] Start in edit mode",
+          "url": "https://github.com/FossifyOrg/Documents/issues/172",
+          "createdAt": "2026-12-31T15:54:43Z"
         }
       ]
     },
     {
-      "id": "emerging-been-working-x27",
-      "title": "I have been working on P vs. NP for 35 years",
-      "summary": "&gt; I managed to prove exactly where the proof of P vs NP must lie (it&#x27;s not where anybody else is looking for it) Boasting that you&#x27;re holding a secret key to P=NP research while making an appeal that knowledge must be free and open is an interesting choice.",
+      "id": "emerging-bug-not-feature",
+      "title": "[BUG] - Header menu button has no accessible name for screen readers",
+      "summary": "### First Check - [x] This is not a feature request. - [x] I added a very descriptive title to this issue (title field is above this). - [x] I used the GitHub search to find a similar issue and didn't find it. - [x] I searched the Mealie documentation, with the integrated search.",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -189,34 +201,34 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-29T22:29:53Z",
+      "latestSignal": "2026-12-31T16:20:53Z",
       "keywords": [
-        "been",
-        "working",
-        "x27",
+        "bug",
         "not",
-        "looking"
+        "feature",
+        "request",
+        "github"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
-          "source": "Hacker News",
-          "label": "I have been working on P vs. NP for 35 years",
-          "url": "https://news.ycombinator.com/item?id=51101111",
-          "createdAt": "2026-12-29T22:29:53Z"
+          "source": "GitHub",
+          "label": "[BUG] - Header menu button has no accessible name for screen readers",
+          "url": "https://github.com/mealie-recipes/mealie/issues/9692",
+          "createdAt": "2026-12-31T16:20:53Z"
         },
         {
-          "source": "Hacker News",
-          "label": "Ask HN: What are you building in your Christmas holidays?",
-          "url": "https://news.ycombinator.com/item?id=51080177",
-          "createdAt": "2026-12-29T00:56:24Z"
+          "source": "GitHub",
+          "label": "App drawer swipe opens widget and links",
+          "url": "https://github.com/jwlei/nebula-launcher/issues/62",
+          "createdAt": "2026-12-31T16:20:18Z"
         }
       ]
     },
     {
-      "id": "emerging-feature-request-docker",
-      "title": "[Feature Request]: 电视剧整理入库时支持按媒体 ID 复用同分类已有剧集目录，避免 TMDB 译名变化导致拆目录",
-      "summary": "### 当前程序版本 v3.4.1 ### 运行环境 Docker ### 功能改进类型 主程序 ### 功能改进 #### 问题背景 非常感谢 #8129 与 PR #8130 修复了 TMDB 中文名回退误用别名导致同一剧集被重复整理到不同目录的问题。 不过还有另一类非别名回退引起的拆目录场景：在**连载中剧集尚未完结**期间，TMDB 官方正式译名本身发生修改（例如首播期间官方中文名被编辑更新，或简繁/副标题规范调整），而本地媒体库中该剧集的前序剧集已经入库在旧译名目录下。 在 `v3.4.1` 的 `app/modules/filemanager",
+      "id": "emerging-feature-request-consider",
+      "title": "Feature request: read-only backup of \\HDD3\\Qt (file-level TAR) to USB",
+      "summary": "First of all, thanks for Sensus Capture — `SF` worked smoothly on my IHU-3.0 for capturing NOR flash and eMMC. Since `\\HDD3` lives outside the eMMC user area, I was wondering if you would consider adding an optional, read-only file-level backup mode (or a separate companion app u",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -224,62 +236,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-30T16:07:01Z",
+      "latestSignal": "2026-12-31T16:13:53Z",
       "keywords": [
         "feature",
         "request",
-        "docker",
-        "app",
-        "tmdb"
+        "consider",
+        "adding",
+        "optional"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature Request]: 电视剧整理入库时支持按媒体 ID 复用同分类已有剧集目录，避免 TMDB 译名变化导致拆目录",
-          "url": "https://github.com/jxxghp/MoviePilot/issues/8182",
-          "createdAt": "2026-12-30T16:07:01Z"
+          "label": "Feature request: read-only backup of \\HDD3\\Qt (file-level TAR) to USB",
+          "url": "https://github.com/sls13n/sensus-capture/issues/3",
+          "createdAt": "2026-12-31T16:13:53Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request]: 为电影订阅/下载匹配提供可选的精确年份匹配开关",
-          "url": "https://github.com/jxxghp/MoviePilot/issues/8181",
-          "createdAt": "2026-12-30T16:06:59Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-summary",
-      "title": "Feature request: Single-send mode for Sign in with ChatGPT (AppAuth / SIWC)",
-      "summary": "## Summary Could DSH Go provide an optional, supported single-submission interface for the official Sign in with ChatGPT subscription provider? The intended use case is controlled, human-approved AI orchestration, where one authorization must correspond to at most one inference s",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-30T15:58:42Z",
-      "keywords": [
-        "feature",
-        "request",
-        "summary",
-        "official",
-        "use"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: Single-send mode for Sign in with ChatGPT (AppAuth / SIWC)",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/4660",
-          "createdAt": "2026-12-30T15:58:42Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Official Linux Build",
-          "url": "https://github.com/AnthonySf/TheStringTheory/issues/24",
-          "createdAt": "2026-12-30T15:42:32Z"
+          "label": "Feature Request: Add v2rayA and LuCI Support to AW1000 BYTE",
+          "url": "https://github.com/Ace1337z/AW1000_BYTE/issues/1",
+          "createdAt": "2026-12-31T16:11:43Z"
         }
       ]
     }

@@ -2,29 +2,6 @@
   "schemaVersion": 1,
   "snapshots": [
     {
-      "date": "2026-09-28",
-      "clusters": 3,
-      "requests": 8,
-      "sources": 1,
-      "topClusters": [
-        {
-          "id": "emerging-feature-request-app",
-          "score": 72,
-          "requests": 4
-        },
-        {
-          "id": "emerging-feature-request-related",
-          "score": 50,
-          "requests": 2
-        },
-        {
-          "id": "emerging-proposal-searchable-documentation",
-          "score": 50,
-          "requests": 2
-        }
-      ]
-    },
-    {
       "date": "2026-09-30",
       "clusters": 2,
       "requests": 12,
@@ -2261,6 +2238,39 @@
         },
         {
           "id": "emerging-been-working-x27",
+          "score": 50,
+          "requests": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "clusters": 6,
+      "requests": 20,
+      "sources": 2,
+      "topClusters": [
+        {
+          "id": "emerging-feature-request-like",
+          "score": 79,
+          "requests": 7
+        },
+        {
+          "id": "emerging-show-all-now",
+          "score": 77,
+          "requests": 3
+        },
+        {
+          "id": "emerging-recent-post-https",
+          "score": 76,
+          "requests": 2
+        },
+        {
+          "id": "emerging-feature-request-checklist",
+          "score": 72,
+          "requests": 4
+        },
+        {
+          "id": "emerging-bug-not-feature",
           "score": 50,
           "requests": 2
         }
