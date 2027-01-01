@@ -1,199 +1,128 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T16:25:02.544Z",
+  "generatedAt": "2027-01-01T16:41:26.374Z",
   "clusters": [
     {
-      "id": "emerging-feature-request-like",
-      "title": "[Feature]: Artwork feature for Android TV",
-      "summary": "### Area (tag) UI / Layout ### Problem statement New Feature request into player ### Proposed solution First of all, I would like to say that you guys are doing an amazing job! Your app is one of the best, your updates come very quickly, and I really appreciate how you always lis",
-      "score": 79,
+      "id": "emerging-feature-request-there",
+      "title": "[Feature Request] Android Widget",
+      "summary": "Just discovered this beautiful app. Would be fun if it has an Android Home Screen Widget, with basic controls to cycle through the stations in the Library, just like you can do from the media player in quick settings notification bar. Cheers, and thanks.",
+      "score": 86,
       "scoreComponents": {
         "base": 28,
         "volume": 44,
-        "engagement": 7
+        "engagement": 14
       },
-      "requests": 7,
-      "latestSignal": "2026-12-31T16:20:58Z",
+      "requests": 4,
+      "latestSignal": "2027-01-01T16:40:00Z",
       "keywords": [
         "feature",
         "request",
-        "like",
-        "app",
-        "not"
+        "there",
+        "android",
+        "app"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[Feature]: Artwork feature for Android TV",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5563",
-          "createdAt": "2026-12-31T16:20:58Z"
+          "label": "[Feature Request] Android Widget",
+          "url": "https://github.com/deutsia/deutsia-radio/issues/511",
+          "createdAt": "2027-01-01T16:40:00Z"
         },
         {
           "source": "GitHub",
-          "label": "[Feature Request] \"App Info\" in the new 'recent apps' UI",
-          "url": "https://github.com/azijnwater/Voimathor/issues/31",
-          "createdAt": "2026-12-31T16:10:50Z"
+          "label": "[Feature Request] Add a Quick Access Button to Return to the Downloads Screen from the In-App Browser (Android)",
+          "url": "https://github.com/amir1376/ab-download-manager/issues/1618",
+          "createdAt": "2027-01-01T16:29:50Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature request: Windowed mode",
-          "url": "https://github.com/golfworx/golfworx/issues/1",
-          "createdAt": "2026-12-31T16:05:47Z"
+          "label": "Feature request: Add to windows share link",
+          "url": "https://github.com/U-C-S/Hurl/issues/246",
+          "createdAt": "2027-01-01T16:06:04Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request : menubar placement",
-          "url": "https://github.com/crafter-station/Muelle/issues/493",
-          "createdAt": "2026-12-31T16:03:10Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request - Add search bar to \"Open app\" picker",
-          "url": "https://github.com/krishnanunnir/vulcan-launcher/issues/366",
-          "createdAt": "2026-12-31T15:59:06Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Global Backing Track with Tempo Detection and Riff Synchronization",
-          "url": "https://github.com/WebDevHero2010/RiffForge/issues/133",
-          "createdAt": "2026-12-31T10:48:38Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature Request] Show Weapon DPS Roll Range (Min / Avg / Max) for Current Tiers",
-          "url": "https://github.com/davidcristian/Kalandra/issues/112",
-          "createdAt": "2026-12-31T09:06:44Z"
+          "label": "Feature request: BooksCraft - QuickBooks alternative",
+          "url": "https://github.com/storytold/craft-launcher/issues/318",
+          "createdAt": "2026-10-13T16:26:44Z"
         }
       ]
     },
     {
-      "id": "emerging-show-all-now",
-      "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
-      "summary": "Hi all, I&#x27;m introducing Artisan Editor, a project I&#x27;ve been working on for half a year on now. It&#x27;s a desktop application for Linux, Mac and Windows written in Aqua, a GUI framework I&#x27;ve also made. It&#x27;s best described as similar to T3 Code with a way more",
-      "score": 77,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 33,
-        "engagement": 16
-      },
-      "requests": 3,
-      "latestSignal": "2026-12-31T12:05:25Z",
-      "keywords": [
-        "show",
-        "all",
-        "now",
-        "app",
-        "x27"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
-          "url": "https://news.ycombinator.com/item?id=51131703",
-          "createdAt": "2026-12-31T12:05:25Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Dumbbell Days – Short guided workouts, track and share with friends",
-          "url": "https://news.ycombinator.com/item?id=51124305",
-          "createdAt": "2026-12-30T20:59:10Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "can't get this whole thing to work on windows via virtualbox..",
-          "url": "https://github.com/hannahbee91/nuxbt/issues/76",
-          "createdAt": "2026-09-05T05:04:54Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-recent-post-https",
-      "title": "Show HN: Spillover, an app for music source separation based on Stem Fission",
-      "summary": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and eas",
-      "score": 76,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 26
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-29T15:43:17Z",
-      "keywords": [
-        "recent",
-        "post",
-        "https",
-        "x2f",
-        "news"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "label": "Show HN: Spillover, an app for music source separation based on Stem Fission",
-          "url": "https://news.ycombinator.com/item?id=51105296",
-          "createdAt": "2026-12-29T15:43:17Z"
-        },
-        {
-          "source": "Hacker News",
-          "label": "Ask HN: How do I get a project noticed in the AI slop era?",
-          "url": "https://news.ycombinator.com/item?id=51078968",
-          "createdAt": "2026-12-28T00:57:49Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-checklist",
-      "title": "feature request: Browse movie themes from Search and filter by watch status",
-      "summary": "### Checklist - [x] I searched open issues, and this hasn't been requested before. - [x] It isn't among the requests [closed as not planned](https://github.com/Viren070/AIOStreams/issues?q=is%3Aissue%20reason%3A%22not%20planned%22). - [ ] It would help most people who use this pa",
+      "id": "emerging-ask-show-post",
+      "title": "Ask HN: Why was my Show HN post automaticaly removed?",
+      "summary": "i built an Ai tool for coding writing and students and posted on hacker news. but when i opened ny post url in new private windows it showed &quot;Dead&quot;. why does this happen? it is because of my account or did i do something wrong",
       "score": 72,
       "scoreComponents": {
         "base": 28,
-        "volume": 44,
-        "engagement": 0
+        "volume": 22,
+        "engagement": 22
       },
-      "requests": 4,
-      "latestSignal": "2026-12-31T16:24:01Z",
+      "requests": 2,
+      "latestSignal": "2026-12-29T04:40:24Z",
+      "keywords": [
+        "ask",
+        "show",
+        "post",
+        "but",
+        "showed"
+      ],
+      "reviewStatus": "automatic",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "label": "Ask HN: Why was my Show HN post automaticaly removed?",
+          "url": "https://news.ycombinator.com/item?id=51098933",
+          "createdAt": "2026-12-29T04:40:24Z"
+        },
+        {
+          "source": "Hacker News",
+          "label": "Ask HN: How can I post my app in Show HN?",
+          "url": "https://news.ycombinator.com/item?id=51077657",
+          "createdAt": "2026-12-27T20:08:52Z"
+        }
+      ]
+    },
+    {
+      "id": "emerging-feature-request-related",
+      "title": "Feature Request: Support Secondary / Hybrid Air-to-Air Heat Pump Zone in Predheat",
+      "summary": "**Predbat Version** Latest **Is your feature request related to a problem? Please describe.** I run a hybrid heating setup: a wet central heating loop (currently a modulating gas boiler, with plans to move to an A2W heat pump) providing background heat via radiators, supplemented",
+      "score": 57,
+      "scoreComponents": {
+        "base": 28,
+        "volume": 22,
+        "engagement": 7
+      },
+      "requests": 2,
+      "latestSignal": "2027-01-01T16:22:47Z",
       "keywords": [
         "feature",
         "request",
-        "checklist",
-        "issues",
-        "open"
+        "related",
+        "problem",
+        "please"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "feature request: Browse movie themes from Search and filter by watch status",
-          "url": "https://github.com/Viren070/AIOStreams/issues/2368",
-          "createdAt": "2026-12-31T16:24:01Z"
+          "label": "Feature Request: Support Secondary / Hybrid Air-to-Air Heat Pump Zone in Predheat",
+          "url": "https://github.com/springfall2008/batpred/issues/7119",
+          "createdAt": "2027-01-01T16:22:47Z"
         },
         {
           "source": "GitHub",
-          "label": "Feature Request: New Releases from Followed Artists",
-          "url": "https://github.com/rgsekai/sekai-tune/issues/20",
-          "createdAt": "2026-12-31T16:01:55Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature request] Start sentences with capital/uppercase letters",
-          "url": "https://github.com/FossifyOrg/Documents/issues/173",
-          "createdAt": "2026-12-31T15:59:22Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "[Feature request] Start in edit mode",
-          "url": "https://github.com/FossifyOrg/Documents/issues/172",
-          "createdAt": "2026-12-31T15:54:43Z"
+          "label": "Introduce an integrated Analytics and Reporting approach for JED4",
+          "url": "https://github.com/joomla-projects/Joomla-Extension-Directory/issues/289",
+          "createdAt": "2027-01-01T08:53:00Z"
         }
       ]
     },
     {
-      "id": "emerging-bug-not-feature",
-      "title": "[BUG] - Header menu button has no accessible name for screen readers",
-      "summary": "### First Check - [x] This is not a feature request. - [x] I added a very descriptive title to this issue (title field is above this). - [x] I used the GitHub search to find a similar issue and didn't find it. - [x] I searched the Mealie documentation, with the integrated search.",
+      "id": "emerging-feature-request-default",
+      "title": "[Feature Request] Add a button to replace saved startup tabs with all current tabs",
+      "summary": "This will go well with #150. - This will also default whatever tab you were on when you pressed the save current tabs button --- App: Prism + Version: 2.8 (20800) Package: com.techflyers.compose.file.explorer Android: 17 (API 37) Device: Google Pixel 10 Pro XL ABIs: arm64-v8a RAM",
       "score": 50,
       "scoreComponents": {
         "base": 28,
@@ -201,62 +130,27 @@
         "engagement": 0
       },
       "requests": 2,
-      "latestSignal": "2026-12-31T16:20:53Z",
+      "latestSignal": "2027-01-01T16:28:40Z",
       "keywords": [
-        "bug",
-        "not",
         "feature",
         "request",
-        "github"
+        "default",
+        "app",
+        "prism"
       ],
       "reviewStatus": "automatic",
       "evidence": [
         {
           "source": "GitHub",
-          "label": "[BUG] - Header menu button has no accessible name for screen readers",
-          "url": "https://github.com/mealie-recipes/mealie/issues/9692",
-          "createdAt": "2026-12-31T16:20:53Z"
+          "label": "[Feature Request] Add a button to replace saved startup tabs with all current tabs",
+          "url": "https://github.com/techflyers/Prism-File-Explorer/issues/220",
+          "createdAt": "2027-01-01T16:28:40Z"
         },
         {
           "source": "GitHub",
-          "label": "App drawer swipe opens widget and links",
-          "url": "https://github.com/jwlei/nebula-launcher/issues/62",
-          "createdAt": "2026-12-31T16:20:18Z"
-        }
-      ]
-    },
-    {
-      "id": "emerging-feature-request-consider",
-      "title": "Feature request: read-only backup of \\HDD3\\Qt (file-level TAR) to USB",
-      "summary": "First of all, thanks for Sensus Capture — `SF` worked smoothly on my IHU-3.0 for capturing NOR flash and eMMC. Since `\\HDD3` lives outside the eMMC user area, I was wondering if you would consider adding an optional, read-only file-level backup mode (or a separate companion app u",
-      "score": 50,
-      "scoreComponents": {
-        "base": 28,
-        "volume": 22,
-        "engagement": 0
-      },
-      "requests": 2,
-      "latestSignal": "2026-12-31T16:13:53Z",
-      "keywords": [
-        "feature",
-        "request",
-        "consider",
-        "adding",
-        "optional"
-      ],
-      "reviewStatus": "automatic",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "label": "Feature request: read-only backup of \\HDD3\\Qt (file-level TAR) to USB",
-          "url": "https://github.com/sls13n/sensus-capture/issues/3",
-          "createdAt": "2026-12-31T16:13:53Z"
-        },
-        {
-          "source": "GitHub",
-          "label": "Feature Request: Add v2rayA and LuCI Support to AW1000 BYTE",
-          "url": "https://github.com/Ace1337z/AW1000_BYTE/issues/1",
-          "createdAt": "2026-12-31T16:11:43Z"
+          "label": "[Feature Request] Long press any setting in settings to reset it to detault",
+          "url": "https://github.com/techflyers/Prism-File-Explorer/issues/218",
+          "createdAt": "2027-01-01T16:17:34Z"
         }
       ]
     }
